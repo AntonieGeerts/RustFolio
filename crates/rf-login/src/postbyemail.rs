@@ -181,10 +181,21 @@ impl Pop3 {
         let addr = format!("{host}:{port}");
         let stream = std::net::ToSocketAddrs::to_socket_addrs(&addr)
             .map_err(|e| (0, getaddrinfo_error(host, &e)))
-            .and_then(|mut it| {
-                it.next().ok_or((0, format!("php_network_getaddresses: getaddrinfo for {host} failed: Name or service not known")))
-            })
-            .and_then(|a| TcpStream::connect_timeout(&a, Duration::from_secs(self.timeout)).map_err(|e| connect_error(&e)));
+            .and_then(|it| {
+                // Like PHP's php_network_connect_socket_to_host: try every resolved
+                // address in order (e.g. "localhost" → ::1 then 127.0.0.1) and
+                // report the last error if none accepts.
+                let mut last = None;
+                for a in it {
+                    match TcpStream::connect_timeout(&a, Duration::from_secs(self.timeout)) {
+                        Ok(s) => return Ok(s),
+                        Err(e) => last = Some(connect_error(&e)),
+                    }
+                }
+                Err(last.unwrap_or_else(|| {
+                    (0, format!("php_network_getaddresses: getaddrinfo for {host} failed: Name or service not known"))
+                }))
+            });
         let stream = match stream {
             Ok(s) => s,
             Err((errno, errstr)) => {
