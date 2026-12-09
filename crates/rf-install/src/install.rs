@@ -11,7 +11,9 @@
 //!   never slashed, so the raw value is what PHP sees after stripslashes).
 //! * The pretty-permalink loopback probe of `wp_install()` is an HTTP request made with
 //!   `ureq` (5 s timeout) when [`InstallSettings::permalink_probe`](crate::InstallSettings)
-//!   is enabled.
+//!   is enabled. Outside parity mode (`RUSTFOLIO_BRANDING` on) the probe is skipped and
+//!   pretty permalinks are enabled, since RustFolio serves them without any web server
+//!   configuration.
 
 use crate::common::{
     __, _x, begin_installing_request, checked, ensure_asset_base_url, esc_attr, esc_html, esc_url,
@@ -461,7 +463,14 @@ fn step_2(ctx: &Ctx, language: &str, scripts_to_print: &mut Vec<&str>) -> RfResu
             },
         )
     };
-    let probe = |_: &Ctx, url: &str| pingback_probe(url);
+    // RustFolio routes every request itself (no .htaccess / rewrite module to detect), so
+    // outside parity mode pretty permalinks are known to work and the loopback request is
+    // skipped. It often cannot succeed anyway: in a container or behind a reverse proxy the
+    // public address is not reachable from the server. Parity mode probes like WordPress.
+    let parity = ctx.cfg().parity();
+    let probe = move |c: &Ctx, url: &str| {
+        if parity { pingback_probe(url) } else { Some(rf_core::links::site_url(c, "xmlrpc.php")) }
+    };
     let use_probe = ctx
         .reg::<crate::InstallSettings>()
         .is_none_or(|s| s.permalink_probe != Some(false));

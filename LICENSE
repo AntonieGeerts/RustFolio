@@ -1,12 +1,38 @@
-RustFolio
+RustFolio - a WordPress-compatible CMS written in Rust
 
-Copyright (C) RustFolio contributors.
-RustFolio is a Rust re-implementation of WordPress. WordPress is Copyright 2011-2026 by the
-contributors and is released under the GPL; RustFolio is released under the same licence:
-GNU General Public License, version 2 or (at your option) any later version.
+Copyright (C) 2026 the RustFolio contributors
 
-The web/ directory contains unmodified static assets from WordPress 7.1.5 (GPLv2-or-later);
-see web/license.txt.
+This program is free software; you can redistribute it and/or modify
+it under the terms of the GNU General Public License as published by
+the Free Software Foundation; either version 2 of the License, or
+(at your option) any later version.
+
+This program is distributed in the hope that it will be useful,
+but WITHOUT ANY WARRANTY; without even the implied warranty of
+MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
+GNU General Public License for more details.
+
+You should have received a copy of the GNU General Public License
+along with this program; if not, write to the Free Software
+Foundation, Inc., 51 Franklin St, Fifth Floor, Boston, MA  02110-1301  USA
+
+This program incorporates work covered by the following copyright and
+permission notices:
+
+  RustFolio is a re-implementation in Rust of WordPress 7.1.5. Its behaviour,
+  output markup and data formats are ported from the WordPress source code.
+  WordPress - Web publishing software - is Copyright 2011-2026 by the
+  contributors and is released under the GNU General Public License, version 2
+  or (at your option) any later version.
+
+  The web/ directory contains unmodified static assets (JavaScript, CSS,
+  images, fonts) and the default themes of WordPress 7.1.5, under the same
+  licence; see web/license.txt for WordPress' own notice and the third-party
+  components it lists.
+
+WordPress is a trademark of the WordPress Foundation. RustFolio is an
+independent project and is not affiliated with or endorsed by the WordPress
+Foundation or Automattic.
 
 ===================================
 

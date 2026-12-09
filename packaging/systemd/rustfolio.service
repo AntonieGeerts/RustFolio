@@ -1,0 +1,69 @@
+# systemd unit for RustFolio.
+#
+# Layout (scripts/install-systemd.sh sets it up from a release tarball or a source build):
+#   /opt/rustfolio/rustfolio                  binary
+#   /opt/rustfolio/web/                       web root (read-only for the service)
+#   /opt/rustfolio/web/wp-content/uploads/    media uploads (owned by the rustfolio user)
+#   /var/lib/rustfolio/wp-config.php          written by the setup wizard (StateDirectory)
+#   /var/lib/rustfolio/rustfolio-mail.log     undeliverable mail (via the symlink
+#                                             /opt/rustfolio/rustfolio-mail.log)
+#   /etc/rustfolio/rustfolio.env              optional environment overrides
+#
+#   sudo cp rustfolio.service /etc/systemd/system/ && sudo systemctl daemon-reload
+#   sudo systemctl enable --now rustfolio
+#   journalctl -u rustfolio -f
+
+[Unit]
+Description=RustFolio (WordPress-compatible CMS written in Rust)
+Documentation=https://github.com/AntonieGeerts/RustFolio
+After=network-online.target mariadb.service mysql.service
+Wants=network-online.target
+
+[Service]
+Type=simple
+User=rustfolio
+Group=rustfolio
+WorkingDirectory=/opt/rustfolio
+Environment=RUSTFOLIO_LISTEN=127.0.0.1:8090
+Environment=RUSTFOLIO_WEB_ROOT=/opt/rustfolio/web
+Environment=RUSTFOLIO_CONFIG=/var/lib/rustfolio/wp-config.php
+# Behind nginx/Caddy on the same host:
+Environment=RUSTFOLIO_TRUSTED_PROXIES=127.0.0.1,::1
+Environment=RUST_LOG=info
+Environment=NO_COLOR=1
+# Optional overrides (RUSTFOLIO_*, WORDPRESS_DB_*): KEY=value lines.
+EnvironmentFile=-/etc/rustfolio/rustfolio.env
+ExecStart=/opt/rustfolio/rustfolio
+Restart=on-failure
+RestartSec=2s
+TimeoutStopSec=15s
+LimitNOFILE=65536
+
+StateDirectory=rustfolio
+StateDirectoryMode=0750
+UMask=0027
+
+# Hardening
+NoNewPrivileges=yes
+ProtectSystem=strict
+ReadWritePaths=/opt/rustfolio/web/wp-content/uploads
+ProtectHome=yes
+PrivateTmp=yes
+PrivateDevices=yes
+ProtectKernelTunables=yes
+ProtectKernelModules=yes
+ProtectKernelLogs=yes
+ProtectControlGroups=yes
+ProtectClock=yes
+ProtectHostname=yes
+RestrictSUIDSGID=yes
+RestrictRealtime=yes
+RestrictNamespaces=yes
+LockPersonality=yes
+RestrictAddressFamilies=AF_INET AF_INET6 AF_UNIX
+SystemCallArchitectures=native
+CapabilityBoundingSet=
+AmbientCapabilities=
+
+[Install]
+WantedBy=multi-user.target

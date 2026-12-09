@@ -755,7 +755,11 @@ pub fn build_message(ctx: &Ctx, m: &OutgoingMail) -> String {
         .unwrap_or_else(|| "localhost.localdomain".into());
     let uniq: u64 = rand::Rng::r#gen(&mut rand::thread_rng());
     h.push(format!("Message-ID: <{uniq:016x}@{host}>"));
-    h.push("X-Mailer: PHPMailer 7.1.1 (https://github.com/PHPMailer/PHPMailer)".into());
+    if rf_auth::branding::enabled(ctx) {
+        h.push(format!("X-Mailer: {} ({})", rf_auth::branding::product_version(), rf_auth::branding::PROJECT_URL));
+    } else {
+        h.push("X-Mailer: PHPMailer 7.1.1 (https://github.com/PHPMailer/PHPMailer)".into());
+    }
     for (n, v) in &m.headers {
         h.push(format!("{n}: {}", encode_header(v, false, cs)));
     }

@@ -1,0 +1,144 @@
+name: Release
+
+# Push a tag `vX.Y.Z` to build the Linux binaries (x86_64, aarch64), attach the tarballs to a
+# GitHub release, and publish the container image ghcr.io/antoniegeerts/rustfolio.
+on:
+  push:
+    tags: ["v*"]
+  workflow_dispatch:
+    inputs:
+      tag:
+        description: "Existing tag to (re)build, e.g. v0.0.1"
+        required: true
+
+permissions:
+  contents: read
+
+env:
+  CARGO_TERM_COLOR: always
+  IMAGE: ghcr.io/antoniegeerts/rustfolio
+  TAG: ${{ github.event.inputs.tag || github.ref_name }}
+
+jobs:
+  build:
+    name: build ${{ matrix.arch }}
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          # Ubuntu 22.04 runners: the binaries need glibc >= 2.35 (Debian 12+, Ubuntu 22.04+).
+          - { arch: x86_64, docker_arch: amd64, runner: ubuntu-22.04 }
+          - { arch: aarch64, docker_arch: arm64, runner: ubuntu-22.04-arm }
+    runs-on: ${{ matrix.runner }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ env.TAG }}
+      - uses: dtolnay/rust-toolchain@stable
+      - name: Build
+        run: cargo build --release --locked -p rustfolio
+      - name: Smoke test (setup wizard without a database)
+        run: |
+          tmp=$(mktemp -d)
+          RUSTFOLIO_WEB_ROOT=web RUSTFOLIO_CONFIG="$tmp/wp-config.php" RUSTFOLIO_LISTEN=127.0.0.1:18080 \
+            ./target/release/rustfolio > "$tmp/log" 2>&1 &
+          pid=$!
+          for _ in $(seq 1 100); do curl -fsS -o /dev/null http://127.0.0.1:18080/wp-admin/setup-config.php && break; sleep 0.1; done
+          curl -fsS 'http://127.0.0.1:18080/wp-admin/setup-config.php?step=1' | grep -q 'name="dbname"'
+          kill "$pid"
+          cat "$tmp/log"
+      - name: Package
+        run: |
+          version="${TAG#v}"
+          name="rustfolio-${version}-${{ matrix.arch }}-linux"
+          mkdir -p "dist/$name/scripts" "dist/docker/${{ matrix.docker_arch }}"
+          cp target/release/rustfolio "dist/$name/"
+          cp -r web packaging "dist/$name/"
+          cp scripts/install-systemd.sh "dist/$name/scripts/"
+          cp README.md LICENSE CHANGELOG.md SECURITY.md "dist/$name/"
+          tar -C dist -czf "dist/$name.tar.gz" "$name"
+          (cd dist && sha256sum "$name.tar.gz" > "$name.tar.gz.sha256")
+          cp target/release/rustfolio "dist/docker/${{ matrix.docker_arch }}/rustfolio"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: tarball-${{ matrix.arch }}
+          path: |
+            dist/*.tar.gz
+            dist/*.sha256
+      - uses: actions/upload-artifact@v4
+        with:
+          name: docker-bin-${{ matrix.docker_arch }}
+          path: dist/docker/
+
+  release:
+    name: GitHub release
+    needs: build
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ env.TAG }}
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: tarball-*
+          path: dist
+          merge-multiple: true
+      - name: Create or update the release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          version="${TAG#v}"
+          # Release notes: this version's CHANGELOG.md section.
+          awk -v v="$version" '/^## /{p = index($0, "[" v "]") > 0; next} p' CHANGELOG.md > notes.md
+          [ -s notes.md ] || echo "RustFolio $version" > notes.md
+          flags=""
+          case "$version" in *-*) flags="--prerelease" ;; esac
+          if gh release view "$TAG" > /dev/null 2>&1; then
+            gh release upload "$TAG" dist/*.tar.gz dist/*.sha256 --clobber
+          else
+            gh release create "$TAG" dist/*.tar.gz dist/*.sha256 --title "RustFolio $version" --notes-file notes.md $flags
+          fi
+
+  docker:
+    name: container image
+    needs: build
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      packages: write
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ env.TAG }}
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: docker-bin-*
+          path: dist/docker
+          merge-multiple: true
+      - run: chmod +x dist/docker/*/rustfolio && ls -l dist/docker/*
+      - uses: docker/setup-qemu-action@v3
+      - uses: docker/setup-buildx-action@v3
+      - uses: docker/login-action@v3
+        with:
+          registry: ghcr.io
+          username: ${{ github.actor }}
+          password: ${{ github.token }}
+      - id: meta
+        uses: docker/metadata-action@v5
+        with:
+          images: ${{ env.IMAGE }}
+          tags: |
+            type=semver,pattern={{version}},value=${{ env.TAG }}
+            type=semver,pattern={{major}}.{{minor}},value=${{ env.TAG }}
+            type=raw,value=latest,enable=${{ !contains(env.TAG, '-') }}
+      - uses: docker/build-push-action@v6
+        with:
+          context: .
+          file: packaging/docker/Dockerfile.release
+          platforms: linux/amd64,linux/arm64
+          push: true
+          build-args: VERSION=${{ steps.meta.outputs.version }}
+          tags: ${{ steps.meta.outputs.tags }}
+          labels: ${{ steps.meta.outputs.labels }}

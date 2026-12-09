@@ -229,7 +229,14 @@ fn get_option_impl(ctx: &Ctx, name: &str, default: Value, passed_default: bool) 
     let raw = match get_raw_option_value(ctx, name) {
         Ok(v) => v,
         Err(e) => {
-            tracing::error!("get_option({name}) failed: {e}");
+            // A missing options table (MySQL error 1146) is the expected "not installed yet"
+            // state that install.php handles; WordPress' wpdb stays silent there too.
+            let msg = e.to_string();
+            if msg.contains("ERROR 1146") {
+                tracing::debug!("get_option({name}) failed: {msg}");
+            } else {
+                tracing::error!("get_option({name}) failed: {msg}");
+            }
             None
         }
     };

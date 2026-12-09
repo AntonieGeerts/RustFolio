@@ -1,21 +1,63 @@
-# build output
+# --- build output -------------------------------------------------------------
+/target/
 /target*/
-# local runtime state
+**/*.rs.bk
+
+# --- local runtime state ------------------------------------------------------
 /.run/
 /bench/.run/
 *.log
-# site-specific config and content (created by the setup wizard)
+*.pid
+
+# --- site-specific config and content (created by the setup wizard / at runtime)
 /web/wp-config.php
+/wp-config.php
 /web/wp-content/uploads/*
 !/web/wp-content/uploads/index.php
-# differential-test artefacts
+/web/wp-content/upgrade/
+/web/wp-content/upgrade-temp-backup/
+/web/wp-content/cache/
+/web/wp-content/languages/
+/web/wp-content/fonts/
+/web/.htaccess
+/web/.maintenance
+
+# --- differential-test and benchmark artefacts --------------------------------
 /crates/rf-difftest/reports/
 /crates/rf-difftest/env/state/
-# local notes, dumps, secrets
+/bench/results/*/raw/
+
+# --- private notes, dumps, secrets --------------------------------------------
 /START-HERE-SETUP.md
+*.sql
+!/crates/*/tests/**/*.sql
 *.sql.gz
+*.sql.zst
+*.dump
 .env
 .env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+id_rsa*
+id_ed25519*
+.claude/
+.mcp.json
+
+# --- editors, OS and tool scratch files ---------------------------------------
 node_modules/
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
 *:Zone.Identifier
-/bench/results/*/raw/
+/scratch/
+/tmp/
+*.tmp
+*.orig
+*.rej

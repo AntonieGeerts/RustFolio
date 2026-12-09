@@ -82,6 +82,13 @@ fn normalize_reference_copy(db: &Db) {
             (),
         );
     }
+    // The reference site's WP-cron runs `wp_site_health_scheduled_check` weekly, which stores
+    // the Site Health result. Tests describe an install where it has not run yet (the
+    // Dashboard's Site Health widget shows "No information yet…").
+    let _ = db.query(
+        "DELETE FROM wp_options WHERE option_name IN ('_transient_health-check-site-status-result', '_transient_timeout_health-check-site-status-result')",
+        (),
+    );
 }
 
 /// [`test_builder`] + `build()` with no extra registration.

@@ -1,0 +1,26 @@
+# Only Cargo.toml, Cargo.lock, crates/, web/ and packaging/ are needed to build the image.
+.git
+.github
+**/target
+/target*
+.run
+bench
+docs
+branding
+scripts
+*.md
+!README.md
+*.log
+.env
+.env.*
+/START-HERE-SETUP.md
+/rustfolio-mail.log
+web/wp-config.php
+web/wp-content/uploads/*
+!web/wp-content/uploads/index.php
+web/wp-content/upgrade
+web/wp-content/cache
+crates/rf-difftest/reports
+crates/rf-difftest/env/state
+**/node_modules
+**/*:Zone.Identifier

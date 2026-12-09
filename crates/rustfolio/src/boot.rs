@@ -47,12 +47,13 @@ pub enum Booted {
 }
 
 /// Boot in the mode the web root calls for: [`boot`] when a `wp-config.php` exists
-/// (`rf_install::config::locate_wp_config`, or `RUSTFOLIO_CONFIG`) or the database is
-/// configured through the environment, otherwise the no-config App.
+/// (`rf_install::config::locate_wp_config`, which honours `RUSTFOLIO_CONFIG`) or the
+/// database is configured through the environment, otherwise the no-config App. A
+/// `RUSTFOLIO_CONFIG` path that does not exist yet is where setup-config.php writes the
+/// file (e.g. a persistent volume in a container).
 pub fn boot_any() -> RfResult<Booted> {
     let root = web_root();
-    let explicit = std::env::var("RUSTFOLIO_CONFIG").is_ok_and(|p| !p.is_empty());
-    if explicit || rf_install::config::locate_wp_config(&root).is_some() || Config::env_db_configured() {
+    if rf_install::config::locate_wp_config(&root).is_some() || Config::env_db_configured() {
         return boot().map(Booted::Normal);
     }
     let (app, signal) = boot_no_config(root);

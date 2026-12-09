@@ -1,0 +1,65 @@
+# RustFolio + MariaDB.
+#
+#   cp .env.example .env        # optional: change the passwords and the port
+#   docker compose up -d --build
+#   open http://<server>:8080/  → the installer asks for the site title and admin account
+#
+# The database settings come from the environment, so the setup wizard skips the database
+# step. Data lives in three named volumes (database, uploads, config + mail log); `docker
+# compose down` keeps them, `docker compose down -v` deletes them.
+#
+# For HTTPS put a reverse proxy in front (packaging/caddy, packaging/nginx) and set
+# RUSTFOLIO_TRUSTED_PROXIES to its address.
+
+name: rustfolio
+
+services:
+  db:
+    image: mariadb:11
+    restart: unless-stopped
+    environment:
+      MARIADB_DATABASE: ${RUSTFOLIO_DB_NAME:-rustfolio}
+      MARIADB_USER: ${RUSTFOLIO_DB_USER:-rustfolio}
+      MARIADB_PASSWORD: ${RUSTFOLIO_DB_PASSWORD:-change-me-rustfolio}
+      MARIADB_ROOT_PASSWORD: ${MARIADB_ROOT_PASSWORD:-change-me-root}
+    command:
+      - --character-set-server=utf8mb4
+      - --collation-server=utf8mb4_unicode_ci
+    volumes:
+      - db-data:/var/lib/mysql
+    healthcheck:
+      test: ["CMD", "healthcheck.sh", "--connect", "--innodb_initialized"]
+      interval: 5s
+      timeout: 5s
+      retries: 30
+      start_period: 20s
+
+  rustfolio:
+    build:
+      context: .
+    image: ${RUSTFOLIO_IMAGE:-ghcr.io/antoniegeerts/rustfolio:latest}
+    restart: unless-stopped
+    depends_on:
+      db:
+        condition: service_healthy
+    environment:
+      # Database (official WordPress image names; a wp-config.php in the config volume may
+      # override them).
+      WORDPRESS_DB_HOST: db
+      WORDPRESS_DB_NAME: ${RUSTFOLIO_DB_NAME:-rustfolio}
+      WORDPRESS_DB_USER: ${RUSTFOLIO_DB_USER:-rustfolio}
+      WORDPRESS_DB_PASSWORD: ${RUSTFOLIO_DB_PASSWORD:-change-me-rustfolio}
+      # Reverse proxies whose X-Forwarded-* headers are trusted (comma-separated IPs/CIDRs),
+      # e.g. 172.16.0.0/12 for a proxy container on a Docker network.
+      RUSTFOLIO_TRUSTED_PROXIES: ${RUSTFOLIO_TRUSTED_PROXIES:-}
+      RUST_LOG: ${RUST_LOG:-info}
+    ports:
+      - "${RUSTFOLIO_PORT:-8080}:8080"
+    volumes:
+      - config:/var/lib/rustfolio
+      - uploads:/opt/rustfolio/web/wp-content/uploads
+
+volumes:
+  db-data:
+  config:
+  uploads:

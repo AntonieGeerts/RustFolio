@@ -86,7 +86,15 @@ pub const KEEP_AFTER: &[&str] = &[
     " theme directory",
     " Foundation",
     " mobile app",
-    " app",
+    // "the WordPress app" (the mobile app) as a whole word, not "WordPress application"/"applies".
+    " app.",
+    " app,",
+    " app:",
+    " app ",
+    " app'",
+    " app)",
+    " app<",
+    " apps",
     " Hosting Team",
     " Importer",
     " eXtended RSS",
@@ -153,6 +161,12 @@ pub fn rebrand(s: &str) -> Option<String> {
         return None;
     }
     out.push_str(&s[last..]);
+    // Email signature of `wp_new_blog_notification()`: "--The WordPress Team\nhttps://wordpress.org/"
+    // names the team that sent it, so its link goes to the RustFolio project as well.
+    const SIGNATURE: &str = "The RustFolio Team\nhttps://wordpress.org/";
+    if out.contains(SIGNATURE) {
+        out = out.replace(SIGNATURE, &format!("The {PRODUCT} Team\n{PROJECT_URL}"));
+    }
     Some(out)
 }
 
@@ -175,6 +189,15 @@ mod tests {
             Some("the core of RustFolio and with WordPress.org")
         );
         assert_eq!(rebrand("no brand here"), None);
+        assert_eq!(
+            rebrand("developed independently from the core WordPress application").as_deref(),
+            Some("developed independently from the core RustFolio application")
+        );
+        assert_eq!(rebrand("WordPress applies defaults").as_deref(), Some("RustFolio applies defaults"));
+        assert_eq!(
+            rebrand("Thanks!\n\n--The WordPress Team\nhttps://wordpress.org/\n").as_deref(),
+            Some("Thanks!\n\n--The RustFolio Team\nhttps://github.com/AntonieGeerts/RustFolio\n")
+        );
     }
 
     #[test]
@@ -191,6 +214,8 @@ mod tests {
             "Make WordPress",
             "isWordPressSite",
             "By the WordPress team",
+            "Get the WordPress app.",
+            "Install the WordPress app: Keep",
         ] {
             assert_eq!(rebrand(s), None, "{s}");
         }

@@ -601,6 +601,8 @@ fn branding_on_installer_screens() {
     crawl.check_html("POST /wp-admin/install.php?step=2", &String::from_utf8_lossy(&r.body));
     for m in install_mails.lock().unwrap().iter() {
         crawl.check_text(&format!("mail: {}", m.subject), &format!("{}\n{}\n{}", m.subject, m.body, m.from_name));
+        // The "--The RustFolio Team" signature links to the project, not wordpress.org.
+        assert!(!m.body.contains("Team\nhttps://wordpress.org/"), "install email signature: {}", m.body);
     }
     assert!(!install_mails.lock().unwrap().is_empty(), "the installer sends the new-site email");
     let db = rf_core::db::Db::connect(&rf_core::testing::test_config(db_name)).unwrap();
@@ -613,6 +615,11 @@ fn branding_on_installer_screens() {
             crawl.check_text(&format!("installed content: {sql}"), &v);
         }
     }
+    // The sample commenter links to the project (WordPress: https://wordpress.org/).
+    assert_eq!(
+        db.get_var("SELECT comment_author_url FROM wp_comments WHERE comment_ID = 1", ()).unwrap().as_deref(),
+        Some(rf_auth::branding::PROJECT_URL)
+    );
     crawl.finish("installer");
 }
 

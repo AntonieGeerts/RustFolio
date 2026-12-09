@@ -1,0 +1,57 @@
+# Release image: the runtime stage of ../../Dockerfile, with the binary built by the release
+# workflow (.github/workflows/release.yml) for each architecture instead of a compile step:
+#
+#   dist/docker/amd64/rustfolio, dist/docker/arm64/rustfolio
+#   docker buildx build -f packaging/docker/Dockerfile.release --platform linux/amd64,linux/arm64 .
+#
+# Keep the runtime part in sync with ../../Dockerfile.
+
+ARG DEBIAN_RELEASE=trixie
+
+FROM debian:${DEBIAN_RELEASE}-slim
+
+ARG TARGETARCH
+ARG VERSION=0.0.1
+LABEL org.opencontainers.image.title="RustFolio" \
+      org.opencontainers.image.description="A WordPress-compatible CMS written in Rust (WordPress 7.1.5 re-implementation)" \
+      org.opencontainers.image.version="${VERSION}" \
+      org.opencontainers.image.source="https://github.com/AntonieGeerts/RustFolio" \
+      org.opencontainers.image.licenses="GPL-2.0-or-later"
+
+# ca-certificates: outgoing HTTPS (oEmbed, SMTP over TLS); tini: PID 1 (signals, zombies).
+RUN apt-get update \
+ && apt-get install -y --no-install-recommends ca-certificates tini \
+ && rm -rf /var/lib/apt/lists/* \
+ && groupadd --system --gid 10001 rustfolio \
+ && useradd --system --uid 10001 --gid rustfolio --home-dir /var/lib/rustfolio --no-create-home \
+            --shell /usr/sbin/nologin rustfolio
+
+COPY dist/docker/${TARGETARCH}/rustfolio /usr/local/bin/rustfolio
+COPY web /opt/rustfolio/web
+COPY packaging/docker/wp-config-docker.php /opt/rustfolio/wp-config-docker.php
+
+# The web root stays read-only for the server; only the two volumes are writable.
+# Undeliverable mail is logged next to the web root (/opt/rustfolio/rustfolio-mail.log):
+# point that at the persistent volume.
+RUN rm -f /opt/rustfolio/web/wp-config.php \
+ && mkdir -p /var/lib/rustfolio /opt/rustfolio/web/wp-content/uploads \
+ && chown rustfolio:rustfolio /var/lib/rustfolio /opt/rustfolio/web/wp-content/uploads \
+ && chmod 0750 /var/lib/rustfolio \
+ && ln -s /var/lib/rustfolio/rustfolio-mail.log /opt/rustfolio/rustfolio-mail.log
+
+ENV RUSTFOLIO_LISTEN=0.0.0.0:8080 \
+    RUSTFOLIO_WEB_ROOT=/opt/rustfolio/web \
+    RUSTFOLIO_CONFIG=/var/lib/rustfolio/wp-config.php \
+    RUST_LOG=info \
+    NO_COLOR=1
+
+VOLUME ["/var/lib/rustfolio", "/opt/rustfolio/web/wp-content/uploads"]
+EXPOSE 8080
+USER rustfolio
+WORKDIR /opt/rustfolio
+
+HEALTHCHECK --interval=30s --timeout=5s --start-period=20s --retries=3 \
+  CMD ["bash", "-c", "exec 3<>/dev/tcp/127.0.0.1/8080 && printf 'GET /robots.txt HTTP/1.0\\r\\nHost: localhost\\r\\n\\r\\n' >&3 && head -c 12 <&3 | grep -q ' [23]0'"]
+
+ENTRYPOINT ["/usr/bin/tini", "--"]
+CMD ["/usr/local/bin/rustfolio"]

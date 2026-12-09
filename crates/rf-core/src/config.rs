@@ -243,6 +243,10 @@ impl Config {
             Ok(p) if !p.is_empty() => Some(PathBuf::from(p)),
             _ => Config::locate(&web_root),
         };
+        // A `RUSTFOLIO_CONFIG` file that does not exist yet (the setup wizard writes it, e.g.
+        // into a container volume) is the same as no wp-config.php: the environment alone may
+        // configure the database.
+        let cfg_path = cfg_path.filter(|p| p.exists() || !Config::env_db_configured());
         let mut cfg = match cfg_path {
             Some(path) => {
                 let src = std::fs::read_to_string(&path)

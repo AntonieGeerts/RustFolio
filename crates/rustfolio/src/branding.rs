@@ -137,6 +137,18 @@ pub fn register(b: &mut AppBuilder) {
         ))
     });
 
+    // wp_install(): the sample comment's author ("A RustFolio Commenter") links to the
+    // project instead of wordpress.org.
+    h.add_action("wp_install", "rustfolio_first_comment_url", 10, |ctx, _| {
+        let sql = format!(
+            "UPDATE {} SET comment_author_url = ? WHERE comment_ID = 1 AND comment_author_url = 'https://wordpress.org/'",
+            ctx.db().comments()
+        );
+        if let Err(e) = ctx.db().query(&sql, (rf_auth::branding::PROJECT_URL,)) {
+            tracing::warn!("branding: could not update the sample comment URL: {e}");
+        }
+    });
+
     // Admin footer.
     h.add_filter("admin_footer_text", "rustfolio_admin_footer_text", 10, |_, v, _| {
         let v = to_php_string(&v);

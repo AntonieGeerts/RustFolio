@@ -12,6 +12,9 @@
 //!   mysqli (which uses the default Unix socket for `localhost`).
 //! * Without any `wp-config-sample.php` next to the web root, the embedded WordPress 7.1.5
 //!   sample is used instead of dying with "Sorry, I need a wp-config-sample.php file".
+//! * When the database is configured through the environment (`RUSTFOLIO_DB_*` /
+//!   `WORDPRESS_DB_*`) and no wp-config.php exists, the screen refuses (409) instead of
+//!   writing one.
 //! * The secret keys always come from the CSPRNG (PHP falls back to the WordPress.org API /
 //!   `wp_generate_password()` only when `random_int()` throws).
 
@@ -50,6 +53,23 @@ pub fn handle(ctx: &Ctx) -> RfResult<Response> {
     let (sample_path, mut config_file) = read_config_sample(ctx);
 
     match existing_config(ctx) {
+        // The database is configured through the environment (RUSTFOLIO_DB_* /
+        // WORDPRESS_DB_*, e.g. Docker): RustFolio is already configured, and a wp-config.php
+        // written now could point the site at another database. RustFolio-only (PHP always
+        // has a wp-config.php at this point).
+        ExistingConfig::None if rf_core::Config::env_db_configured() => {
+            let msg = format!(
+                "<p>{}</p>",
+                sprintf(
+                    &__(
+                        ctx,
+                        "The database is configured through environment variables (%1$s). You may try <a href=\"%2$s\">installing now</a>."
+                    ),
+                    &["<code>RUSTFOLIO_DB_*</code> / <code>WORDPRESS_DB_*</code>", "install.php"],
+                )
+            );
+            return Err(wp_die(ctx, msg, "", DieArgs::status(409)));
+        }
         ExistingConfig::None => {}
         ExistingConfig::InRoot(_) => {
             // A server still in no-config mode must pick the file up.
