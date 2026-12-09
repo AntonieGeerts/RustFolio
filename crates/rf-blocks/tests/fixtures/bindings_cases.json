@@ -1,0 +1,34 @@
+[
+ [
+  "<!-- wp:image {\"metadata\":{\"bindings\":{\"caption\":{\"source\":\"test/src\"}}}} --><figure class=\"wp-block-image\"><img src=\"old.jpg\" alt=\"\"/></figure><!-- /wp:image -->",
+  "<figure class=\"wp-block-image\"><img src=\"old.jpg\" alt=\"\"/></figure>"
+ ],
+ [
+  "<!-- wp:heading {\"metadata\":{\"bindings\":{\"content\":{\"source\":\"test/src\"}}}} --><h2 class=\"wp-block-heading\">Old <a href=\"#\">link</a></h2><!-- /wp:heading -->",
+  "<h2 class=\"wp-block-heading\">Bound <em>x</em>|content</h2>"
+ ],
+ [
+  "<!-- wp:button {\"metadata\":{\"bindings\":{\"text\":{\"source\":\"test/src\",\"args\":{\"v\":\"Click\"}},\"url\":{\"source\":\"test/src\",\"args\":{\"v\":\"javascript:alert(1)\"}},\"linkTarget\":{\"source\":\"test/src\",\"args\":{\"v\":\"_blank\"}},\"rel\":{\"source\":\"test/src\",\"args\":{\"v\":\"noopener\"}}}}} --><div class=\"wp-block-button\"><a class=\"wp-block-button__link wp-element-button\">Old</a></div><!-- /wp:button -->",
+  "<div class=\"wp-block-button\"><a rel=\"noopener\" target=\"_blank\" class=\"wp-block-button__link wp-element-button\">Click</a></div>"
+ ],
+ [
+  "<!-- wp:list-item {\"metadata\":{\"bindings\":{\"content\":{\"source\":\"test/src\"}}}} --><li>Parent text<!-- wp:list --><ul class=\"wp-block-list\"><!-- wp:list-item --><li>child</li><!-- /wp:list-item --></ul><!-- /wp:list --></li><!-- /wp:list-item -->",
+  "<li>Bound <em>x</em>|content<ul class=\"wp-block-list\"><li>child</li></ul></li>"
+ ],
+ [
+  "<!-- wp:paragraph {\"metadata\":{\"bindings\":{\"content\":{\"source\":\"test/src\",\"args\":{\"v\":\"\"}}}}} --><p>x</p><!-- /wp:paragraph -->",
+  "<p></p>"
+ ],
+ [
+  "<!-- wp:paragraph {\"metadata\":{\"bindings\":{\"content\":{\"source\":\"test/src\",\"args\":{\"v\":\"one\"}}}}} --><p>a<br>b<img src=x></p><!-- /wp:paragraph -->",
+  "<p>one</p>"
+ ],
+ [
+  "<!-- wp:paragraph {\"metadata\":{\"bindings\":{\"content\":{\"source\":\"test/src\",\"args\":{\"v\":\"one\"}}}}} -->\n<p class=\"a\">multi\nline</p>\n<!-- /wp:paragraph -->",
+  "\n<p class=\"a\">one</p>\n"
+ ],
+ [
+  "<!-- wp:image {\"metadata\":{\"bindings\":{\"id\":{\"source\":\"test/src\",\"args\":{\"v\":\"5\"}},\"title\":{\"source\":\"test/src\",\"args\":{\"v\":\"T'itle\"}}}}} --><figure class=\"wp-block-image\"><a href=\"x\"><img src=\"old.jpg\" alt=\"\" TITLE=\"o\"/></a></figure><!-- /wp:image -->",
+  "<figure class=\"wp-block-image\"><a href=\"x\"><img src=\"old.jpg\" alt=\"\" title=\"T&apos;itle\"/></a></figure>"
+ ]
+]

@@ -1,0 +1,13 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/theme.json",
+	"version": 3,
+	"customTemplates": [
+		{ "name": "rf-custom", "title": "RF Custom", "postTypes": [ "page", "post" ] },
+		{ "name": "rf-landing", "title": "RF Landing" }
+	],
+	"templateParts": [
+		{ "area": "header", "name": "header", "title": "RF Header" },
+		{ "area": "sidebar", "name": "rf-sidebar", "title": "RF Sidebar" },
+		{ "area": "bogus", "name": "rf-bogus", "title": "RF Bogus" }
+	]
+}

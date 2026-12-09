@@ -1,0 +1,19 @@
+{
+	"$schema": "https://schemas.wp.org/wp/6.7/theme.json",
+	"version": 3,
+	"slug": "display",
+	"title": "Display",
+	"blockTypes": [
+		"core/heading",
+		"core/paragraph"
+	],
+	"styles": {
+		"typography": {
+			"fontFamily": "var(--wp--custom--font--heading)",
+			"fontSize": "var:preset|font-size|huge",
+			"fontWeight": "800",
+			"letterSpacing": "-0.035em",
+			"lineHeight": "1.02"
+		}
+	}
+}

@@ -1,0 +1,211 @@
+{
+	"$schema": "https://schemas.wp.org/wp/6.7/theme.json",
+	"version": 3,
+	"title": "Forge",
+	"settings": {
+		"color": {
+			"palette": [
+				{
+					"color": "#16181B",
+					"name": "Base",
+					"slug": "base"
+				},
+				{
+					"color": "#202328",
+					"name": "Base 2",
+					"slug": "base-2"
+				},
+				{
+					"color": "#F4EEE8",
+					"name": "Contrast",
+					"slug": "contrast"
+				},
+				{
+					"color": "#B9AFA6",
+					"name": "Contrast 2",
+					"slug": "contrast-2"
+				},
+				{
+					"color": "#F08A3C",
+					"name": "Accent 1",
+					"slug": "accent-1"
+				},
+				{
+					"color": "#F7A96A",
+					"name": "Accent 2",
+					"slug": "accent-2"
+				},
+				{
+					"color": "#8F3514",
+					"name": "Accent 3",
+					"slug": "accent-3"
+				},
+				{
+					"color": "#3B2A21",
+					"name": "Accent 4",
+					"slug": "accent-4"
+				},
+				{
+					"color": "#0E1012",
+					"name": "Accent 5",
+					"slug": "accent-5"
+				},
+				{
+					"color": "#34383E",
+					"name": "Accent 6",
+					"slug": "accent-6"
+				}
+			]
+		},
+		"custom": {
+			"code": {
+				"background": "#0E1012",
+				"text": "#F4EEE8",
+				"accent": "#F08A3C"
+			},
+			"font": {
+				"heading": "var(--wp--preset--font-family--manrope)"
+			}
+		}
+	},
+	"styles": {
+		"elements": {
+			"button": {
+				":focus": {
+					"outline": {
+						"color": "var:preset|color|accent-2"
+					}
+				}
+			}
+		},
+		"blocks": {
+			"core/group": {
+				"variations": {
+					"section-ink": {
+						"color": {
+							"background": "var:preset|color|accent-5",
+							"text": "var:preset|color|contrast"
+						},
+						"elements": {
+							"button": {
+								"color": {
+									"background": "var:preset|color|accent-1",
+									"text": "var:preset|color|base"
+								},
+								":hover": {
+									"color": {
+										"background": "var:preset|color|accent-2",
+										"text": "var:preset|color|base"
+									}
+								}
+							},
+							"link": {
+								"color": {
+									"text": "var:preset|color|accent-1"
+								}
+							}
+						},
+						"css": "--rf-kicker:var(--wp--preset--color--accent-1)"
+					}
+				}
+			},
+			"core/columns": {
+				"variations": {
+					"section-ink": {
+						"color": {
+							"background": "var:preset|color|accent-5",
+							"text": "var:preset|color|contrast"
+						},
+						"elements": {
+							"button": {
+								"color": {
+									"background": "var:preset|color|accent-1",
+									"text": "var:preset|color|base"
+								},
+								":hover": {
+									"color": {
+										"background": "var:preset|color|accent-2",
+										"text": "var:preset|color|base"
+									}
+								}
+							},
+							"link": {
+								"color": {
+									"text": "var:preset|color|accent-1"
+								}
+							}
+						},
+						"css": "--rf-kicker:var(--wp--preset--color--accent-1)"
+					}
+				}
+			},
+			"core/column": {
+				"variations": {
+					"section-ink": {
+						"color": {
+							"background": "var:preset|color|accent-5",
+							"text": "var:preset|color|contrast"
+						},
+						"elements": {
+							"button": {
+								"color": {
+									"background": "var:preset|color|accent-1",
+									"text": "var:preset|color|base"
+								},
+								":hover": {
+									"color": {
+										"background": "var:preset|color|accent-2",
+										"text": "var:preset|color|base"
+									}
+								}
+							},
+							"link": {
+								"color": {
+									"text": "var:preset|color|accent-1"
+								}
+							}
+						},
+						"css": "--rf-kicker:var(--wp--preset--color--accent-1)"
+					}
+				}
+			},
+			"core/cover": {
+				"variations": {
+					"section-ink": {
+						"color": {
+							"background": "var:preset|color|accent-5",
+							"text": "var:preset|color|contrast"
+						},
+						"elements": {
+							"button": {
+								"color": {
+									"background": "var:preset|color|accent-1",
+									"text": "var:preset|color|base"
+								},
+								":hover": {
+									"color": {
+										"background": "var:preset|color|accent-2",
+										"text": "var:preset|color|base"
+									}
+								}
+							},
+							"link": {
+								"color": {
+									"text": "var:preset|color|accent-1"
+								}
+							}
+						},
+						"css": "--rf-kicker:var(--wp--preset--color--accent-1)"
+					}
+				}
+			},
+			"core/code": {
+				"border": {
+					"color": "var:preset|color|accent-6",
+					"width": "1px",
+					"style": "solid"
+				}
+			}
+		}
+	}
+}

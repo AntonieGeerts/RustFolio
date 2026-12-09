@@ -1,0 +1,173 @@
+{
+	"$schema": "https://schemas.wp.org/wp/6.7/theme.json",
+	"version": 3,
+	"slug": "section-rust",
+	"title": "Rust",
+	"blockTypes": [
+		"core/group",
+		"core/columns",
+		"core/column",
+		"core/cover"
+	],
+	"styles": {
+		"color": {
+			"background": "var:preset|color|accent-1",
+			"text": "var:preset|color|base"
+		},
+		"elements": {
+			"link": {
+				"color": {
+					"text": "var:preset|color|base"
+				},
+				":hover": {
+					"color": {
+						"text": "var:preset|color|base"
+					}
+				}
+			},
+			"heading": {
+				"color": {
+					"text": "currentColor"
+				}
+			},
+			"button": {
+				"color": {
+					"background": "var:preset|color|base",
+					"text": "var:preset|color|accent-2"
+				},
+				":hover": {
+					"color": {
+						"background": "var:preset|color|accent-4",
+						"text": "var:preset|color|accent-2"
+					}
+				},
+				":focus": {
+					"color": {
+						"background": "var:preset|color|accent-4",
+						"text": "var:preset|color|accent-2"
+					},
+					"outline": {
+						"color": "currentColor"
+					}
+				}
+			}
+		},
+		"blocks": {
+			"core/separator": {
+				"color": {
+					"text": "color-mix(in srgb, currentColor 22%, transparent)"
+				},
+				"border": {
+					"color": "color-mix(in srgb, currentColor 22%, transparent)"
+				}
+			},
+			"core/heading": {
+				"color": {
+					"text": "currentColor"
+				}
+			},
+			"core/site-title": {
+				"elements": {
+					"link": {
+						"color": {
+							"text": "currentColor"
+						}
+					}
+				}
+			},
+			"core/post-title": {
+				"elements": {
+					"link": {
+						"color": {
+							"text": "currentColor"
+						}
+					}
+				}
+			},
+			"core/navigation": {
+				"elements": {
+					"link": {
+						"color": {
+							"text": "currentColor"
+						}
+					}
+				}
+			},
+			"core/post-date": {
+				"color": {
+					"text": "color-mix(in srgb, currentColor 78%, transparent)"
+				},
+				"elements": {
+					"link": {
+						"color": {
+							"text": "color-mix(in srgb, currentColor 78%, transparent)"
+						}
+					}
+				}
+			},
+			"core/post-author-name": {
+				"color": {
+					"text": "color-mix(in srgb, currentColor 78%, transparent)"
+				},
+				"elements": {
+					"link": {
+						"color": {
+							"text": "color-mix(in srgb, currentColor 78%, transparent)"
+						}
+					}
+				}
+			},
+			"core/post-terms": {
+				"elements": {
+					"link": {
+						"color": {
+							"text": "currentColor"
+						}
+					}
+				}
+			},
+			"core/post-excerpt": {
+				"color": {
+					"text": "color-mix(in srgb, currentColor 78%, transparent)"
+				}
+			},
+			"core/site-tagline": {
+				"color": {
+					"text": "color-mix(in srgb, currentColor 78%, transparent)"
+				}
+			},
+			"core/quote": {
+				"color": {
+					"text": "currentColor"
+				},
+				"border": {
+					"left": {
+						"color": "currentColor"
+					}
+				}
+			},
+			"core/pullquote": {
+				"color": {
+					"text": "currentColor"
+				},
+				"border": {
+					"top": {
+						"color": "currentColor"
+					},
+					"bottom": {
+						"color": "currentColor"
+					}
+				}
+			},
+			"core/details": {
+				"border": {
+					"bottom": {
+						"color": "color-mix(in srgb, currentColor 22%, transparent)"
+					}
+				},
+				"css": "& > :not(summary){color:inherit;opacity:.85}& summary::after{color:currentColor}"
+			}
+		},
+		"css": "--rf-kicker:var(--wp--preset--color--base)"
+	}
+}

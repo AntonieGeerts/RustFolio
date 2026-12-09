@@ -1,0 +1,10 @@
+# Translation of RF MO in French
+msgid ""
+msgstr ""
+"PO-Revision-Date: 2024-05-06 07:08:09+0000\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Plural-Forms: nplurals=2; plural=n > 1;\n"
+"X-Generator: GlotPress/4.0.1\n"
+"Language: fr\n"
+"Project-Id-Version: RF MO\n"

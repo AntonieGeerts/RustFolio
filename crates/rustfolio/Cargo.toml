@@ -1,0 +1,80 @@
+[package]
+name = "rustfolio"
+version.workspace = true
+edition.workspace = true
+description = "RustFolio — WordPress, rewritten in Rust"
+
+[lib]
+name = "rustfolio"
+path = "src/lib.rs"
+
+[[bin]]
+name = "rustfolio"
+path = "src/main.rs"
+
+[dependencies]
+rf-core.workspace = true
+# Wave 1.
+rf-formatting.workspace = true
+rf-l10n.workspace = true
+rf-models.workspace = true
+rf-auth.workspace = true
+rf-schema.workspace = true
+rf-html.workspace = true
+rf-blocks.workspace = true
+rf-themejson.workspace = true
+rf-assets.workspace = true
+# Wave 2.
+rf-query.workspace = true
+rf-rewrite.workspace = true
+rf-theme.workspace = true
+rf-supports.workspace = true
+rf-rest.workspace = true
+rf-media.workspace = true
+rf-login.workspace = true
+rf-admin.workspace = true
+rf-xmlrpc.workspace = true
+# Wave 3.
+rf-blocklib-site.workspace = true
+rf-blocklib-query.workspace = true
+rf-blocklib-content.workspace = true
+rf-frontend.workspace = true
+rf-feeds.workspace = true
+rf-rest-site.workspace = true
+rf-widgets.workspace = true
+rf-admin-content.workspace = true
+rf-admin-site.workspace = true
+# Side crates.
+rf-install.workspace = true
+axum.workspace = true
+tokio.workspace = true
+tower-http.workspace = true
+tracing.workspace = true
+tracing-subscriber.workspace = true
+mime_guess.workspace = true
+serde_json.workspace = true
+indexmap.workspace = true
+percent-encoding.workspace = true
+chrono.workspace = true
+multer = "3"
+hyper = { version = "1", features = ["server", "http1", "http2"] }
+hyper-util = { version = "0.1", features = ["server-auto", "tokio", "http1", "http2"] }
+tower = { version = "0.5", features = ["util"] }
+tokio-util = { version = "0.7", features = ["io"] }
+regex.workspace = true
+# `background_threads`: jemalloc returns freed memory to the OS from a background thread.
+tikv-jemallocator = { version = "0.7", optional = true, features = ["background_threads"] }
+futures-util = "0.3"
+httpdate = "1"
+bytes = "1"
+
+[features]
+default = ["jemalloc"]
+# jemalloc as the global allocator of the server binary (`--no-default-features`: system malloc).
+jemalloc = ["dep:tikv-jemallocator"]
+
+[dev-dependencies]
+ureq.workspace = true
+
+[lints]
+workspace = true

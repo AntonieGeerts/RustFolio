@@ -1,0 +1,36 @@
+[package]
+name = "rf-media"
+version.workspace = true
+edition.workspace = true
+
+[dependencies]
+rf-core.workspace = true
+rf-formatting.workspace = true
+rf-l10n.workspace = true
+rf-models.workspace = true
+rf-auth.workspace = true
+rf-html.workspace = true
+rf-blocks.workspace = true
+rf-assets.workspace = true
+serde.workspace = true
+serde_json.workspace = true
+indexmap.workspace = true
+regex.workspace = true
+fancy-regex.workspace = true
+once_cell.workspace = true
+tracing.workspace = true
+ureq.workspace = true
+kamadak-exif.workspace = true
+chrono.workspace = true
+rand.workspace = true
+quick-xml.workspace = true
+percent-encoding.workspace = true
+# Only the codecs WP_Image_Editor_GD handles (GD: jpeg, png, gif, webp; bmp/ico decode for
+# getimagesize-style probing). AVIF needs a native decoder and is not enabled.
+image = { version = "0.25", default-features = false, features = ["jpeg", "png", "gif", "webp", "bmp", "ico"] }
+
+[dev-dependencies]
+tempfile.workspace = true
+
+[lints]
+workspace = true

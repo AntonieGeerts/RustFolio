@@ -1,0 +1,33 @@
+[package]
+name = "rf-feeds"
+version.workspace = true
+edition.workspace = true
+
+[dependencies]
+rf-core.workspace = true
+rf-formatting.workspace = true
+rf-l10n.workspace = true
+rf-models.workspace = true
+rf-auth.workspace = true
+rf-assets.workspace = true
+rf-query.workspace = true
+rf-rewrite.workspace = true
+rf-media.workspace = true
+rf-rest.workspace = true
+rf-login.workspace = true
+serde.workspace = true
+serde_json.workspace = true
+indexmap.workspace = true
+regex.workspace = true
+once_cell.workspace = true
+tracing.workspace = true
+chrono.workspace = true
+
+[dev-dependencies]
+# The full application (integration tests through the real bootstrap / dispatch).
+rustfolio = { path = "../rustfolio" }
+rf-admin.workspace = true
+ureq.workspace = true
+
+[lints]
+workspace = true

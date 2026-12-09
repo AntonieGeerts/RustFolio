@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta name="viewport" content="width=device-width" />
+	<meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+	<meta name="robots" content="noindex,nofollow" />
+	<title>RustFolio &#8250; ReadMe</title>
+	<link rel="stylesheet" href="wp-admin/css/install.css?ver=20100228" />
+	<style>#logo a{background-image:url(wp-includes/images/rustfolio/rustfolio-mark-168.png);background-size:84px;}</style>
+</head>
+<body>
+<h1 id="logo">
+	<a href="https://github.com/AntonieGeerts/RustFolio"><img alt="RustFolio" src="wp-includes/images/rustfolio/rustfolio-logo.png" style="width:100%;height:auto" /></a>
+</h1>
+<p style="text-align: center">Based on WordPress, rewritten in Rust &#8212; WordPress 7.1.5 compatible</p>
+
+<h2>First Things First</h2>
+<p>Welcome to RustFolio. RustFolio is based on WordPress 7.1.5 and rewritten in Rust: it uses the same database, the same URLs, the same block themes and the same REST and XML-RPC APIs, and it runs without PHP. One compiled server process serves your site, the admin and the API.</p>
+
+<h2>Installation</h2>
+<ol>
+	<li>Start the RustFolio server with its web root (the folder that contains <code>wp-admin</code>, <code>wp-includes</code> and <code>wp-content</code>).</li>
+	<li>Open <span class="file"><a href="wp-admin/setup-config.php">wp-admin/setup-config.php</a></span> in your browser. It will take you through the process to set up a <code>wp-config.php</code> file with your database connection details (MySQL or MariaDB).
+		<ol>
+			<li>If you prefer, copy <code>wp-config-sample.php</code> to <code>wp-config.php</code> and fill in your database connection details with a text editor, then restart RustFolio.</li>
+		</ol>
+	</li>
+	<li>Once the configuration file is set up, the installer will set up the tables needed for your site. If there is an error, double check your <code>wp-config.php</code> file, and try again.</li>
+	<li><strong>If you did not enter a password, note the password given to you.</strong> If you did not provide a username, it will be <code>admin</code>.</li>
+	<li>The installer should then send you to the <a href="wp-login.php">login page</a>. Sign in with the username and password you chose during the installation.</li>
+</ol>
+
+<h2>Using an existing site&#8217;s database</h2>
+<p>RustFolio reads and writes the database of WordPress 7.1.5 unchanged. Point <code>wp-config.php</code> at the database of an existing site (work on a copy first) and RustFolio serves it. Older databases are upgraded by <a href="wp-admin/upgrade.php">wp-admin/upgrade.php</a>.</p>
+<p>Block themes work as they are. PHP plugins and classic PHP themes do not run in RustFolio.</p>
+
+<h2>Updating</h2>
+<ol>
+	<li>Stop the server, back up your database and the <code>wp-content</code> folder.</li>
+	<li>Replace the RustFolio binary and the <code>wp-admin</code> and <code>wp-includes</code> folders with the new release.</li>
+	<li>Start the server and open <span class="file"><a href="wp-admin/upgrade.php">wp-admin/upgrade.php</a></span> if you are asked to update the database.</li>
+</ol>
+
+<h2>Migrating from other systems</h2>
+<p>RustFolio can import WordPress export files (WXR). Use <a href="wp-admin/import.php">the import tools</a> once your site is installed.</p>
+
+<h2>System Requirements</h2>
+<ul>
+	<li>Linux on x86_64 (other platforms: build from source with a current stable <a href="https://www.rust-lang.org/">Rust</a> toolchain).</li>
+	<li><a href="https://www.mysql.com/">MySQL</a> version <strong>8.0</strong> or greater OR <a href="https://mariadb.org/">MariaDB</a> version <strong>10.11</strong> or greater.</li>
+	<li>No PHP is needed.</li>
+</ul>
+
+<h3>Recommendations</h3>
+<ul>
+	<li>A reverse proxy (nginx, Caddy, Apache) in front of RustFolio for <abbr>HTTPS</abbr>.</li>
+	<li>An SMTP server for outgoing email; without one, undeliverable messages are written to <code>rustfolio-mail.log</code> next to the web root.</li>
+</ul>
+
+<h2>Online Resources</h2>
+<dl>
+	<dt><a href="https://github.com/AntonieGeerts/RustFolio">The RustFolio project</a></dt>
+		<dd>Source code, release notes, known limitations and the issue tracker.</dd>
+	<dt><a href="https://wordpress.org/documentation/">WordPress.org documentation</a></dt>
+		<dd>The admin screens and the block editor work as in WordPress 7.1.5, so its user documentation applies to RustFolio too.</dd>
+</dl>
+
+<h2>Credits</h2>
+<p>RustFolio is based on WordPress. Its screens, block editor, themes, translations and the JavaScript and CSS it serves are the work of the WordPress contributors (see <a href="https://wordpress.org/about/">wordpress.org/about</a>). The WordPress project itself continued b2/caf&#233;log by Michel Valdrighi.</p>
+<p>WordPress is a trademark of the WordPress Foundation. RustFolio is an independent project and is not endorsed by the WordPress Foundation.</p>
+
+<h2>License</h2>
+<p>RustFolio is free software, and is released under the terms of the <abbr>GPL</abbr> (GNU General Public License) version 2 or (at your option) any later version. See <a href="license.txt">license.txt</a>.</p>
+
+</body>
+</html>

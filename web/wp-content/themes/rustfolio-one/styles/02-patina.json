@@ -1,0 +1,81 @@
+{
+	"$schema": "https://schemas.wp.org/wp/6.7/theme.json",
+	"version": 3,
+	"title": "Patina",
+	"settings": {
+		"color": {
+			"palette": [
+				{
+					"color": "#F5F7F4",
+					"name": "Base",
+					"slug": "base"
+				},
+				{
+					"color": "#E8EEEA",
+					"name": "Base 2",
+					"slug": "base-2"
+				},
+				{
+					"color": "#15211F",
+					"name": "Contrast",
+					"slug": "contrast"
+				},
+				{
+					"color": "#4C5B57",
+					"name": "Contrast 2",
+					"slug": "contrast-2"
+				},
+				{
+					"color": "#1D6B66",
+					"name": "Accent 1",
+					"slug": "accent-1"
+				},
+				{
+					"color": "#124D49",
+					"name": "Accent 2",
+					"slug": "accent-2"
+				},
+				{
+					"color": "#E58A4B",
+					"name": "Accent 3",
+					"slug": "accent-3"
+				},
+				{
+					"color": "#CFE5DF",
+					"name": "Accent 4",
+					"slug": "accent-4"
+				},
+				{
+					"color": "#1E2B29",
+					"name": "Accent 5",
+					"slug": "accent-5"
+				},
+				{
+					"color": "#D3DED9",
+					"name": "Accent 6",
+					"slug": "accent-6"
+				}
+			]
+		},
+		"custom": {
+			"code": {
+				"background": "#15211F",
+				"text": "#E8EEEA",
+				"accent": "#E58A4B"
+			},
+			"font": {
+				"heading": "var(--wp--preset--font-family--manrope)"
+			}
+		}
+	},
+	"styles": {
+		"elements": {
+			"heading": {
+				"typography": {
+					"fontWeight": "700",
+					"letterSpacing": "-0.02em"
+				}
+			}
+		}
+	}
+}

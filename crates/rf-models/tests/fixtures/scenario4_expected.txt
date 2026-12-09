@@ -1,0 +1,4 @@
+["tpl",["single","single-2","single-3","single"]]
+["part",[true,25,true]]
+["fontdir",{"path":"ABS/wp-content/uploads/fonts","url":"HOME/wp-content/uploads/fonts","subdir":"","basedir":"ABS/wp-content/uploads/fonts","baseurl":"HOME/wp-content/uploads/fonts","error":false}]
+["entities",["a &#8364; b &#8211; ","&#8482;"]]

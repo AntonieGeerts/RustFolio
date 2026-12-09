@@ -1,0 +1,22 @@
+[package]
+name = "rf-formatting"
+version.workspace = true
+edition.workspace = true
+
+[dependencies]
+rf-core.workspace = true
+serde.workspace = true
+serde_json.workspace = true
+indexmap.workspace = true
+regex.workspace = true
+once_cell.workspace = true
+tracing.workspace = true
+percent-encoding.workspace = true
+unicode-normalization.workspace = true
+url.workspace = true
+rand.workspace = true
+chrono.workspace = true
+chrono-tz.workspace = true
+
+[lints]
+workspace = true

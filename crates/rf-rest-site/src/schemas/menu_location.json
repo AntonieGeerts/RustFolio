@@ -1,0 +1,37 @@
+{
+ "$schema": "http://json-schema.org/draft-04/schema#",
+ "title": "menu-location",
+ "type": "object",
+ "properties": {
+  "name": {
+   "description": "The name of the menu location.",
+   "type": "string",
+   "context": [
+    "embed",
+    "view",
+    "edit"
+   ],
+   "readonly": true
+  },
+  "description": {
+   "description": "The description of the menu location.",
+   "type": "string",
+   "context": [
+    "embed",
+    "view",
+    "edit"
+   ],
+   "readonly": true
+  },
+  "menu": {
+   "description": "The ID of the assigned menu.",
+   "type": "integer",
+   "context": [
+    "embed",
+    "view",
+    "edit"
+   ],
+   "readonly": true
+  }
+ }
+}

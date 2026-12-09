@@ -1,0 +1,2 @@
+<?php
+return ['language'=>'ar','plural-forms'=>'nplurals=6; plural=(n == 0) ? 0 : ((n == 1) ? 1 : ((n == 2) ? 2 : ((n % 100 >= 3 && n % 100 <= 10) ? 3 : ((n % 100 >= 11 && n % 100 <= 99) ? 4 : 5))));','messages'=>['text direction'."\4".'ltr'=>'rtl','number_format_thousands_sep'=>'number_format_thousands_sep',', '=>'، ','%s item'=>'0 %s'."\0".'1 %s'."\0".'2 %s'."\0".'3 %s'."\0".'4 %s'."\0".'5 %s']];

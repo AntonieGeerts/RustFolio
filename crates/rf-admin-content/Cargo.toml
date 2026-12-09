@@ -1,0 +1,34 @@
+[package]
+name = "rf-admin-content"
+version.workspace = true
+edition.workspace = true
+
+[dependencies]
+rf-core.workspace = true
+rf-formatting.workspace = true
+rf-l10n.workspace = true
+rf-models.workspace = true
+rf-auth.workspace = true
+rf-html.workspace = true
+rf-blocks.workspace = true
+rf-themejson.workspace = true
+rf-assets.workspace = true
+rf-query.workspace = true
+rf-rewrite.workspace = true
+rf-theme.workspace = true
+rf-rest.workspace = true
+rf-media.workspace = true
+rf-admin.workspace = true
+serde.workspace = true
+serde_json.workspace = true
+indexmap.workspace = true
+regex.workspace = true
+once_cell.workspace = true
+tracing.workspace = true
+
+[dev-dependencies]
+rustfolio = { path = "../rustfolio" }
+regex.workspace = true
+
+[lints]
+workspace = true

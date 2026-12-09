@@ -1,0 +1,20 @@
+# build output
+/target*/
+# local runtime state
+/.run/
+/bench/.run/
+*.log
+# site-specific config and content (created by the setup wizard)
+/web/wp-config.php
+/web/wp-content/uploads/*
+!/web/wp-content/uploads/index.php
+# differential-test artefacts
+/crates/rf-difftest/reports/
+/crates/rf-difftest/env/state/
+# local notes, dumps, secrets
+/START-HERE-SETUP.md
+*.sql.gz
+.env
+.env.*
+node_modules/
+*:Zone.Identifier

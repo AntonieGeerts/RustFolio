@@ -1,0 +1,210 @@
+# cargo-deny configuration (`cargo deny check`): advisories, licences, bans, sources.
+[graph]
+all-features = false
+
+[advisories]
+# RustSec advisory DB; vulnerabilities always fail. The two "unmaintained" notices below are
+# accepted for now: chrono/chrono-tz are used by 41 source files in 16 crates (WP date()/
+# timezone parity); replacing them (jiff/time) is a cross-lane migration, tracked separately.
+ignore = [
+    { id = "RUSTSEC-2026-0543", reason = "chrono unmaintained; no vulnerability; migration pending" },
+    { id = "RUSTSEC-2026-0555", reason = "chrono-tz unmaintained; no vulnerability; migration pending" },
+]
+
+[licenses]
+# Permissive / weak-copyleft licences of the dependency graph, plus GPL-2.0-or-later for
+# the RustFolio crates themselves (a WordPress derivative). LGPL-2.1-or-later is only an
+# alternative in r-efi's "MIT OR Apache-2.0 OR LGPL" expression (UEFI-only, never built).
+allow = [
+    "0BSD",
+    "Apache-2.0",
+    "Apache-2.0 WITH LLVM-exception",
+    "BSD-2-Clause",
+    "BSD-3-Clause",
+    "BSL-1.0",
+    "CC0-1.0",
+    "CDLA-Permissive-2.0",
+    "ISC",
+    "LGPL-2.1-or-later",
+    "MIT",
+    "MIT-0",
+    "Unicode-3.0",
+    "Unlicense",
+    "Zlib",
+    "GPL-2.0-or-later",
+]
+confidence-threshold = 0.9
+
+# webpki 0.22.4 (via mysql 28) ships no `license` field; its LICENSE file is ISC-style.
+[[licenses.clarify]]
+crate = "webpki"
+expression = "ISC"
+license-files = []
+
+# The workspace crates carry no `license` field (their manifests belong to other lanes);
+# they are GPL-2.0-or-later like WordPress.
+[[licenses.clarify]]
+crate = "rf-admin"
+expression = "GPL-2.0-or-later"
+license-files = []
+
+[[licenses.clarify]]
+crate = "rf-admin-content"
+expression = "GPL-2.0-or-later"
+license-files = []
+
+[[licenses.clarify]]
+crate = "rf-admin-site"
+expression = "GPL-2.0-or-later"
+license-files = []
+
+[[licenses.clarify]]
+crate = "rf-assets"
+expression = "GPL-2.0-or-later"
+license-files = []
+
+[[licenses.clarify]]
+crate = "rf-auth"
+expression = "GPL-2.0-or-later"
+license-files = []
+
+[[licenses.clarify]]
+crate = "rf-blocklib-content"
+expression = "GPL-2.0-or-later"
+license-files = []
+
+[[licenses.clarify]]
+crate = "rf-blocklib-query"
+expression = "GPL-2.0-or-later"
+license-files = []
+
+[[licenses.clarify]]
+crate = "rf-blocklib-site"
+expression = "GPL-2.0-or-later"
+license-files = []
+
+[[licenses.clarify]]
+crate = "rf-blocks"
+expression = "GPL-2.0-or-later"
+license-files = []
+
+[[licenses.clarify]]
+crate = "rf-core"
+expression = "GPL-2.0-or-later"
+license-files = []
+
+[[licenses.clarify]]
+crate = "rf-difftest"
+expression = "GPL-2.0-or-later"
+license-files = []
+
+[[licenses.clarify]]
+crate = "rf-feeds"
+expression = "GPL-2.0-or-later"
+license-files = []
+
+[[licenses.clarify]]
+crate = "rf-formatting"
+expression = "GPL-2.0-or-later"
+license-files = []
+
+[[licenses.clarify]]
+crate = "rf-frontend"
+expression = "GPL-2.0-or-later"
+license-files = []
+
+[[licenses.clarify]]
+crate = "rf-html"
+expression = "GPL-2.0-or-later"
+license-files = []
+
+[[licenses.clarify]]
+crate = "rf-install"
+expression = "GPL-2.0-or-later"
+license-files = []
+
+[[licenses.clarify]]
+crate = "rf-l10n"
+expression = "GPL-2.0-or-later"
+license-files = []
+
+[[licenses.clarify]]
+crate = "rf-login"
+expression = "GPL-2.0-or-later"
+license-files = []
+
+[[licenses.clarify]]
+crate = "rf-media"
+expression = "GPL-2.0-or-later"
+license-files = []
+
+[[licenses.clarify]]
+crate = "rf-models"
+expression = "GPL-2.0-or-later"
+license-files = []
+
+[[licenses.clarify]]
+crate = "rf-query"
+expression = "GPL-2.0-or-later"
+license-files = []
+
+[[licenses.clarify]]
+crate = "rf-rest"
+expression = "GPL-2.0-or-later"
+license-files = []
+
+[[licenses.clarify]]
+crate = "rf-rest-site"
+expression = "GPL-2.0-or-later"
+license-files = []
+
+[[licenses.clarify]]
+crate = "rf-rewrite"
+expression = "GPL-2.0-or-later"
+license-files = []
+
+[[licenses.clarify]]
+crate = "rf-schema"
+expression = "GPL-2.0-or-later"
+license-files = []
+
+[[licenses.clarify]]
+crate = "rf-supports"
+expression = "GPL-2.0-or-later"
+license-files = []
+
+[[licenses.clarify]]
+crate = "rf-theme"
+expression = "GPL-2.0-or-later"
+license-files = []
+
+[[licenses.clarify]]
+crate = "rf-themejson"
+expression = "GPL-2.0-or-later"
+license-files = []
+
+[[licenses.clarify]]
+crate = "rf-widgets"
+expression = "GPL-2.0-or-later"
+license-files = []
+
+[[licenses.clarify]]
+crate = "rf-xmlrpc"
+expression = "GPL-2.0-or-later"
+license-files = []
+
+[[licenses.clarify]]
+crate = "rustfolio"
+expression = "GPL-2.0-or-later"
+license-files = []
+
+[bans]
+multiple-versions = "allow"
+# Workspace crates use path dependencies (`rf-core.workspace = true`), which cargo-deny counts
+# as wildcards because the crates are not `publish = false`; all registry deps are versioned.
+wildcards = "allow"
+
+[sources]
+unknown-registry = "deny"
+unknown-git = "deny"
+allow-registry = ["https://github.com/rust-lang/crates.io-index"]

@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="402" viewBox="0 0 860 402" font-family="Helvetica, Arial, sans-serif" font-size="12">
+<rect width="860" height="402" fill="#ffffff"/>
+<text x="190" y="22" font-size="15" font-weight="bold" fill="#222">RustFolio throughput relative to PHP WordPress, concurrency 32</text>
+<text x="190" y="40" fill="#777">left of 1×: PHP faster · right of 1×: RustFolio faster (log scale)</text>
+<line x1="190.0" y1="46" x2="190.0" y2="372" stroke="#e3e3e3"/>
+<text x="190.0" y="388" text-anchor="middle" fill="#555">0.25×</text>
+<line x1="347.5" y1="46" x2="347.5" y2="372" stroke="#e3e3e3"/>
+<text x="347.5" y="388" text-anchor="middle" fill="#555">0.5×</text>
+<line x1="505.0" y1="46" x2="505.0" y2="372" stroke="#444"/>
+<text x="505.0" y="388" text-anchor="middle" fill="#555">1×</text>
+<line x1="662.5" y1="46" x2="662.5" y2="372" stroke="#e3e3e3"/>
+<text x="662.5" y="388" text-anchor="middle" fill="#555">2×</text>
+<line x1="820.0" y1="46" x2="820.0" y2="372" stroke="#e3e3e3"/>
+<text x="820.0" y="388" text-anchor="middle" fill="#555">4×</text>
+<text x="182" y="64" text-anchor="end" fill="#222">static-css</text>
+<rect x="505.0" y="52" width="66.8" height="16" fill="#d9622b"/>
+<text x="575.8" y="64" text-anchor="start" fill="#333">1.34×</text>
+<text x="182" y="90" text-anchor="end" fill="#222">login-page</text>
+<rect x="505.0" y="78" width="217.2" height="16" fill="#d9622b"/>
+<text x="726.2" y="90" text-anchor="start" fill="#333">2.60×</text>
+<text x="182" y="116" text-anchor="end" fill="#222">rest-posts</text>
+<rect x="472.8" y="104" width="32.2" height="16" fill="#4f6bed"/>
+<text x="468.8" y="116" text-anchor="end" fill="#333">0.87×</text>
+<text x="182" y="142" text-anchor="end" fill="#222">rest-posts-pretty</text>
+<rect x="477.4" y="130" width="27.6" height="16" fill="#4f6bed"/>
+<text x="473.4" y="142" text-anchor="end" fill="#333">0.89×</text>
+<text x="182" y="168" text-anchor="end" fill="#222">rest-post-single</text>
+<rect x="491.0" y="156" width="14.0" height="16" fill="#4f6bed"/>
+<text x="487.0" y="168" text-anchor="end" fill="#333">0.94×</text>
+<text x="182" y="194" text-anchor="end" fill="#222">rest-categories</text>
+<rect x="493.5" y="182" width="11.5" height="16" fill="#4f6bed"/>
+<text x="489.5" y="194" text-anchor="end" fill="#333">0.95×</text>
+<text x="182" y="220" text-anchor="end" fill="#222">rest-index</text>
+<rect x="505.0" y="208" width="3.6" height="16" fill="#d9622b"/>
+<text x="512.6" y="220" text-anchor="start" fill="#333">1.02×</text>
+<text x="182" y="246" text-anchor="end" fill="#222">xmlrpc-listmethods</text>
+<rect x="505.0" y="234" width="182.9" height="16" fill="#d9622b"/>
+<text x="691.9" y="246" text-anchor="start" fill="#333">2.24×</text>
+<text x="182" y="272" text-anchor="end" fill="#222">admin-dashboard</text>
+<rect x="505.0" y="260" width="2.3" height="16" fill="#d9622b"/>
+<text x="511.3" y="272" text-anchor="start" fill="#333">1.01×</text>
+<text x="182" y="298" text-anchor="end" fill="#222">admin-options-general</text>
+<rect x="263.6" y="286" width="241.4" height="16" fill="#4f6bed"/>
+<text x="259.6" y="298" text-anchor="end" fill="#333">0.35×</text>
+<text x="182" y="324" text-anchor="end" fill="#222">robots-query</text>
+<rect x="505.0" y="312" width="133.8" height="16" fill="#d9622b"/>
+<text x="642.8" y="324" text-anchor="start" fill="#333">1.80×</text>
+<text x="182" y="350" text-anchor="end" fill="#222">robots-txt</text>
+<rect x="505.0" y="338" width="111.1" height="16" fill="#d9622b"/>
+<text x="620.1" y="350" text-anchor="start" fill="#333">1.63×</text>
+</svg>

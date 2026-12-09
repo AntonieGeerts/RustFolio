@@ -1,0 +1,24 @@
+{
+	"$schema": "https://schemas.wp.org/wp/6.7/theme.json",
+	"version": 3,
+	"slug": "window",
+	"title": "Window",
+	"blockTypes": [
+		"core/group"
+	],
+	"styles": {
+		"border": {
+			"radius": "14px",
+			"color": "var:preset|color|contrast",
+			"width": "2px",
+			"style": "solid",
+			"top": {
+				"width": "1.9rem",
+				"color": "var:preset|color|contrast",
+				"style": "solid"
+			}
+		},
+		"shadow": "8px 8px 0 0 var(--wp--preset--color--accent-3)",
+		"css": "position:relative&::before{content:\"\";position:absolute;top:-1.9rem;left:0;width:4.5rem;height:1.9rem;background:radial-gradient(circle at 1.05rem 50%,var(--wp--preset--color--accent-3) .24rem,transparent .28rem),radial-gradient(circle at 1.85rem 50%,var(--wp--preset--color--accent-4) .24rem,transparent .28rem),radial-gradient(circle at 2.65rem 50%,var(--wp--preset--color--base) .24rem,transparent .28rem)}"
+	}
+}

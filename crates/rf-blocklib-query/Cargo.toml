@@ -1,0 +1,30 @@
+[package]
+name = "rf-blocklib-query"
+version.workspace = true
+edition.workspace = true
+
+[dependencies]
+rf-core.workspace = true
+rf-formatting.workspace = true
+rf-l10n.workspace = true
+rf-models.workspace = true
+rf-auth.workspace = true
+rf-html.workspace = true
+rf-blocks.workspace = true
+rf-themejson.workspace = true
+rf-assets.workspace = true
+rf-query.workspace = true
+rf-rewrite.workspace = true
+rf-media.workspace = true
+serde_json.workspace = true
+regex.workspace = true
+once_cell.workspace = true
+tracing.workspace = true
+quick-xml.workspace = true
+
+[dev-dependencies]
+# The full application (integration tests through the real bootstrap).
+rustfolio = { path = "../rustfolio" }
+
+[lints]
+workspace = true

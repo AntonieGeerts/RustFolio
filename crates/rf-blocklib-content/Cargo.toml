@@ -1,0 +1,34 @@
+[package]
+name = "rf-blocklib-content"
+version.workspace = true
+edition.workspace = true
+
+[dependencies]
+rf-core.workspace = true
+rf-auth.workspace = true
+# Wave 1.
+rf-formatting.workspace = true
+rf-l10n.workspace = true
+rf-models.workspace = true
+rf-html.workspace = true
+rf-blocks.workspace = true
+rf-themejson.workspace = true
+rf-assets.workspace = true
+# Wave 2.
+rf-query.workspace = true
+rf-rewrite.workspace = true
+rf-theme.workspace = true
+rf-media.workspace = true
+serde.workspace = true
+serde_json.workspace = true
+indexmap.workspace = true
+regex.workspace = true
+once_cell.workspace = true
+tracing.workspace = true
+
+[dev-dependencies]
+# The full application (tests render blocks inside the fully wired app).
+rustfolio = { path = "../rustfolio" }
+
+[lints]
+workspace = true

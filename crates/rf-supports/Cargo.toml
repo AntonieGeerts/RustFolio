@@ -1,0 +1,24 @@
+[package]
+name = "rf-supports"
+version.workspace = true
+edition.workspace = true
+
+[dependencies]
+rf-core.workspace = true
+rf-blocks.workspace = true
+rf-themejson.workspace = true
+rf-assets.workspace = true
+rf-html.workspace = true
+rf-formatting.workspace = true
+rf-models.workspace = true
+serde.workspace = true
+serde_json.workspace = true
+indexmap.workspace = true
+regex.workspace = true
+fancy-regex.workspace = true
+once_cell.workspace = true
+tracing.workspace = true
+
+
+[lints]
+workspace = true

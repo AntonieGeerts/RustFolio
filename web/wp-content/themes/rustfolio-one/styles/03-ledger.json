@@ -1,0 +1,133 @@
+{
+	"$schema": "https://schemas.wp.org/wp/6.7/theme.json",
+	"version": 3,
+	"title": "Ledger",
+	"settings": {
+		"color": {
+			"palette": [
+				{
+					"color": "#FFFDF7",
+					"name": "Base",
+					"slug": "base"
+				},
+				{
+					"color": "#F5F0E6",
+					"name": "Base 2",
+					"slug": "base-2"
+				},
+				{
+					"color": "#231F1C",
+					"name": "Contrast",
+					"slug": "contrast"
+				},
+				{
+					"color": "#5E5650",
+					"name": "Contrast 2",
+					"slug": "contrast-2"
+				},
+				{
+					"color": "#9E3B17",
+					"name": "Accent 1",
+					"slug": "accent-1"
+				},
+				{
+					"color": "#7A2C10",
+					"name": "Accent 2",
+					"slug": "accent-2"
+				},
+				{
+					"color": "#E9A06A",
+					"name": "Accent 3",
+					"slug": "accent-3"
+				},
+				{
+					"color": "#F3DCC6",
+					"name": "Accent 4",
+					"slug": "accent-4"
+				},
+				{
+					"color": "#2A2522",
+					"name": "Accent 5",
+					"slug": "accent-5"
+				},
+				{
+					"color": "#E6DDD0",
+					"name": "Accent 6",
+					"slug": "accent-6"
+				}
+			]
+		},
+		"custom": {
+			"code": {
+				"background": "#2A2522",
+				"text": "#F5F0E6",
+				"accent": "#E9A06A"
+			},
+			"font": {
+				"heading": "var(--wp--preset--font-family--literata)"
+			}
+		}
+	},
+	"styles": {
+		"typography": {
+			"fontFamily": "var:preset|font-family|literata",
+			"fontSize": "var:preset|font-size|medium",
+			"lineHeight": "1.7"
+		},
+		"elements": {
+			"heading": {
+				"typography": {
+					"fontFamily": "var:preset|font-family|literata",
+					"fontWeight": "600",
+					"letterSpacing": "-0.015em",
+					"lineHeight": "1.15"
+				}
+			},
+			"button": {
+				"border": {
+					"radius": "3px"
+				},
+				"typography": {
+					"fontFamily": "var:preset|font-family|instrument-sans",
+					"fontWeight": "600"
+				}
+			}
+		},
+		"blocks": {
+			"core/site-title": {
+				"typography": {
+					"fontFamily": "var:preset|font-family|literata",
+					"fontWeight": "700",
+					"letterSpacing": "-0.01em"
+				}
+			},
+			"core/navigation": {
+				"typography": {
+					"fontFamily": "var:preset|font-family|instrument-sans"
+				}
+			},
+			"core/pullquote": {
+				"typography": {
+					"fontFamily": "var:preset|font-family|literata",
+					"fontStyle": "italic",
+					"fontWeight": "400"
+				}
+			},
+			"core/quote": {
+				"typography": {
+					"fontStyle": "italic"
+				}
+			},
+			"core/post-navigation-link": {
+				"typography": {
+					"fontFamily": "var:preset|font-family|literata"
+				}
+			},
+			"core/comment-author-name": {
+				"typography": {
+					"fontFamily": "var:preset|font-family|literata"
+				}
+			}
+		}
+	}
+}

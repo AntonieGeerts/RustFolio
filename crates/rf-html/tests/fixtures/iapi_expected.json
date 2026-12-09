@@ -1,0 +1,1046 @@
+[
+    [
+        "<div data-wp-interactive=\"myPlugin\"><a data-wp-bind--hidden=\"state.open\" hidden>x</a></div>",
+        "{\"state\":{\"myPlugin\":{\"open\":true,\"closed\":false,\"text\":\"Hello \\u003Cb\\u003E&amp;\\u003C/b\\u003E\",\"num\":42,\"float\":1.5,\"whole\":2,\"zero\":0,\"empty\":\"\",\"str0\":\"0\",\"list\":[\"a\",\"b\",\"c\"],\"obj\":{\"a\":1,\"nested\":{\"deep\":\"yes\"}},\"url\":\"https://example.com/?a=1&b=2\",\"color\":\"red\",\"items\":[{\"id\":1,\"name\":\"One\"},{\"id\":2,\"name\":\"Two\"}],\"nullv\":null,\"cls\":\"is-active\"}}}"
+    ],
+    [
+        "<div data-wp-interactive=\"myPlugin\"><a data-wp-bind--aria-expanded=\"state.open\" aria-expanded=\"true\">x</a></div>",
+        "{\"state\":{\"myPlugin\":{\"open\":true,\"closed\":false,\"text\":\"Hello \\u003Cb\\u003E&amp;\\u003C/b\\u003E\",\"num\":42,\"float\":1.5,\"whole\":2,\"zero\":0,\"empty\":\"\",\"str0\":\"0\",\"list\":[\"a\",\"b\",\"c\"],\"obj\":{\"a\":1,\"nested\":{\"deep\":\"yes\"}},\"url\":\"https://example.com/?a=1&b=2\",\"color\":\"red\",\"items\":[{\"id\":1,\"name\":\"One\"},{\"id\":2,\"name\":\"Two\"}],\"nullv\":null,\"cls\":\"is-active\"}}}"
+    ],
+    [
+        "<div data-wp-interactive=\"myPlugin\"><a data-wp-bind--data-x=\"state.open\" data-x=\"true\">x</a></div>",
+        "{\"state\":{\"myPlugin\":{\"open\":true,\"closed\":false,\"text\":\"Hello \\u003Cb\\u003E&amp;\\u003C/b\\u003E\",\"num\":42,\"float\":1.5,\"whole\":2,\"zero\":0,\"empty\":\"\",\"str0\":\"0\",\"list\":[\"a\",\"b\",\"c\"],\"obj\":{\"a\":1,\"nested\":{\"deep\":\"yes\"}},\"url\":\"https://example.com/?a=1&b=2\",\"color\":\"red\",\"items\":[{\"id\":1,\"name\":\"One\"},{\"id\":2,\"name\":\"Two\"}],\"nullv\":null,\"cls\":\"is-active\"}}}"
+    ],
+    [
+        "<div data-wp-interactive=\"myPlugin\"><a data-wp-bind--href=\"state.open\" href>x</a></div>",
+        "{\"state\":{\"myPlugin\":{\"open\":true,\"closed\":false,\"text\":\"Hello \\u003Cb\\u003E&amp;\\u003C/b\\u003E\",\"num\":42,\"float\":1.5,\"whole\":2,\"zero\":0,\"empty\":\"\",\"str0\":\"0\",\"list\":[\"a\",\"b\",\"c\"],\"obj\":{\"a\":1,\"nested\":{\"deep\":\"yes\"}},\"url\":\"https://example.com/?a=1&b=2\",\"color\":\"red\",\"items\":[{\"id\":1,\"name\":\"One\"},{\"id\":2,\"name\":\"Two\"}],\"nullv\":null,\"cls\":\"is-active\"}}}"
+    ],
+    [
+        "<div data-wp-interactive=\"myPlugin\"><a data-wp-bind--value=\"state.open\" value>x</a></div>",
+        "{\"state\":{\"myPlugin\":{\"open\":true,\"closed\":false,\"text\":\"Hello \\u003Cb\\u003E&amp;\\u003C/b\\u003E\",\"num\":42,\"float\":1.5,\"whole\":2,\"zero\":0,\"empty\":\"\",\"str0\":\"0\",\"list\":[\"a\",\"b\",\"c\"],\"obj\":{\"a\":1,\"nested\":{\"deep\":\"yes\"}},\"url\":\"https://example.com/?a=1&b=2\",\"color\":\"red\",\"items\":[{\"id\":1,\"name\":\"One\"},{\"id\":2,\"name\":\"Two\"}],\"nullv\":null,\"cls\":\"is-active\"}}}"
+    ],
+    [
+        "<div data-wp-interactive=\"myPlugin\"><a data-wp-bind--title=\"state.open\" title>x</a></div>",
+        "{\"state\":{\"myPlugin\":{\"open\":true,\"closed\":false,\"text\":\"Hello \\u003Cb\\u003E&amp;\\u003C/b\\u003E\",\"num\":42,\"float\":1.5,\"whole\":2,\"zero\":0,\"empty\":\"\",\"str0\":\"0\",\"list\":[\"a\",\"b\",\"c\"],\"obj\":{\"a\":1,\"nested\":{\"deep\":\"yes\"}},\"url\":\"https://example.com/?a=1&b=2\",\"color\":\"red\",\"items\":[{\"id\":1,\"name\":\"One\"},{\"id\":2,\"name\":\"Two\"}],\"nullv\":null,\"cls\":\"is-active\"}}}"
+    ],
+    [
+        "<div data-wp-interactive=\"myPlugin\"><a data-wp-bind--hidden=\"state.closed\" >x</a></div>",
+        "{\"state\":{\"myPlugin\":{\"open\":true,\"closed\":false,\"text\":\"Hello \\u003Cb\\u003E&amp;\\u003C/b\\u003E\",\"num\":42,\"float\":1.5,\"whole\":2,\"zero\":0,\"empty\":\"\",\"str0\":\"0\",\"list\":[\"a\",\"b\",\"c\"],\"obj\":{\"a\":1,\"nested\":{\"deep\":\"yes\"}},\"url\":\"https://example.com/?a=1&b=2\",\"color\":\"red\",\"items\":[{\"id\":1,\"name\":\"One\"},{\"id\":2,\"name\":\"Two\"}],\"nullv\":null,\"cls\":\"is-active\"}}}"
+    ],
+    [
+        "<div data-wp-interactive=\"myPlugin\"><a data-wp-bind--aria-expanded=\"state.closed\" aria-expanded=\"false\">x</a></div>",
+        "{\"state\":{\"myPlugin\":{\"open\":true,\"closed\":false,\"text\":\"Hello \\u003Cb\\u003E&amp;\\u003C/b\\u003E\",\"num\":42,\"float\":1.5,\"whole\":2,\"zero\":0,\"empty\":\"\",\"str0\":\"0\",\"list\":[\"a\",\"b\",\"c\"],\"obj\":{\"a\":1,\"nested\":{\"deep\":\"yes\"}},\"url\":\"https://example.com/?a=1&b=2\",\"color\":\"red\",\"items\":[{\"id\":1,\"name\":\"One\"},{\"id\":2,\"name\":\"Two\"}],\"nullv\":null,\"cls\":\"is-active\"}}}"
+    ],
+    [
+        "<div data-wp-interactive=\"myPlugin\"><a data-wp-bind--data-x=\"state.closed\" data-x=\"false\">x</a></div>",
+        "{\"state\":{\"myPlugin\":{\"open\":true,\"closed\":false,\"text\":\"Hello \\u003Cb\\u003E&amp;\\u003C/b\\u003E\",\"num\":42,\"float\":1.5,\"whole\":2,\"zero\":0,\"empty\":\"\",\"str0\":\"0\",\"list\":[\"a\",\"b\",\"c\"],\"obj\":{\"a\":1,\"nested\":{\"deep\":\"yes\"}},\"url\":\"https://example.com/?a=1&b=2\",\"color\":\"red\",\"items\":[{\"id\":1,\"name\":\"One\"},{\"id\":2,\"name\":\"Two\"}],\"nullv\":null,\"cls\":\"is-active\"}}}"
+    ],
+    [
+        "<div data-wp-interactive=\"myPlugin\"><a data-wp-bind--href=\"state.closed\" >x</a></div>",
+        "{\"state\":{\"myPlugin\":{\"open\":true,\"closed\":false,\"text\":\"Hello \\u003Cb\\u003E&amp;\\u003C/b\\u003E\",\"num\":42,\"float\":1.5,\"whole\":2,\"zero\":0,\"empty\":\"\",\"str0\":\"0\",\"list\":[\"a\",\"b\",\"c\"],\"obj\":{\"a\":1,\"nested\":{\"deep\":\"yes\"}},\"url\":\"https://example.com/?a=1&b=2\",\"color\":\"red\",\"items\":[{\"id\":1,\"name\":\"One\"},{\"id\":2,\"name\":\"Two\"}],\"nullv\":null,\"cls\":\"is-active\"}}}"
+    ],
+    [
+        "<div data-wp-interactive=\"myPlugin\"><a data-wp-bind--value=\"state.closed\" >x</a></div>",
+        "{\"state\":{\"myPlugin\":{\"open\":true,\"closed\":false,\"text\":\"Hello \\u003Cb\\u003E&amp;\\u003C/b\\u003E\",\"num\":42,\"float\":1.5,\"whole\":2,\"zero\":0,\"empty\":\"\",\"str0\":\"0\",\"list\":[\"a\",\"b\",\"c\"],\"obj\":{\"a\":1,\"nested\":{\"deep\":\"yes\"}},\"url\":\"https://example.com/?a=1&b=2\",\"color\":\"red\",\"items\":[{\"id\":1,\"name\":\"One\"},{\"id\":2,\"name\":\"Two\"}],\"nullv\":null,\"cls\":\"is-active\"}}}"
+    ],
+    [
+        "<div data-wp-interactive=\"myPlugin\"><a data-wp-bind--title=\"state.closed\" >x</a></div>",
+        "{\"state\":{\"myPlugin\":{\"open\":true,\"closed\":false,\"text\":\"Hello \\u003Cb\\u003E&amp;\\u003C/b\\u003E\",\"num\":42,\"float\":1.5,\"whole\":2,\"zero\":0,\"empty\":\"\",\"str0\":\"0\",\"list\":[\"a\",\"b\",\"c\"],\"obj\":{\"a\":1,\"nested\":{\"deep\":\"yes\"}},\"url\":\"https://example.com/?a=1&b=2\",\"color\":\"red\",\"items\":[{\"id\":1,\"name\":\"One\"},{\"id\":2,\"name\":\"Two\"}],\"nullv\":null,\"cls\":\"is-active\"}}}"
+    ],
+    [
+        "<div data-wp-interactive=\"myPlugin\"><a data-wp-bind--hidden=\"!state.open\" >x</a></div>",
+        "{\"state\":{\"myPlugin\":{\"open\":true,\"closed\":false,\"text\":\"Hello \\u003Cb\\u003E&amp;\\u003C/b\\u003E\",\"num\":42,\"float\":1.5,\"whole\":2,\"zero\":0,\"empty\":\"\",\"str0\":\"0\",\"list\":[\"a\",\"b\",\"c\"],\"obj\":{\"a\":1,\"nested\":{\"deep\":\"yes\"}},\"url\":\"https://example.com/?a=1&b=2\",\"color\":\"red\",\"items\":[{\"id\":1,\"name\":\"One\"},{\"id\":2,\"name\":\"Two\"}],\"nullv\":null,\"cls\":\"is-active\"}}}"
+    ],
+    [
+        "<div data-wp-interactive=\"myPlugin\"><a data-wp-bind--aria-expanded=\"!state.open\" aria-expanded=\"false\">x</a></div>",
+        "{\"state\":{\"myPlugin\":{\"open\":true,\"closed\":false,\"text\":\"Hello \\u003Cb\\u003E&amp;\\u003C/b\\u003E\",\"num\":42,\"float\":1.5,\"whole\":2,\"zero\":0,\"empty\":\"\",\"str0\":\"0\",\"list\":[\"a\",\"b\",\"c\"],\"obj\":{\"a\":1,\"nested\":{\"deep\":\"yes\"}},\"url\":\"https://example.com/?a=1&b=2\",\"color\":\"red\",\"items\":[{\"id\":1,\"name\":\"One\"},{\"id\":2,\"name\":\"Two\"}],\"nullv\":null,\"cls\":\"is-active\"}}}"
+    ],
+    [
+        "<div data-wp-interactive=\"myPlugin\"><a data-wp-bind--data-x=\"!state.open\" data-x=\"false\">x</a></div>",
+        "{\"state\":{\"myPlugin\":{\"open\":true,\"closed\":false,\"text\":\"Hello \\u003Cb\\u003E&amp;\\u003C/b\\u003E\",\"num\":42,\"float\":1.5,\"whole\":2,\"zero\":0,\"empty\":\"\",\"str0\":\"0\",\"list\":[\"a\",\"b\",\"c\"],\"obj\":{\"a\":1,\"nested\":{\"deep\":\"yes\"}},\"url\":\"https://example.com/?a=1&b=2\",\"color\":\"red\",\"items\":[{\"id\":1,\"name\":\"One\"},{\"id\":2,\"name\":\"Two\"}],\"nullv\":null,\"cls\":\"is-active\"}}}"
+    ],
+    [
+        "<div data-wp-interactive=\"myPlugin\"><a data-wp-bind--href=\"!state.open\" >x</a></div>",
+        "{\"state\":{\"myPlugin\":{\"open\":true,\"closed\":false,\"text\":\"Hello \\u003Cb\\u003E&amp;\\u003C/b\\u003E\",\"num\":42,\"float\":1.5,\"whole\":2,\"zero\":0,\"empty\":\"\",\"str0\":\"0\",\"list\":[\"a\",\"b\",\"c\"],\"obj\":{\"a\":1,\"nested\":{\"deep\":\"yes\"}},\"url\":\"https://example.com/?a=1&b=2\",\"color\":\"red\",\"items\":[{\"id\":1,\"name\":\"One\"},{\"id\":2,\"name\":\"Two\"}],\"nullv\":null,\"cls\":\"is-active\"}}}"
+    ],
+    [
+        "<div data-wp-interactive=\"myPlugin\"><a data-wp-bind--value=\"!state.open\" >x</a></div>",
+        "{\"state\":{\"myPlugin\":{\"open\":true,\"closed\":false,\"text\":\"Hello \\u003Cb\\u003E&amp;\\u003C/b\\u003E\",\"num\":42,\"float\":1.5,\"whole\":2,\"zero\":0,\"empty\":\"\",\"str0\":\"0\",\"list\":[\"a\",\"b\",\"c\"],\"obj\":{\"a\":1,\"nested\":{\"deep\":\"yes\"}},\"url\":\"https://example.com/?a=1&b=2\",\"color\":\"red\",\"items\":[{\"id\":1,\"name\":\"One\"},{\"id\":2,\"name\":\"Two\"}],\"nullv\":null,\"cls\":\"is-active\"}}}"
+    ],
+    [
+        "<div data-wp-interactive=\"myPlugin\"><a data-wp-bind--title=\"!state.open\" >x</a></div>",
+        "{\"state\":{\"myPlugin\":{\"open\":true,\"closed\":false,\"text\":\"Hello \\u003Cb\\u003E&amp;\\u003C/b\\u003E\",\"num\":42,\"float\":1.5,\"whole\":2,\"zero\":0,\"empty\":\"\",\"str0\":\"0\",\"list\":[\"a\",\"b\",\"c\"],\"obj\":{\"a\":1,\"nested\":{\"deep\":\"yes\"}},\"url\":\"https://example.com/?a=1&b=2\",\"color\":\"red\",\"items\":[{\"id\":1,\"name\":\"One\"},{\"id\":2,\"name\":\"Two\"}],\"nullv\":null,\"cls\":\"is-active\"}}}"
+    ],
+    [
+        "<div data-wp-interactive=\"myPlugin\"><a data-wp-bind--hidden=\"!state.closed\" hidden>x</a></div>",
+        "{\"state\":{\"myPlugin\":{\"open\":true,\"closed\":false,\"text\":\"Hello \\u003Cb\\u003E&amp;\\u003C/b\\u003E\",\"num\":42,\"float\":1.5,\"whole\":2,\"zero\":0,\"empty\":\"\",\"str0\":\"0\",\"list\":[\"a\",\"b\",\"c\"],\"obj\":{\"a\":1,\"nested\":{\"deep\":\"yes\"}},\"url\":\"https://example.com/?a=1&b=2\",\"color\":\"red\",\"items\":[{\"id\":1,\"name\":\"One\"},{\"id\":2,\"name\":\"Two\"}],\"nullv\":null,\"cls\":\"is-active\"}}}"
+    ],
+    [
+        "<div data-wp-interactive=\"myPlugin\"><a data-wp-bind--aria-expanded=\"!state.closed\" aria-expanded=\"true\">x</a></div>",
+        "{\"state\":{\"myPlugin\":{\"open\":true,\"closed\":false,\"text\":\"Hello \\u003Cb\\u003E&amp;\\u003C/b\\u003E\",\"num\":42,\"float\":1.5,\"whole\":2,\"zero\":0,\"empty\":\"\",\"str0\":\"0\",\"list\":[\"a\",\"b\",\"c\"],\"obj\":{\"a\":1,\"nested\":{\"deep\":\"yes\"}},\"url\":\"https://example.com/?a=1&b=2\",\"color\":\"red\",\"items\":[{\"id\":1,\"name\":\"One\"},{\"id\":2,\"name\":\"Two\"}],\"nullv\":null,\"cls\":\"is-active\"}}}"
+    ],
+    [
+        "<div data-wp-interactive=\"myPlugin\"><a data-wp-bind--data-x=\"!state.closed\" data-x=\"true\">x</a></div>",
+        "{\"state\":{\"myPlugin\":{\"open\":true,\"closed\":false,\"text\":\"Hello \\u003Cb\\u003E&amp;\\u003C/b\\u003E\",\"num\":42,\"float\":1.5,\"whole\":2,\"zero\":0,\"empty\":\"\",\"str0\":\"0\",\"list\":[\"a\",\"b\",\"c\"],\"obj\":{\"a\":1,\"nested\":{\"deep\":\"yes\"}},\"url\":\"https://example.com/?a=1&b=2\",\"color\":\"red\",\"items\":[{\"id\":1,\"name\":\"One\"},{\"id\":2,\"name\":\"Two\"}],\"nullv\":null,\"cls\":\"is-active\"}}}"
+    ],
+    [
+        "<div data-wp-interactive=\"myPlugin\"><a data-wp-bind--href=\"!state.closed\" href>x</a></div>",
+        "{\"state\":{\"myPlugin\":{\"open\":true,\"closed\":false,\"text\":\"Hello \\u003Cb\\u003E&amp;\\u003C/b\\u003E\",\"num\":42,\"float\":1.5,\"whole\":2,\"zero\":0,\"empty\":\"\",\"str0\":\"0\",\"list\":[\"a\",\"b\",\"c\"],\"obj\":{\"a\":1,\"nested\":{\"deep\":\"yes\"}},\"url\":\"https://example.com/?a=1&b=2\",\"color\":\"red\",\"items\":[{\"id\":1,\"name\":\"One\"},{\"id\":2,\"name\":\"Two\"}],\"nullv\":null,\"cls\":\"is-active\"}}}"
+    ],
+    [
+        "<div data-wp-interactive=\"myPlugin\"><a data-wp-bind--value=\"!state.closed\" value>x</a></div>",
+        "{\"state\":{\"myPlugin\":{\"open\":true,\"closed\":false,\"text\":\"Hello \\u003Cb\\u003E&amp;\\u003C/b\\u003E\",\"num\":42,\"float\":1.5,\"whole\":2,\"zero\":0,\"empty\":\"\",\"str0\":\"0\",\"list\":[\"a\",\"b\",\"c\"],\"obj\":{\"a\":1,\"nested\":{\"deep\":\"yes\"}},\"url\":\"https://example.com/?a=1&b=2\",\"color\":\"red\",\"items\":[{\"id\":1,\"name\":\"One\"},{\"id\":2,\"name\":\"Two\"}],\"nullv\":null,\"cls\":\"is-active\"}}}"
+    ],
+    [
+        "<div data-wp-interactive=\"myPlugin\"><a data-wp-bind--title=\"!state.closed\" title>x</a></div>",
+        "{\"state\":{\"myPlugin\":{\"open\":true,\"closed\":false,\"text\":\"Hello \\u003Cb\\u003E&amp;\\u003C/b\\u003E\",\"num\":42,\"float\":1.5,\"whole\":2,\"zero\":0,\"empty\":\"\",\"str0\":\"0\",\"list\":[\"a\",\"b\",\"c\"],\"obj\":{\"a\":1,\"nested\":{\"deep\":\"yes\"}},\"url\":\"https://example.com/?a=1&b=2\",\"color\":\"red\",\"items\":[{\"id\":1,\"name\":\"One\"},{\"id\":2,\"name\":\"Two\"}],\"nullv\":null,\"cls\":\"is-active\"}}}"
+    ],
+    [
+        "<div data-wp-interactive=\"myPlugin\"><a data-wp-bind--hidden=\"state.text\" hidden=\"Hello &lt;b&gt;&amp;amp;&lt;/b&gt;\">x</a></div>",
+        "{\"state\":{\"myPlugin\":{\"open\":true,\"closed\":false,\"text\":\"Hello \\u003Cb\\u003E&amp;\\u003C/b\\u003E\",\"num\":42,\"float\":1.5,\"whole\":2,\"zero\":0,\"empty\":\"\",\"str0\":\"0\",\"list\":[\"a\",\"b\",\"c\"],\"obj\":{\"a\":1,\"nested\":{\"deep\":\"yes\"}},\"url\":\"https://example.com/?a=1&b=2\",\"color\":\"red\",\"items\":[{\"id\":1,\"name\":\"One\"},{\"id\":2,\"name\":\"Two\"}],\"nullv\":null,\"cls\":\"is-active\"}}}"
+    ],
+    [
+        "<div data-wp-interactive=\"myPlugin\"><a data-wp-bind--aria-expanded=\"state.text\" aria-expanded=\"Hello &lt;b&gt;&amp;amp;&lt;/b&gt;\">x</a></div>",
+        "{\"state\":{\"myPlugin\":{\"open\":true,\"closed\":false,\"text\":\"Hello \\u003Cb\\u003E&amp;\\u003C/b\\u003E\",\"num\":42,\"float\":1.5,\"whole\":2,\"zero\":0,\"empty\":\"\",\"str0\":\"0\",\"list\":[\"a\",\"b\",\"c\"],\"obj\":{\"a\":1,\"nested\":{\"deep\":\"yes\"}},\"url\":\"https://example.com/?a=1&b=2\",\"color\":\"red\",\"items\":[{\"id\":1,\"name\":\"One\"},{\"id\":2,\"name\":\"Two\"}],\"nullv\":null,\"cls\":\"is-active\"}}}"
+    ],
+    [
+        "<div data-wp-interactive=\"myPlugin\"><a data-wp-bind--data-x=\"state.text\" data-x=\"Hello &lt;b&gt;&amp;amp;&lt;/b&gt;\">x</a></div>",
+        "{\"state\":{\"myPlugin\":{\"open\":true,\"closed\":false,\"text\":\"Hello \\u003Cb\\u003E&amp;\\u003C/b\\u003E\",\"num\":42,\"float\":1.5,\"whole\":2,\"zero\":0,\"empty\":\"\",\"str0\":\"0\",\"list\":[\"a\",\"b\",\"c\"],\"obj\":{\"a\":1,\"nested\":{\"deep\":\"yes\"}},\"url\":\"https://example.com/?a=1&b=2\",\"color\":\"red\",\"items\":[{\"id\":1,\"name\":\"One\"},{\"id\":2,\"name\":\"Two\"}],\"nullv\":null,\"cls\":\"is-active\"}}}"
+    ],
+    [
+        "<div data-wp-interactive=\"myPlugin\"><a data-wp-bind--href=\"state.text\" href=\"http://Hello%20b&#038;/b\">x</a></div>",
+        "{\"state\":{\"myPlugin\":{\"open\":true,\"closed\":false,\"text\":\"Hello \\u003Cb\\u003E&amp;\\u003C/b\\u003E\",\"num\":42,\"float\":1.5,\"whole\":2,\"zero\":0,\"empty\":\"\",\"str0\":\"0\",\"list\":[\"a\",\"b\",\"c\"],\"obj\":{\"a\":1,\"nested\":{\"deep\":\"yes\"}},\"url\":\"https://example.com/?a=1&b=2\",\"color\":\"red\",\"items\":[{\"id\":1,\"name\":\"One\"},{\"id\":2,\"name\":\"Two\"}],\"nullv\":null,\"cls\":\"is-active\"}}}"
+    ],
+    [
+        "<div data-wp-interactive=\"myPlugin\"><a data-wp-bind--value=\"state.text\" value=\"Hello &lt;b&gt;&amp;amp;&lt;/b&gt;\">x</a></div>",
+        "{\"state\":{\"myPlugin\":{\"open\":true,\"closed\":false,\"text\":\"Hello \\u003Cb\\u003E&amp;\\u003C/b\\u003E\",\"num\":42,\"float\":1.5,\"whole\":2,\"zero\":0,\"empty\":\"\",\"str0\":\"0\",\"list\":[\"a\",\"b\",\"c\"],\"obj\":{\"a\":1,\"nested\":{\"deep\":\"yes\"}},\"url\":\"https://example.com/?a=1&b=2\",\"color\":\"red\",\"items\":[{\"id\":1,\"name\":\"One\"},{\"id\":2,\"name\":\"Two\"}],\"nullv\":null,\"cls\":\"is-active\"}}}"
+    ],
+    [
+        "<div data-wp-interactive=\"myPlugin\"><a data-wp-bind--title=\"state.text\" title=\"Hello &lt;b&gt;&amp;amp;&lt;/b&gt;\">x</a></div>",
+        "{\"state\":{\"myPlugin\":{\"open\":true,\"closed\":false,\"text\":\"Hello \\u003Cb\\u003E&amp;\\u003C/b\\u003E\",\"num\":42,\"float\":1.5,\"whole\":2,\"zero\":0,\"empty\":\"\",\"str0\":\"0\",\"list\":[\"a\",\"b\",\"c\"],\"obj\":{\"a\":1,\"nested\":{\"deep\":\"yes\"}},\"url\":\"https://example.com/?a=1&b=2\",\"color\":\"red\",\"items\":[{\"id\":1,\"name\":\"One\"},{\"id\":2,\"name\":\"Two\"}],\"nullv\":null,\"cls\":\"is-active\"}}}"
+    ],
+    [
+        "<div data-wp-interactive=\"myPlugin\"><a data-wp-bind--hidden=\"state.num\" hidden=\"42\">x</a></div>",
+        "{\"state\":{\"myPlugin\":{\"open\":true,\"closed\":false,\"text\":\"Hello \\u003Cb\\u003E&amp;\\u003C/b\\u003E\",\"num\":42,\"float\":1.5,\"whole\":2,\"zero\":0,\"empty\":\"\",\"str0\":\"0\",\"list\":[\"a\",\"b\",\"c\"],\"obj\":{\"a\":1,\"nested\":{\"deep\":\"yes\"}},\"url\":\"https://example.com/?a=1&b=2\",\"color\":\"red\",\"items\":[{\"id\":1,\"name\":\"One\"},{\"id\":2,\"name\":\"Two\"}],\"nullv\":null,\"cls\":\"is-active\"}}}"
+    ],
+    [
+        "<div data-wp-interactive=\"myPlugin\"><a data-wp-bind--aria-expanded=\"state.num\" aria-expanded=\"42\">x</a></div>",
+        "{\"state\":{\"myPlugin\":{\"open\":true,\"closed\":false,\"text\":\"Hello \\u003Cb\\u003E&amp;\\u003C/b\\u003E\",\"num\":42,\"float\":1.5,\"whole\":2,\"zero\":0,\"empty\":\"\",\"str0\":\"0\",\"list\":[\"a\",\"b\",\"c\"],\"obj\":{\"a\":1,\"nested\":{\"deep\":\"yes\"}},\"url\":\"https://example.com/?a=1&b=2\",\"color\":\"red\",\"items\":[{\"id\":1,\"name\":\"One\"},{\"id\":2,\"name\":\"Two\"}],\"nullv\":null,\"cls\":\"is-active\"}}}"
+    ],
+    [
+        "<div data-wp-interactive=\"myPlugin\"><a data-wp-bind--data-x=\"state.num\" data-x=\"42\">x</a></div>",
+        "{\"state\":{\"myPlugin\":{\"open\":true,\"closed\":false,\"text\":\"Hello \\u003Cb\\u003E&amp;\\u003C/b\\u003E\",\"num\":42,\"float\":1.5,\"whole\":2,\"zero\":0,\"empty\":\"\",\"str0\":\"0\",\"list\":[\"a\",\"b\",\"c\"],\"obj\":{\"a\":1,\"nested\":{\"deep\":\"yes\"}},\"url\":\"https://example.com/?a=1&b=2\",\"color\":\"red\",\"items\":[{\"id\":1,\"name\":\"One\"},{\"id\":2,\"name\":\"Two\"}],\"nullv\":null,\"cls\":\"is-active\"}}}"
+    ],
+    [
+        "<div data-wp-interactive=\"myPlugin\"><a data-wp-bind--href=\"state.num\" href=\"http://42\">x</a></div>",
+        "{\"state\":{\"myPlugin\":{\"open\":true,\"closed\":false,\"text\":\"Hello \\u003Cb\\u003E&amp;\\u003C/b\\u003E\",\"num\":42,\"float\":1.5,\"whole\":2,\"zero\":0,\"empty\":\"\",\"str0\":\"0\",\"list\":[\"a\",\"b\",\"c\"],\"obj\":{\"a\":1,\"nested\":{\"deep\":\"yes\"}},\"url\":\"https://example.com/?a=1&b=2\",\"color\":\"red\",\"items\":[{\"id\":1,\"name\":\"One\"},{\"id\":2,\"name\":\"Two\"}],\"nullv\":null,\"cls\":\"is-active\"}}}"
+    ],
+    [
+        "<div data-wp-interactive=\"myPlugin\"><a data-wp-bind--value=\"state.num\" value=\"42\">x</a></div>",
+        "{\"state\":{\"myPlugin\":{\"open\":true,\"closed\":false,\"text\":\"Hello \\u003Cb\\u003E&amp;\\u003C/b\\u003E\",\"num\":42,\"float\":1.5,\"whole\":2,\"zero\":0,\"empty\":\"\",\"str0\":\"0\",\"list\":[\"a\",\"b\",\"c\"],\"obj\":{\"a\":1,\"nested\":{\"deep\":\"yes\"}},\"url\":\"https://example.com/?a=1&b=2\",\"color\":\"red\",\"items\":[{\"id\":1,\"name\":\"One\"},{\"id\":2,\"name\":\"Two\"}],\"nullv\":null,\"cls\":\"is-active\"}}}"
+    ],
+    [
+        "<div data-wp-interactive=\"myPlugin\"><a data-wp-bind--title=\"state.num\" title=\"42\">x</a></div>",
+        "{\"state\":{\"myPlugin\":{\"open\":true,\"closed\":false,\"text\":\"Hello \\u003Cb\\u003E&amp;\\u003C/b\\u003E\",\"num\":42,\"float\":1.5,\"whole\":2,\"zero\":0,\"empty\":\"\",\"str0\":\"0\",\"list\":[\"a\",\"b\",\"c\"],\"obj\":{\"a\":1,\"nested\":{\"deep\":\"yes\"}},\"url\":\"https://example.com/?a=1&b=2\",\"color\":\"red\",\"items\":[{\"id\":1,\"name\":\"One\"},{\"id\":2,\"name\":\"Two\"}],\"nullv\":null,\"cls\":\"is-active\"}}}"
+    ],
+    [
+        "<div data-wp-interactive=\"myPlugin\"><a data-wp-bind--hidden=\"state.float\" hidden=\"1.5\">x</a></div>",
+        "{\"state\":{\"myPlugin\":{\"open\":true,\"closed\":false,\"text\":\"Hello \\u003Cb\\u003E&amp;\\u003C/b\\u003E\",\"num\":42,\"float\":1.5,\"whole\":2,\"zero\":0,\"empty\":\"\",\"str0\":\"0\",\"list\":[\"a\",\"b\",\"c\"],\"obj\":{\"a\":1,\"nested\":{\"deep\":\"yes\"}},\"url\":\"https://example.com/?a=1&b=2\",\"color\":\"red\",\"items\":[{\"id\":1,\"name\":\"One\"},{\"id\":2,\"name\":\"Two\"}],\"nullv\":null,\"cls\":\"is-active\"}}}"
+    ],
+    [
+        "<div data-wp-interactive=\"myPlugin\"><a data-wp-bind--aria-expanded=\"state.float\" aria-expanded=\"1.5\">x</a></div>",
+        "{\"state\":{\"myPlugin\":{\"open\":true,\"closed\":false,\"text\":\"Hello \\u003Cb\\u003E&amp;\\u003C/b\\u003E\",\"num\":42,\"float\":1.5,\"whole\":2,\"zero\":0,\"empty\":\"\",\"str0\":\"0\",\"list\":[\"a\",\"b\",\"c\"],\"obj\":{\"a\":1,\"nested\":{\"deep\":\"yes\"}},\"url\":\"https://example.com/?a=1&b=2\",\"color\":\"red\",\"items\":[{\"id\":1,\"name\":\"One\"},{\"id\":2,\"name\":\"Two\"}],\"nullv\":null,\"cls\":\"is-active\"}}}"
+    ],
+    [
+        "<div data-wp-interactive=\"myPlugin\"><a data-wp-bind--data-x=\"state.float\" data-x=\"1.5\">x</a></div>",
+        "{\"state\":{\"myPlugin\":{\"open\":true,\"closed\":false,\"text\":\"Hello \\u003Cb\\u003E&amp;\\u003C/b\\u003E\",\"num\":42,\"float\":1.5,\"whole\":2,\"zero\":0,\"empty\":\"\",\"str0\":\"0\",\"list\":[\"a\",\"b\",\"c\"],\"obj\":{\"a\":1,\"nested\":{\"deep\":\"yes\"}},\"url\":\"https://example.com/?a=1&b=2\",\"color\":\"red\",\"items\":[{\"id\":1,\"name\":\"One\"},{\"id\":2,\"name\":\"Two\"}],\"nullv\":null,\"cls\":\"is-active\"}}}"
+    ],
+    [
+        "<div data-wp-interactive=\"myPlugin\"><a data-wp-bind--href=\"state.float\" href=\"http://1.5\">x</a></div>",
+        "{\"state\":{\"myPlugin\":{\"open\":true,\"closed\":false,\"text\":\"Hello \\u003Cb\\u003E&amp;\\u003C/b\\u003E\",\"num\":42,\"float\":1.5,\"whole\":2,\"zero\":0,\"empty\":\"\",\"str0\":\"0\",\"list\":[\"a\",\"b\",\"c\"],\"obj\":{\"a\":1,\"nested\":{\"deep\":\"yes\"}},\"url\":\"https://example.com/?a=1&b=2\",\"color\":\"red\",\"items\":[{\"id\":1,\"name\":\"One\"},{\"id\":2,\"name\":\"Two\"}],\"nullv\":null,\"cls\":\"is-active\"}}}"
+    ],
+    [
+        "<div data-wp-interactive=\"myPlugin\"><a data-wp-bind--value=\"state.float\" value=\"1.5\">x</a></div>",
+        "{\"state\":{\"myPlugin\":{\"open\":true,\"closed\":false,\"text\":\"Hello \\u003Cb\\u003E&amp;\\u003C/b\\u003E\",\"num\":42,\"float\":1.5,\"whole\":2,\"zero\":0,\"empty\":\"\",\"str0\":\"0\",\"list\":[\"a\",\"b\",\"c\"],\"obj\":{\"a\":1,\"nested\":{\"deep\":\"yes\"}},\"url\":\"https://example.com/?a=1&b=2\",\"color\":\"red\",\"items\":[{\"id\":1,\"name\":\"One\"},{\"id\":2,\"name\":\"Two\"}],\"nullv\":null,\"cls\":\"is-active\"}}}"
+    ],
+    [
+        "<div data-wp-interactive=\"myPlugin\"><a data-wp-bind--title=\"state.float\" title=\"1.5\">x</a></div>",
+        "{\"state\":{\"myPlugin\":{\"open\":true,\"closed\":false,\"text\":\"Hello \\u003Cb\\u003E&amp;\\u003C/b\\u003E\",\"num\":42,\"float\":1.5,\"whole\":2,\"zero\":0,\"empty\":\"\",\"str0\":\"0\",\"list\":[\"a\",\"b\",\"c\"],\"obj\":{\"a\":1,\"nested\":{\"deep\":\"yes\"}},\"url\":\"https://example.com/?a=1&b=2\",\"color\":\"red\",\"items\":[{\"id\":1,\"name\":\"One\"},{\"id\":2,\"name\":\"Two\"}],\"nullv\":null,\"cls\":\"is-active\"}}}"
+    ],
+    [
+        "<div data-wp-interactive=\"myPlugin\"><a data-wp-bind--hidden=\"state.whole\" hidden=\"2\">x</a></div>",
+        "{\"state\":{\"myPlugin\":{\"open\":true,\"closed\":false,\"text\":\"Hello \\u003Cb\\u003E&amp;\\u003C/b\\u003E\",\"num\":42,\"float\":1.5,\"whole\":2,\"zero\":0,\"empty\":\"\",\"str0\":\"0\",\"list\":[\"a\",\"b\",\"c\"],\"obj\":{\"a\":1,\"nested\":{\"deep\":\"yes\"}},\"url\":\"https://example.com/?a=1&b=2\",\"color\":\"red\",\"items\":[{\"id\":1,\"name\":\"One\"},{\"id\":2,\"name\":\"Two\"}],\"nullv\":null,\"cls\":\"is-active\"}}}"
+    ],
+    [
+        "<div data-wp-interactive=\"myPlugin\"><a data-wp-bind--aria-expanded=\"state.whole\" aria-expanded=\"2\">x</a></div>",
+        "{\"state\":{\"myPlugin\":{\"open\":true,\"closed\":false,\"text\":\"Hello \\u003Cb\\u003E&amp;\\u003C/b\\u003E\",\"num\":42,\"float\":1.5,\"whole\":2,\"zero\":0,\"empty\":\"\",\"str0\":\"0\",\"list\":[\"a\",\"b\",\"c\"],\"obj\":{\"a\":1,\"nested\":{\"deep\":\"yes\"}},\"url\":\"https://example.com/?a=1&b=2\",\"color\":\"red\",\"items\":[{\"id\":1,\"name\":\"One\"},{\"id\":2,\"name\":\"Two\"}],\"nullv\":null,\"cls\":\"is-active\"}}}"
+    ],
+    [
+        "<div data-wp-interactive=\"myPlugin\"><a data-wp-bind--data-x=\"state.whole\" data-x=\"2\">x</a></div>",
+        "{\"state\":{\"myPlugin\":{\"open\":true,\"closed\":false,\"text\":\"Hello \\u003Cb\\u003E&amp;\\u003C/b\\u003E\",\"num\":42,\"float\":1.5,\"whole\":2,\"zero\":0,\"empty\":\"\",\"str0\":\"0\",\"list\":[\"a\",\"b\",\"c\"],\"obj\":{\"a\":1,\"nested\":{\"deep\":\"yes\"}},\"url\":\"https://example.com/?a=1&b=2\",\"color\":\"red\",\"items\":[{\"id\":1,\"name\":\"One\"},{\"id\":2,\"name\":\"Two\"}],\"nullv\":null,\"cls\":\"is-active\"}}}"
+    ],
+    [
+        "<div data-wp-interactive=\"myPlugin\"><a data-wp-bind--href=\"state.whole\" href=\"http://2\">x</a></div>",
+        "{\"state\":{\"myPlugin\":{\"open\":true,\"closed\":false,\"text\":\"Hello \\u003Cb\\u003E&amp;\\u003C/b\\u003E\",\"num\":42,\"float\":1.5,\"whole\":2,\"zero\":0,\"empty\":\"\",\"str0\":\"0\",\"list\":[\"a\",\"b\",\"c\"],\"obj\":{\"a\":1,\"nested\":{\"deep\":\"yes\"}},\"url\":\"https://example.com/?a=1&b=2\",\"color\":\"red\",\"items\":[{\"id\":1,\"name\":\"One\"},{\"id\":2,\"name\":\"Two\"}],\"nullv\":null,\"cls\":\"is-active\"}}}"
+    ],
+    [
+        "<div data-wp-interactive=\"myPlugin\"><a data-wp-bind--value=\"state.whole\" value=\"2\">x</a></div>",
+        "{\"state\":{\"myPlugin\":{\"open\":true,\"closed\":false,\"text\":\"Hello \\u003Cb\\u003E&amp;\\u003C/b\\u003E\",\"num\":42,\"float\":1.5,\"whole\":2,\"zero\":0,\"empty\":\"\",\"str0\":\"0\",\"list\":[\"a\",\"b\",\"c\"],\"obj\":{\"a\":1,\"nested\":{\"deep\":\"yes\"}},\"url\":\"https://example.com/?a=1&b=2\",\"color\":\"red\",\"items\":[{\"id\":1,\"name\":\"One\"},{\"id\":2,\"name\":\"Two\"}],\"nullv\":null,\"cls\":\"is-active\"}}}"
+    ],
+    [
+        "<div data-wp-interactive=\"myPlugin\"><a data-wp-bind--title=\"state.whole\" title=\"2\">x</a></div>",
+        "{\"state\":{\"myPlugin\":{\"open\":true,\"closed\":false,\"text\":\"Hello \\u003Cb\\u003E&amp;\\u003C/b\\u003E\",\"num\":42,\"float\":1.5,\"whole\":2,\"zero\":0,\"empty\":\"\",\"str0\":\"0\",\"list\":[\"a\",\"b\",\"c\"],\"obj\":{\"a\":1,\"nested\":{\"deep\":\"yes\"}},\"url\":\"https://example.com/?a=1&b=2\",\"color\":\"red\",\"items\":[{\"id\":1,\"name\":\"One\"},{\"id\":2,\"name\":\"Two\"}],\"nullv\":null,\"cls\":\"is-active\"}}}"
+    ],
+    [
+        "<div data-wp-interactive=\"myPlugin\"><a data-wp-bind--hidden=\"state.zero\" hidden=\"0\">x</a></div>",
+        "{\"state\":{\"myPlugin\":{\"open\":true,\"closed\":false,\"text\":\"Hello \\u003Cb\\u003E&amp;\\u003C/b\\u003E\",\"num\":42,\"float\":1.5,\"whole\":2,\"zero\":0,\"empty\":\"\",\"str0\":\"0\",\"list\":[\"a\",\"b\",\"c\"],\"obj\":{\"a\":1,\"nested\":{\"deep\":\"yes\"}},\"url\":\"https://example.com/?a=1&b=2\",\"color\":\"red\",\"items\":[{\"id\":1,\"name\":\"One\"},{\"id\":2,\"name\":\"Two\"}],\"nullv\":null,\"cls\":\"is-active\"}}}"
+    ],
+    [
+        "<div data-wp-interactive=\"myPlugin\"><a data-wp-bind--aria-expanded=\"state.zero\" aria-expanded=\"0\">x</a></div>",
+        "{\"state\":{\"myPlugin\":{\"open\":true,\"closed\":false,\"text\":\"Hello \\u003Cb\\u003E&amp;\\u003C/b\\u003E\",\"num\":42,\"float\":1.5,\"whole\":2,\"zero\":0,\"empty\":\"\",\"str0\":\"0\",\"list\":[\"a\",\"b\",\"c\"],\"obj\":{\"a\":1,\"nested\":{\"deep\":\"yes\"}},\"url\":\"https://example.com/?a=1&b=2\",\"color\":\"red\",\"items\":[{\"id\":1,\"name\":\"One\"},{\"id\":2,\"name\":\"Two\"}],\"nullv\":null,\"cls\":\"is-active\"}}}"
+    ],
+    [
+        "<div data-wp-interactive=\"myPlugin\"><a data-wp-bind--data-x=\"state.zero\" data-x=\"0\">x</a></div>",
+        "{\"state\":{\"myPlugin\":{\"open\":true,\"closed\":false,\"text\":\"Hello \\u003Cb\\u003E&amp;\\u003C/b\\u003E\",\"num\":42,\"float\":1.5,\"whole\":2,\"zero\":0,\"empty\":\"\",\"str0\":\"0\",\"list\":[\"a\",\"b\",\"c\"],\"obj\":{\"a\":1,\"nested\":{\"deep\":\"yes\"}},\"url\":\"https://example.com/?a=1&b=2\",\"color\":\"red\",\"items\":[{\"id\":1,\"name\":\"One\"},{\"id\":2,\"name\":\"Two\"}],\"nullv\":null,\"cls\":\"is-active\"}}}"
+    ],
+    [
+        "<div data-wp-interactive=\"myPlugin\"><a data-wp-bind--href=\"state.zero\" href=\"http://0\">x</a></div>",
+        "{\"state\":{\"myPlugin\":{\"open\":true,\"closed\":false,\"text\":\"Hello \\u003Cb\\u003E&amp;\\u003C/b\\u003E\",\"num\":42,\"float\":1.5,\"whole\":2,\"zero\":0,\"empty\":\"\",\"str0\":\"0\",\"list\":[\"a\",\"b\",\"c\"],\"obj\":{\"a\":1,\"nested\":{\"deep\":\"yes\"}},\"url\":\"https://example.com/?a=1&b=2\",\"color\":\"red\",\"items\":[{\"id\":1,\"name\":\"One\"},{\"id\":2,\"name\":\"Two\"}],\"nullv\":null,\"cls\":\"is-active\"}}}"
+    ],
+    [
+        "<div data-wp-interactive=\"myPlugin\"><a data-wp-bind--value=\"state.zero\" value=\"0\">x</a></div>",
+        "{\"state\":{\"myPlugin\":{\"open\":true,\"closed\":false,\"text\":\"Hello \\u003Cb\\u003E&amp;\\u003C/b\\u003E\",\"num\":42,\"float\":1.5,\"whole\":2,\"zero\":0,\"empty\":\"\",\"str0\":\"0\",\"list\":[\"a\",\"b\",\"c\"],\"obj\":{\"a\":1,\"nested\":{\"deep\":\"yes\"}},\"url\":\"https://example.com/?a=1&b=2\",\"color\":\"red\",\"items\":[{\"id\":1,\"name\":\"One\"},{\"id\":2,\"name\":\"Two\"}],\"nullv\":null,\"cls\":\"is-active\"}}}"
+    ],
+    [
+        "<div data-wp-interactive=\"myPlugin\"><a data-wp-bind--title=\"state.zero\" title=\"0\">x</a></div>",
+        "{\"state\":{\"myPlugin\":{\"open\":true,\"closed\":false,\"text\":\"Hello \\u003Cb\\u003E&amp;\\u003C/b\\u003E\",\"num\":42,\"float\":1.5,\"whole\":2,\"zero\":0,\"empty\":\"\",\"str0\":\"0\",\"list\":[\"a\",\"b\",\"c\"],\"obj\":{\"a\":1,\"nested\":{\"deep\":\"yes\"}},\"url\":\"https://example.com/?a=1&b=2\",\"color\":\"red\",\"items\":[{\"id\":1,\"name\":\"One\"},{\"id\":2,\"name\":\"Two\"}],\"nullv\":null,\"cls\":\"is-active\"}}}"
+    ],
+    [
+        "<div data-wp-interactive=\"myPlugin\"><a data-wp-bind--hidden=\"state.empty\" hidden=\"\">x</a></div>",
+        "{\"state\":{\"myPlugin\":{\"open\":true,\"closed\":false,\"text\":\"Hello \\u003Cb\\u003E&amp;\\u003C/b\\u003E\",\"num\":42,\"float\":1.5,\"whole\":2,\"zero\":0,\"empty\":\"\",\"str0\":\"0\",\"list\":[\"a\",\"b\",\"c\"],\"obj\":{\"a\":1,\"nested\":{\"deep\":\"yes\"}},\"url\":\"https://example.com/?a=1&b=2\",\"color\":\"red\",\"items\":[{\"id\":1,\"name\":\"One\"},{\"id\":2,\"name\":\"Two\"}],\"nullv\":null,\"cls\":\"is-active\"}}}"
+    ],
+    [
+        "<div data-wp-interactive=\"myPlugin\"><a data-wp-bind--aria-expanded=\"state.empty\" aria-expanded=\"\">x</a></div>",
+        "{\"state\":{\"myPlugin\":{\"open\":true,\"closed\":false,\"text\":\"Hello \\u003Cb\\u003E&amp;\\u003C/b\\u003E\",\"num\":42,\"float\":1.5,\"whole\":2,\"zero\":0,\"empty\":\"\",\"str0\":\"0\",\"list\":[\"a\",\"b\",\"c\"],\"obj\":{\"a\":1,\"nested\":{\"deep\":\"yes\"}},\"url\":\"https://example.com/?a=1&b=2\",\"color\":\"red\",\"items\":[{\"id\":1,\"name\":\"One\"},{\"id\":2,\"name\":\"Two\"}],\"nullv\":null,\"cls\":\"is-active\"}}}"
+    ],
+    [
+        "<div data-wp-interactive=\"myPlugin\"><a data-wp-bind--data-x=\"state.empty\" data-x=\"\">x</a></div>",
+        "{\"state\":{\"myPlugin\":{\"open\":true,\"closed\":false,\"text\":\"Hello \\u003Cb\\u003E&amp;\\u003C/b\\u003E\",\"num\":42,\"float\":1.5,\"whole\":2,\"zero\":0,\"empty\":\"\",\"str0\":\"0\",\"list\":[\"a\",\"b\",\"c\"],\"obj\":{\"a\":1,\"nested\":{\"deep\":\"yes\"}},\"url\":\"https://example.com/?a=1&b=2\",\"color\":\"red\",\"items\":[{\"id\":1,\"name\":\"One\"},{\"id\":2,\"name\":\"Two\"}],\"nullv\":null,\"cls\":\"is-active\"}}}"
+    ],
+    [
+        "<div data-wp-interactive=\"myPlugin\"><a data-wp-bind--href=\"state.empty\" href=\"\">x</a></div>",
+        "{\"state\":{\"myPlugin\":{\"open\":true,\"closed\":false,\"text\":\"Hello \\u003Cb\\u003E&amp;\\u003C/b\\u003E\",\"num\":42,\"float\":1.5,\"whole\":2,\"zero\":0,\"empty\":\"\",\"str0\":\"0\",\"list\":[\"a\",\"b\",\"c\"],\"obj\":{\"a\":1,\"nested\":{\"deep\":\"yes\"}},\"url\":\"https://example.com/?a=1&b=2\",\"color\":\"red\",\"items\":[{\"id\":1,\"name\":\"One\"},{\"id\":2,\"name\":\"Two\"}],\"nullv\":null,\"cls\":\"is-active\"}}}"
+    ],
+    [
+        "<div data-wp-interactive=\"myPlugin\"><a data-wp-bind--value=\"state.empty\" value=\"\">x</a></div>",
+        "{\"state\":{\"myPlugin\":{\"open\":true,\"closed\":false,\"text\":\"Hello \\u003Cb\\u003E&amp;\\u003C/b\\u003E\",\"num\":42,\"float\":1.5,\"whole\":2,\"zero\":0,\"empty\":\"\",\"str0\":\"0\",\"list\":[\"a\",\"b\",\"c\"],\"obj\":{\"a\":1,\"nested\":{\"deep\":\"yes\"}},\"url\":\"https://example.com/?a=1&b=2\",\"color\":\"red\",\"items\":[{\"id\":1,\"name\":\"One\"},{\"id\":2,\"name\":\"Two\"}],\"nullv\":null,\"cls\":\"is-active\"}}}"
+    ],
+    [
+        "<div data-wp-interactive=\"myPlugin\"><a data-wp-bind--title=\"state.empty\" title=\"\">x</a></div>",
+        "{\"state\":{\"myPlugin\":{\"open\":true,\"closed\":false,\"text\":\"Hello \\u003Cb\\u003E&amp;\\u003C/b\\u003E\",\"num\":42,\"float\":1.5,\"whole\":2,\"zero\":0,\"empty\":\"\",\"str0\":\"0\",\"list\":[\"a\",\"b\",\"c\"],\"obj\":{\"a\":1,\"nested\":{\"deep\":\"yes\"}},\"url\":\"https://example.com/?a=1&b=2\",\"color\":\"red\",\"items\":[{\"id\":1,\"name\":\"One\"},{\"id\":2,\"name\":\"Two\"}],\"nullv\":null,\"cls\":\"is-active\"}}}"
+    ],
+    [
+        "<div data-wp-interactive=\"myPlugin\"><a data-wp-bind--hidden=\"state.str0\" hidden=\"0\">x</a></div>",
+        "{\"state\":{\"myPlugin\":{\"open\":true,\"closed\":false,\"text\":\"Hello \\u003Cb\\u003E&amp;\\u003C/b\\u003E\",\"num\":42,\"float\":1.5,\"whole\":2,\"zero\":0,\"empty\":\"\",\"str0\":\"0\",\"list\":[\"a\",\"b\",\"c\"],\"obj\":{\"a\":1,\"nested\":{\"deep\":\"yes\"}},\"url\":\"https://example.com/?a=1&b=2\",\"color\":\"red\",\"items\":[{\"id\":1,\"name\":\"One\"},{\"id\":2,\"name\":\"Two\"}],\"nullv\":null,\"cls\":\"is-active\"}}}"
+    ],
+    [
+        "<div data-wp-interactive=\"myPlugin\"><a data-wp-bind--aria-expanded=\"state.str0\" aria-expanded=\"0\">x</a></div>",
+        "{\"state\":{\"myPlugin\":{\"open\":true,\"closed\":false,\"text\":\"Hello \\u003Cb\\u003E&amp;\\u003C/b\\u003E\",\"num\":42,\"float\":1.5,\"whole\":2,\"zero\":0,\"empty\":\"\",\"str0\":\"0\",\"list\":[\"a\",\"b\",\"c\"],\"obj\":{\"a\":1,\"nested\":{\"deep\":\"yes\"}},\"url\":\"https://example.com/?a=1&b=2\",\"color\":\"red\",\"items\":[{\"id\":1,\"name\":\"One\"},{\"id\":2,\"name\":\"Two\"}],\"nullv\":null,\"cls\":\"is-active\"}}}"
+    ],
+    [
+        "<div data-wp-interactive=\"myPlugin\"><a data-wp-bind--data-x=\"state.str0\" data-x=\"0\">x</a></div>",
+        "{\"state\":{\"myPlugin\":{\"open\":true,\"closed\":false,\"text\":\"Hello \\u003Cb\\u003E&amp;\\u003C/b\\u003E\",\"num\":42,\"float\":1.5,\"whole\":2,\"zero\":0,\"empty\":\"\",\"str0\":\"0\",\"list\":[\"a\",\"b\",\"c\"],\"obj\":{\"a\":1,\"nested\":{\"deep\":\"yes\"}},\"url\":\"https://example.com/?a=1&b=2\",\"color\":\"red\",\"items\":[{\"id\":1,\"name\":\"One\"},{\"id\":2,\"name\":\"Two\"}],\"nullv\":null,\"cls\":\"is-active\"}}}"
+    ],
+    [
+        "<div data-wp-interactive=\"myPlugin\"><a data-wp-bind--href=\"state.str0\" href=\"http://0\">x</a></div>",
+        "{\"state\":{\"myPlugin\":{\"open\":true,\"closed\":false,\"text\":\"Hello \\u003Cb\\u003E&amp;\\u003C/b\\u003E\",\"num\":42,\"float\":1.5,\"whole\":2,\"zero\":0,\"empty\":\"\",\"str0\":\"0\",\"list\":[\"a\",\"b\",\"c\"],\"obj\":{\"a\":1,\"nested\":{\"deep\":\"yes\"}},\"url\":\"https://example.com/?a=1&b=2\",\"color\":\"red\",\"items\":[{\"id\":1,\"name\":\"One\"},{\"id\":2,\"name\":\"Two\"}],\"nullv\":null,\"cls\":\"is-active\"}}}"
+    ],
+    [
+        "<div data-wp-interactive=\"myPlugin\"><a data-wp-bind--value=\"state.str0\" value=\"0\">x</a></div>",
+        "{\"state\":{\"myPlugin\":{\"open\":true,\"closed\":false,\"text\":\"Hello \\u003Cb\\u003E&amp;\\u003C/b\\u003E\",\"num\":42,\"float\":1.5,\"whole\":2,\"zero\":0,\"empty\":\"\",\"str0\":\"0\",\"list\":[\"a\",\"b\",\"c\"],\"obj\":{\"a\":1,\"nested\":{\"deep\":\"yes\"}},\"url\":\"https://example.com/?a=1&b=2\",\"color\":\"red\",\"items\":[{\"id\":1,\"name\":\"One\"},{\"id\":2,\"name\":\"Two\"}],\"nullv\":null,\"cls\":\"is-active\"}}}"
+    ],
+    [
+        "<div data-wp-interactive=\"myPlugin\"><a data-wp-bind--title=\"state.str0\" title=\"0\">x</a></div>",
+        "{\"state\":{\"myPlugin\":{\"open\":true,\"closed\":false,\"text\":\"Hello \\u003Cb\\u003E&amp;\\u003C/b\\u003E\",\"num\":42,\"float\":1.5,\"whole\":2,\"zero\":0,\"empty\":\"\",\"str0\":\"0\",\"list\":[\"a\",\"b\",\"c\"],\"obj\":{\"a\":1,\"nested\":{\"deep\":\"yes\"}},\"url\":\"https://example.com/?a=1&b=2\",\"color\":\"red\",\"items\":[{\"id\":1,\"name\":\"One\"},{\"id\":2,\"name\":\"Two\"}],\"nullv\":null,\"cls\":\"is-active\"}}}"
+    ],
+    [
+        "<div data-wp-interactive=\"myPlugin\"><a data-wp-bind--hidden=\"state.list\" >x</a></div>",
+        "{\"state\":{\"myPlugin\":{\"open\":true,\"closed\":false,\"text\":\"Hello \\u003Cb\\u003E&amp;\\u003C/b\\u003E\",\"num\":42,\"float\":1.5,\"whole\":2,\"zero\":0,\"empty\":\"\",\"str0\":\"0\",\"list\":[\"a\",\"b\",\"c\"],\"obj\":{\"a\":1,\"nested\":{\"deep\":\"yes\"}},\"url\":\"https://example.com/?a=1&b=2\",\"color\":\"red\",\"items\":[{\"id\":1,\"name\":\"One\"},{\"id\":2,\"name\":\"Two\"}],\"nullv\":null,\"cls\":\"is-active\"}}}"
+    ],
+    [
+        "<div data-wp-interactive=\"myPlugin\"><a data-wp-bind--aria-expanded=\"state.list\" >x</a></div>",
+        "{\"state\":{\"myPlugin\":{\"open\":true,\"closed\":false,\"text\":\"Hello \\u003Cb\\u003E&amp;\\u003C/b\\u003E\",\"num\":42,\"float\":1.5,\"whole\":2,\"zero\":0,\"empty\":\"\",\"str0\":\"0\",\"list\":[\"a\",\"b\",\"c\"],\"obj\":{\"a\":1,\"nested\":{\"deep\":\"yes\"}},\"url\":\"https://example.com/?a=1&b=2\",\"color\":\"red\",\"items\":[{\"id\":1,\"name\":\"One\"},{\"id\":2,\"name\":\"Two\"}],\"nullv\":null,\"cls\":\"is-active\"}}}"
+    ],
+    [
+        "<div data-wp-interactive=\"myPlugin\"><a data-wp-bind--data-x=\"state.list\" >x</a></div>",
+        "{\"state\":{\"myPlugin\":{\"open\":true,\"closed\":false,\"text\":\"Hello \\u003Cb\\u003E&amp;\\u003C/b\\u003E\",\"num\":42,\"float\":1.5,\"whole\":2,\"zero\":0,\"empty\":\"\",\"str0\":\"0\",\"list\":[\"a\",\"b\",\"c\"],\"obj\":{\"a\":1,\"nested\":{\"deep\":\"yes\"}},\"url\":\"https://example.com/?a=1&b=2\",\"color\":\"red\",\"items\":[{\"id\":1,\"name\":\"One\"},{\"id\":2,\"name\":\"Two\"}],\"nullv\":null,\"cls\":\"is-active\"}}}"
+    ],
+    [
+        "<div data-wp-interactive=\"myPlugin\"><a data-wp-bind--href=\"state.list\" >x</a></div>",
+        "{\"state\":{\"myPlugin\":{\"open\":true,\"closed\":false,\"text\":\"Hello \\u003Cb\\u003E&amp;\\u003C/b\\u003E\",\"num\":42,\"float\":1.5,\"whole\":2,\"zero\":0,\"empty\":\"\",\"str0\":\"0\",\"list\":[\"a\",\"b\",\"c\"],\"obj\":{\"a\":1,\"nested\":{\"deep\":\"yes\"}},\"url\":\"https://example.com/?a=1&b=2\",\"color\":\"red\",\"items\":[{\"id\":1,\"name\":\"One\"},{\"id\":2,\"name\":\"Two\"}],\"nullv\":null,\"cls\":\"is-active\"}}}"
+    ],
+    [
+        "<div data-wp-interactive=\"myPlugin\"><a data-wp-bind--value=\"state.list\" >x</a></div>",
+        "{\"state\":{\"myPlugin\":{\"open\":true,\"closed\":false,\"text\":\"Hello \\u003Cb\\u003E&amp;\\u003C/b\\u003E\",\"num\":42,\"float\":1.5,\"whole\":2,\"zero\":0,\"empty\":\"\",\"str0\":\"0\",\"list\":[\"a\",\"b\",\"c\"],\"obj\":{\"a\":1,\"nested\":{\"deep\":\"yes\"}},\"url\":\"https://example.com/?a=1&b=2\",\"color\":\"red\",\"items\":[{\"id\":1,\"name\":\"One\"},{\"id\":2,\"name\":\"Two\"}],\"nullv\":null,\"cls\":\"is-active\"}}}"
+    ],
+    [
+        "<div data-wp-interactive=\"myPlugin\"><a data-wp-bind--title=\"state.list\" >x</a></div>",
+        "{\"state\":{\"myPlugin\":{\"open\":true,\"closed\":false,\"text\":\"Hello \\u003Cb\\u003E&amp;\\u003C/b\\u003E\",\"num\":42,\"float\":1.5,\"whole\":2,\"zero\":0,\"empty\":\"\",\"str0\":\"0\",\"list\":[\"a\",\"b\",\"c\"],\"obj\":{\"a\":1,\"nested\":{\"deep\":\"yes\"}},\"url\":\"https://example.com/?a=1&b=2\",\"color\":\"red\",\"items\":[{\"id\":1,\"name\":\"One\"},{\"id\":2,\"name\":\"Two\"}],\"nullv\":null,\"cls\":\"is-active\"}}}"
+    ],
+    [
+        "<div data-wp-interactive=\"myPlugin\"><a data-wp-bind--hidden=\"state.obj\" >x</a></div>",
+        "{\"state\":{\"myPlugin\":{\"open\":true,\"closed\":false,\"text\":\"Hello \\u003Cb\\u003E&amp;\\u003C/b\\u003E\",\"num\":42,\"float\":1.5,\"whole\":2,\"zero\":0,\"empty\":\"\",\"str0\":\"0\",\"list\":[\"a\",\"b\",\"c\"],\"obj\":{\"a\":1,\"nested\":{\"deep\":\"yes\"}},\"url\":\"https://example.com/?a=1&b=2\",\"color\":\"red\",\"items\":[{\"id\":1,\"name\":\"One\"},{\"id\":2,\"name\":\"Two\"}],\"nullv\":null,\"cls\":\"is-active\"}}}"
+    ],
+    [
+        "<div data-wp-interactive=\"myPlugin\"><a data-wp-bind--aria-expanded=\"state.obj\" >x</a></div>",
+        "{\"state\":{\"myPlugin\":{\"open\":true,\"closed\":false,\"text\":\"Hello \\u003Cb\\u003E&amp;\\u003C/b\\u003E\",\"num\":42,\"float\":1.5,\"whole\":2,\"zero\":0,\"empty\":\"\",\"str0\":\"0\",\"list\":[\"a\",\"b\",\"c\"],\"obj\":{\"a\":1,\"nested\":{\"deep\":\"yes\"}},\"url\":\"https://example.com/?a=1&b=2\",\"color\":\"red\",\"items\":[{\"id\":1,\"name\":\"One\"},{\"id\":2,\"name\":\"Two\"}],\"nullv\":null,\"cls\":\"is-active\"}}}"
+    ],
+    [
+        "<div data-wp-interactive=\"myPlugin\"><a data-wp-bind--data-x=\"state.obj\" >x</a></div>",
+        "{\"state\":{\"myPlugin\":{\"open\":true,\"closed\":false,\"text\":\"Hello \\u003Cb\\u003E&amp;\\u003C/b\\u003E\",\"num\":42,\"float\":1.5,\"whole\":2,\"zero\":0,\"empty\":\"\",\"str0\":\"0\",\"list\":[\"a\",\"b\",\"c\"],\"obj\":{\"a\":1,\"nested\":{\"deep\":\"yes\"}},\"url\":\"https://example.com/?a=1&b=2\",\"color\":\"red\",\"items\":[{\"id\":1,\"name\":\"One\"},{\"id\":2,\"name\":\"Two\"}],\"nullv\":null,\"cls\":\"is-active\"}}}"
+    ],
+    [
+        "<div data-wp-interactive=\"myPlugin\"><a data-wp-bind--href=\"state.obj\" >x</a></div>",
+        "{\"state\":{\"myPlugin\":{\"open\":true,\"closed\":false,\"text\":\"Hello \\u003Cb\\u003E&amp;\\u003C/b\\u003E\",\"num\":42,\"float\":1.5,\"whole\":2,\"zero\":0,\"empty\":\"\",\"str0\":\"0\",\"list\":[\"a\",\"b\",\"c\"],\"obj\":{\"a\":1,\"nested\":{\"deep\":\"yes\"}},\"url\":\"https://example.com/?a=1&b=2\",\"color\":\"red\",\"items\":[{\"id\":1,\"name\":\"One\"},{\"id\":2,\"name\":\"Two\"}],\"nullv\":null,\"cls\":\"is-active\"}}}"
+    ],
+    [
+        "<div data-wp-interactive=\"myPlugin\"><a data-wp-bind--value=\"state.obj\" >x</a></div>",
+        "{\"state\":{\"myPlugin\":{\"open\":true,\"closed\":false,\"text\":\"Hello \\u003Cb\\u003E&amp;\\u003C/b\\u003E\",\"num\":42,\"float\":1.5,\"whole\":2,\"zero\":0,\"empty\":\"\",\"str0\":\"0\",\"list\":[\"a\",\"b\",\"c\"],\"obj\":{\"a\":1,\"nested\":{\"deep\":\"yes\"}},\"url\":\"https://example.com/?a=1&b=2\",\"color\":\"red\",\"items\":[{\"id\":1,\"name\":\"One\"},{\"id\":2,\"name\":\"Two\"}],\"nullv\":null,\"cls\":\"is-active\"}}}"
+    ],
+    [
+        "<div data-wp-interactive=\"myPlugin\"><a data-wp-bind--title=\"state.obj\" >x</a></div>",
+        "{\"state\":{\"myPlugin\":{\"open\":true,\"closed\":false,\"text\":\"Hello \\u003Cb\\u003E&amp;\\u003C/b\\u003E\",\"num\":42,\"float\":1.5,\"whole\":2,\"zero\":0,\"empty\":\"\",\"str0\":\"0\",\"list\":[\"a\",\"b\",\"c\"],\"obj\":{\"a\":1,\"nested\":{\"deep\":\"yes\"}},\"url\":\"https://example.com/?a=1&b=2\",\"color\":\"red\",\"items\":[{\"id\":1,\"name\":\"One\"},{\"id\":2,\"name\":\"Two\"}],\"nullv\":null,\"cls\":\"is-active\"}}}"
+    ],
+    [
+        "<div data-wp-interactive=\"myPlugin\"><a data-wp-bind--hidden=\"state.missing\" >x</a></div>",
+        "{\"state\":{\"myPlugin\":{\"open\":true,\"closed\":false,\"text\":\"Hello \\u003Cb\\u003E&amp;\\u003C/b\\u003E\",\"num\":42,\"float\":1.5,\"whole\":2,\"zero\":0,\"empty\":\"\",\"str0\":\"0\",\"list\":[\"a\",\"b\",\"c\"],\"obj\":{\"a\":1,\"nested\":{\"deep\":\"yes\"}},\"url\":\"https://example.com/?a=1&b=2\",\"color\":\"red\",\"items\":[{\"id\":1,\"name\":\"One\"},{\"id\":2,\"name\":\"Two\"}],\"nullv\":null,\"cls\":\"is-active\"}}}"
+    ],
+    [
+        "<div data-wp-interactive=\"myPlugin\"><a data-wp-bind--aria-expanded=\"state.missing\" >x</a></div>",
+        "{\"state\":{\"myPlugin\":{\"open\":true,\"closed\":false,\"text\":\"Hello \\u003Cb\\u003E&amp;\\u003C/b\\u003E\",\"num\":42,\"float\":1.5,\"whole\":2,\"zero\":0,\"empty\":\"\",\"str0\":\"0\",\"list\":[\"a\",\"b\",\"c\"],\"obj\":{\"a\":1,\"nested\":{\"deep\":\"yes\"}},\"url\":\"https://example.com/?a=1&b=2\",\"color\":\"red\",\"items\":[{\"id\":1,\"name\":\"One\"},{\"id\":2,\"name\":\"Two\"}],\"nullv\":null,\"cls\":\"is-active\"}}}"
+    ],
+    [
+        "<div data-wp-interactive=\"myPlugin\"><a data-wp-bind--data-x=\"state.missing\" >x</a></div>",
+        "{\"state\":{\"myPlugin\":{\"open\":true,\"closed\":false,\"text\":\"Hello \\u003Cb\\u003E&amp;\\u003C/b\\u003E\",\"num\":42,\"float\":1.5,\"whole\":2,\"zero\":0,\"empty\":\"\",\"str0\":\"0\",\"list\":[\"a\",\"b\",\"c\"],\"obj\":{\"a\":1,\"nested\":{\"deep\":\"yes\"}},\"url\":\"https://example.com/?a=1&b=2\",\"color\":\"red\",\"items\":[{\"id\":1,\"name\":\"One\"},{\"id\":2,\"name\":\"Two\"}],\"nullv\":null,\"cls\":\"is-active\"}}}"
+    ],
+    [
+        "<div data-wp-interactive=\"myPlugin\"><a data-wp-bind--href=\"state.missing\" >x</a></div>",
+        "{\"state\":{\"myPlugin\":{\"open\":true,\"closed\":false,\"text\":\"Hello \\u003Cb\\u003E&amp;\\u003C/b\\u003E\",\"num\":42,\"float\":1.5,\"whole\":2,\"zero\":0,\"empty\":\"\",\"str0\":\"0\",\"list\":[\"a\",\"b\",\"c\"],\"obj\":{\"a\":1,\"nested\":{\"deep\":\"yes\"}},\"url\":\"https://example.com/?a=1&b=2\",\"color\":\"red\",\"items\":[{\"id\":1,\"name\":\"One\"},{\"id\":2,\"name\":\"Two\"}],\"nullv\":null,\"cls\":\"is-active\"}}}"
+    ],
+    [
+        "<div data-wp-interactive=\"myPlugin\"><a data-wp-bind--value=\"state.missing\" >x</a></div>",
+        "{\"state\":{\"myPlugin\":{\"open\":true,\"closed\":false,\"text\":\"Hello \\u003Cb\\u003E&amp;\\u003C/b\\u003E\",\"num\":42,\"float\":1.5,\"whole\":2,\"zero\":0,\"empty\":\"\",\"str0\":\"0\",\"list\":[\"a\",\"b\",\"c\"],\"obj\":{\"a\":1,\"nested\":{\"deep\":\"yes\"}},\"url\":\"https://example.com/?a=1&b=2\",\"color\":\"red\",\"items\":[{\"id\":1,\"name\":\"One\"},{\"id\":2,\"name\":\"Two\"}],\"nullv\":null,\"cls\":\"is-active\"}}}"
+    ],
+    [
+        "<div data-wp-interactive=\"myPlugin\"><a data-wp-bind--title=\"state.missing\" >x</a></div>",
+        "{\"state\":{\"myPlugin\":{\"open\":true,\"closed\":false,\"text\":\"Hello \\u003Cb\\u003E&amp;\\u003C/b\\u003E\",\"num\":42,\"float\":1.5,\"whole\":2,\"zero\":0,\"empty\":\"\",\"str0\":\"0\",\"list\":[\"a\",\"b\",\"c\"],\"obj\":{\"a\":1,\"nested\":{\"deep\":\"yes\"}},\"url\":\"https://example.com/?a=1&b=2\",\"color\":\"red\",\"items\":[{\"id\":1,\"name\":\"One\"},{\"id\":2,\"name\":\"Two\"}],\"nullv\":null,\"cls\":\"is-active\"}}}"
+    ],
+    [
+        "<div data-wp-interactive=\"myPlugin\"><a data-wp-bind--hidden=\"state.nullv\" >x</a></div>",
+        "{\"state\":{\"myPlugin\":{\"open\":true,\"closed\":false,\"text\":\"Hello \\u003Cb\\u003E&amp;\\u003C/b\\u003E\",\"num\":42,\"float\":1.5,\"whole\":2,\"zero\":0,\"empty\":\"\",\"str0\":\"0\",\"list\":[\"a\",\"b\",\"c\"],\"obj\":{\"a\":1,\"nested\":{\"deep\":\"yes\"}},\"url\":\"https://example.com/?a=1&b=2\",\"color\":\"red\",\"items\":[{\"id\":1,\"name\":\"One\"},{\"id\":2,\"name\":\"Two\"}],\"nullv\":null,\"cls\":\"is-active\"}}}"
+    ],
+    [
+        "<div data-wp-interactive=\"myPlugin\"><a data-wp-bind--aria-expanded=\"state.nullv\" >x</a></div>",
+        "{\"state\":{\"myPlugin\":{\"open\":true,\"closed\":false,\"text\":\"Hello \\u003Cb\\u003E&amp;\\u003C/b\\u003E\",\"num\":42,\"float\":1.5,\"whole\":2,\"zero\":0,\"empty\":\"\",\"str0\":\"0\",\"list\":[\"a\",\"b\",\"c\"],\"obj\":{\"a\":1,\"nested\":{\"deep\":\"yes\"}},\"url\":\"https://example.com/?a=1&b=2\",\"color\":\"red\",\"items\":[{\"id\":1,\"name\":\"One\"},{\"id\":2,\"name\":\"Two\"}],\"nullv\":null,\"cls\":\"is-active\"}}}"
+    ],
+    [
+        "<div data-wp-interactive=\"myPlugin\"><a data-wp-bind--data-x=\"state.nullv\" >x</a></div>",
+        "{\"state\":{\"myPlugin\":{\"open\":true,\"closed\":false,\"text\":\"Hello \\u003Cb\\u003E&amp;\\u003C/b\\u003E\",\"num\":42,\"float\":1.5,\"whole\":2,\"zero\":0,\"empty\":\"\",\"str0\":\"0\",\"list\":[\"a\",\"b\",\"c\"],\"obj\":{\"a\":1,\"nested\":{\"deep\":\"yes\"}},\"url\":\"https://example.com/?a=1&b=2\",\"color\":\"red\",\"items\":[{\"id\":1,\"name\":\"One\"},{\"id\":2,\"name\":\"Two\"}],\"nullv\":null,\"cls\":\"is-active\"}}}"
+    ],
+    [
+        "<div data-wp-interactive=\"myPlugin\"><a data-wp-bind--href=\"state.nullv\" >x</a></div>",
+        "{\"state\":{\"myPlugin\":{\"open\":true,\"closed\":false,\"text\":\"Hello \\u003Cb\\u003E&amp;\\u003C/b\\u003E\",\"num\":42,\"float\":1.5,\"whole\":2,\"zero\":0,\"empty\":\"\",\"str0\":\"0\",\"list\":[\"a\",\"b\",\"c\"],\"obj\":{\"a\":1,\"nested\":{\"deep\":\"yes\"}},\"url\":\"https://example.com/?a=1&b=2\",\"color\":\"red\",\"items\":[{\"id\":1,\"name\":\"One\"},{\"id\":2,\"name\":\"Two\"}],\"nullv\":null,\"cls\":\"is-active\"}}}"
+    ],
+    [
+        "<div data-wp-interactive=\"myPlugin\"><a data-wp-bind--value=\"state.nullv\" >x</a></div>",
+        "{\"state\":{\"myPlugin\":{\"open\":true,\"closed\":false,\"text\":\"Hello \\u003Cb\\u003E&amp;\\u003C/b\\u003E\",\"num\":42,\"float\":1.5,\"whole\":2,\"zero\":0,\"empty\":\"\",\"str0\":\"0\",\"list\":[\"a\",\"b\",\"c\"],\"obj\":{\"a\":1,\"nested\":{\"deep\":\"yes\"}},\"url\":\"https://example.com/?a=1&b=2\",\"color\":\"red\",\"items\":[{\"id\":1,\"name\":\"One\"},{\"id\":2,\"name\":\"Two\"}],\"nullv\":null,\"cls\":\"is-active\"}}}"
+    ],
+    [
+        "<div data-wp-interactive=\"myPlugin\"><a data-wp-bind--title=\"state.nullv\" >x</a></div>",
+        "{\"state\":{\"myPlugin\":{\"open\":true,\"closed\":false,\"text\":\"Hello \\u003Cb\\u003E&amp;\\u003C/b\\u003E\",\"num\":42,\"float\":1.5,\"whole\":2,\"zero\":0,\"empty\":\"\",\"str0\":\"0\",\"list\":[\"a\",\"b\",\"c\"],\"obj\":{\"a\":1,\"nested\":{\"deep\":\"yes\"}},\"url\":\"https://example.com/?a=1&b=2\",\"color\":\"red\",\"items\":[{\"id\":1,\"name\":\"One\"},{\"id\":2,\"name\":\"Two\"}],\"nullv\":null,\"cls\":\"is-active\"}}}"
+    ],
+    [
+        "<div data-wp-interactive=\"myPlugin\"><a data-wp-bind--hidden=\"state.list.length\" hidden=\"3\">x</a></div>",
+        "{\"state\":{\"myPlugin\":{\"open\":true,\"closed\":false,\"text\":\"Hello \\u003Cb\\u003E&amp;\\u003C/b\\u003E\",\"num\":42,\"float\":1.5,\"whole\":2,\"zero\":0,\"empty\":\"\",\"str0\":\"0\",\"list\":[\"a\",\"b\",\"c\"],\"obj\":{\"a\":1,\"nested\":{\"deep\":\"yes\"}},\"url\":\"https://example.com/?a=1&b=2\",\"color\":\"red\",\"items\":[{\"id\":1,\"name\":\"One\"},{\"id\":2,\"name\":\"Two\"}],\"nullv\":null,\"cls\":\"is-active\"}}}"
+    ],
+    [
+        "<div data-wp-interactive=\"myPlugin\"><a data-wp-bind--aria-expanded=\"state.list.length\" aria-expanded=\"3\">x</a></div>",
+        "{\"state\":{\"myPlugin\":{\"open\":true,\"closed\":false,\"text\":\"Hello \\u003Cb\\u003E&amp;\\u003C/b\\u003E\",\"num\":42,\"float\":1.5,\"whole\":2,\"zero\":0,\"empty\":\"\",\"str0\":\"0\",\"list\":[\"a\",\"b\",\"c\"],\"obj\":{\"a\":1,\"nested\":{\"deep\":\"yes\"}},\"url\":\"https://example.com/?a=1&b=2\",\"color\":\"red\",\"items\":[{\"id\":1,\"name\":\"One\"},{\"id\":2,\"name\":\"Two\"}],\"nullv\":null,\"cls\":\"is-active\"}}}"
+    ],
+    [
+        "<div data-wp-interactive=\"myPlugin\"><a data-wp-bind--data-x=\"state.list.length\" data-x=\"3\">x</a></div>",
+        "{\"state\":{\"myPlugin\":{\"open\":true,\"closed\":false,\"text\":\"Hello \\u003Cb\\u003E&amp;\\u003C/b\\u003E\",\"num\":42,\"float\":1.5,\"whole\":2,\"zero\":0,\"empty\":\"\",\"str0\":\"0\",\"list\":[\"a\",\"b\",\"c\"],\"obj\":{\"a\":1,\"nested\":{\"deep\":\"yes\"}},\"url\":\"https://example.com/?a=1&b=2\",\"color\":\"red\",\"items\":[{\"id\":1,\"name\":\"One\"},{\"id\":2,\"name\":\"Two\"}],\"nullv\":null,\"cls\":\"is-active\"}}}"
+    ],
+    [
+        "<div data-wp-interactive=\"myPlugin\"><a data-wp-bind--href=\"state.list.length\" href=\"http://3\">x</a></div>",
+        "{\"state\":{\"myPlugin\":{\"open\":true,\"closed\":false,\"text\":\"Hello \\u003Cb\\u003E&amp;\\u003C/b\\u003E\",\"num\":42,\"float\":1.5,\"whole\":2,\"zero\":0,\"empty\":\"\",\"str0\":\"0\",\"list\":[\"a\",\"b\",\"c\"],\"obj\":{\"a\":1,\"nested\":{\"deep\":\"yes\"}},\"url\":\"https://example.com/?a=1&b=2\",\"color\":\"red\",\"items\":[{\"id\":1,\"name\":\"One\"},{\"id\":2,\"name\":\"Two\"}],\"nullv\":null,\"cls\":\"is-active\"}}}"
+    ],
+    [
+        "<div data-wp-interactive=\"myPlugin\"><a data-wp-bind--value=\"state.list.length\" value=\"3\">x</a></div>",
+        "{\"state\":{\"myPlugin\":{\"open\":true,\"closed\":false,\"text\":\"Hello \\u003Cb\\u003E&amp;\\u003C/b\\u003E\",\"num\":42,\"float\":1.5,\"whole\":2,\"zero\":0,\"empty\":\"\",\"str0\":\"0\",\"list\":[\"a\",\"b\",\"c\"],\"obj\":{\"a\":1,\"nested\":{\"deep\":\"yes\"}},\"url\":\"https://example.com/?a=1&b=2\",\"color\":\"red\",\"items\":[{\"id\":1,\"name\":\"One\"},{\"id\":2,\"name\":\"Two\"}],\"nullv\":null,\"cls\":\"is-active\"}}}"
+    ],
+    [
+        "<div data-wp-interactive=\"myPlugin\"><a data-wp-bind--title=\"state.list.length\" title=\"3\">x</a></div>",
+        "{\"state\":{\"myPlugin\":{\"open\":true,\"closed\":false,\"text\":\"Hello \\u003Cb\\u003E&amp;\\u003C/b\\u003E\",\"num\":42,\"float\":1.5,\"whole\":2,\"zero\":0,\"empty\":\"\",\"str0\":\"0\",\"list\":[\"a\",\"b\",\"c\"],\"obj\":{\"a\":1,\"nested\":{\"deep\":\"yes\"}},\"url\":\"https://example.com/?a=1&b=2\",\"color\":\"red\",\"items\":[{\"id\":1,\"name\":\"One\"},{\"id\":2,\"name\":\"Two\"}],\"nullv\":null,\"cls\":\"is-active\"}}}"
+    ],
+    [
+        "<div data-wp-interactive=\"myPlugin\"><a data-wp-bind--hidden=\"state.text.length\" hidden=\"18\">x</a></div>",
+        "{\"state\":{\"myPlugin\":{\"open\":true,\"closed\":false,\"text\":\"Hello \\u003Cb\\u003E&amp;\\u003C/b\\u003E\",\"num\":42,\"float\":1.5,\"whole\":2,\"zero\":0,\"empty\":\"\",\"str0\":\"0\",\"list\":[\"a\",\"b\",\"c\"],\"obj\":{\"a\":1,\"nested\":{\"deep\":\"yes\"}},\"url\":\"https://example.com/?a=1&b=2\",\"color\":\"red\",\"items\":[{\"id\":1,\"name\":\"One\"},{\"id\":2,\"name\":\"Two\"}],\"nullv\":null,\"cls\":\"is-active\"}}}"
+    ],
+    [
+        "<div data-wp-interactive=\"myPlugin\"><a data-wp-bind--aria-expanded=\"state.text.length\" aria-expanded=\"18\">x</a></div>",
+        "{\"state\":{\"myPlugin\":{\"open\":true,\"closed\":false,\"text\":\"Hello \\u003Cb\\u003E&amp;\\u003C/b\\u003E\",\"num\":42,\"float\":1.5,\"whole\":2,\"zero\":0,\"empty\":\"\",\"str0\":\"0\",\"list\":[\"a\",\"b\",\"c\"],\"obj\":{\"a\":1,\"nested\":{\"deep\":\"yes\"}},\"url\":\"https://example.com/?a=1&b=2\",\"color\":\"red\",\"items\":[{\"id\":1,\"name\":\"One\"},{\"id\":2,\"name\":\"Two\"}],\"nullv\":null,\"cls\":\"is-active\"}}}"
+    ],
+    [
+        "<div data-wp-interactive=\"myPlugin\"><a data-wp-bind--data-x=\"state.text.length\" data-x=\"18\">x</a></div>",
+        "{\"state\":{\"myPlugin\":{\"open\":true,\"closed\":false,\"text\":\"Hello \\u003Cb\\u003E&amp;\\u003C/b\\u003E\",\"num\":42,\"float\":1.5,\"whole\":2,\"zero\":0,\"empty\":\"\",\"str0\":\"0\",\"list\":[\"a\",\"b\",\"c\"],\"obj\":{\"a\":1,\"nested\":{\"deep\":\"yes\"}},\"url\":\"https://example.com/?a=1&b=2\",\"color\":\"red\",\"items\":[{\"id\":1,\"name\":\"One\"},{\"id\":2,\"name\":\"Two\"}],\"nullv\":null,\"cls\":\"is-active\"}}}"
+    ],
+    [
+        "<div data-wp-interactive=\"myPlugin\"><a data-wp-bind--href=\"state.text.length\" href=\"http://18\">x</a></div>",
+        "{\"state\":{\"myPlugin\":{\"open\":true,\"closed\":false,\"text\":\"Hello \\u003Cb\\u003E&amp;\\u003C/b\\u003E\",\"num\":42,\"float\":1.5,\"whole\":2,\"zero\":0,\"empty\":\"\",\"str0\":\"0\",\"list\":[\"a\",\"b\",\"c\"],\"obj\":{\"a\":1,\"nested\":{\"deep\":\"yes\"}},\"url\":\"https://example.com/?a=1&b=2\",\"color\":\"red\",\"items\":[{\"id\":1,\"name\":\"One\"},{\"id\":2,\"name\":\"Two\"}],\"nullv\":null,\"cls\":\"is-active\"}}}"
+    ],
+    [
+        "<div data-wp-interactive=\"myPlugin\"><a data-wp-bind--value=\"state.text.length\" value=\"18\">x</a></div>",
+        "{\"state\":{\"myPlugin\":{\"open\":true,\"closed\":false,\"text\":\"Hello \\u003Cb\\u003E&amp;\\u003C/b\\u003E\",\"num\":42,\"float\":1.5,\"whole\":2,\"zero\":0,\"empty\":\"\",\"str0\":\"0\",\"list\":[\"a\",\"b\",\"c\"],\"obj\":{\"a\":1,\"nested\":{\"deep\":\"yes\"}},\"url\":\"https://example.com/?a=1&b=2\",\"color\":\"red\",\"items\":[{\"id\":1,\"name\":\"One\"},{\"id\":2,\"name\":\"Two\"}],\"nullv\":null,\"cls\":\"is-active\"}}}"
+    ],
+    [
+        "<div data-wp-interactive=\"myPlugin\"><a data-wp-bind--title=\"state.text.length\" title=\"18\">x</a></div>",
+        "{\"state\":{\"myPlugin\":{\"open\":true,\"closed\":false,\"text\":\"Hello \\u003Cb\\u003E&amp;\\u003C/b\\u003E\",\"num\":42,\"float\":1.5,\"whole\":2,\"zero\":0,\"empty\":\"\",\"str0\":\"0\",\"list\":[\"a\",\"b\",\"c\"],\"obj\":{\"a\":1,\"nested\":{\"deep\":\"yes\"}},\"url\":\"https://example.com/?a=1&b=2\",\"color\":\"red\",\"items\":[{\"id\":1,\"name\":\"One\"},{\"id\":2,\"name\":\"Two\"}],\"nullv\":null,\"cls\":\"is-active\"}}}"
+    ],
+    [
+        "<div data-wp-interactive=\"myPlugin\"><a data-wp-bind--hidden=\"state.obj.length\" >x</a></div>",
+        "{\"state\":{\"myPlugin\":{\"open\":true,\"closed\":false,\"text\":\"Hello \\u003Cb\\u003E&amp;\\u003C/b\\u003E\",\"num\":42,\"float\":1.5,\"whole\":2,\"zero\":0,\"empty\":\"\",\"str0\":\"0\",\"list\":[\"a\",\"b\",\"c\"],\"obj\":{\"a\":1,\"nested\":{\"deep\":\"yes\"}},\"url\":\"https://example.com/?a=1&b=2\",\"color\":\"red\",\"items\":[{\"id\":1,\"name\":\"One\"},{\"id\":2,\"name\":\"Two\"}],\"nullv\":null,\"cls\":\"is-active\"}}}"
+    ],
+    [
+        "<div data-wp-interactive=\"myPlugin\"><a data-wp-bind--aria-expanded=\"state.obj.length\" >x</a></div>",
+        "{\"state\":{\"myPlugin\":{\"open\":true,\"closed\":false,\"text\":\"Hello \\u003Cb\\u003E&amp;\\u003C/b\\u003E\",\"num\":42,\"float\":1.5,\"whole\":2,\"zero\":0,\"empty\":\"\",\"str0\":\"0\",\"list\":[\"a\",\"b\",\"c\"],\"obj\":{\"a\":1,\"nested\":{\"deep\":\"yes\"}},\"url\":\"https://example.com/?a=1&b=2\",\"color\":\"red\",\"items\":[{\"id\":1,\"name\":\"One\"},{\"id\":2,\"name\":\"Two\"}],\"nullv\":null,\"cls\":\"is-active\"}}}"
+    ],
+    [
+        "<div data-wp-interactive=\"myPlugin\"><a data-wp-bind--data-x=\"state.obj.length\" >x</a></div>",
+        "{\"state\":{\"myPlugin\":{\"open\":true,\"closed\":false,\"text\":\"Hello \\u003Cb\\u003E&amp;\\u003C/b\\u003E\",\"num\":42,\"float\":1.5,\"whole\":2,\"zero\":0,\"empty\":\"\",\"str0\":\"0\",\"list\":[\"a\",\"b\",\"c\"],\"obj\":{\"a\":1,\"nested\":{\"deep\":\"yes\"}},\"url\":\"https://example.com/?a=1&b=2\",\"color\":\"red\",\"items\":[{\"id\":1,\"name\":\"One\"},{\"id\":2,\"name\":\"Two\"}],\"nullv\":null,\"cls\":\"is-active\"}}}"
+    ],
+    [
+        "<div data-wp-interactive=\"myPlugin\"><a data-wp-bind--href=\"state.obj.length\" >x</a></div>",
+        "{\"state\":{\"myPlugin\":{\"open\":true,\"closed\":false,\"text\":\"Hello \\u003Cb\\u003E&amp;\\u003C/b\\u003E\",\"num\":42,\"float\":1.5,\"whole\":2,\"zero\":0,\"empty\":\"\",\"str0\":\"0\",\"list\":[\"a\",\"b\",\"c\"],\"obj\":{\"a\":1,\"nested\":{\"deep\":\"yes\"}},\"url\":\"https://example.com/?a=1&b=2\",\"color\":\"red\",\"items\":[{\"id\":1,\"name\":\"One\"},{\"id\":2,\"name\":\"Two\"}],\"nullv\":null,\"cls\":\"is-active\"}}}"
+    ],
+    [
+        "<div data-wp-interactive=\"myPlugin\"><a data-wp-bind--value=\"state.obj.length\" >x</a></div>",
+        "{\"state\":{\"myPlugin\":{\"open\":true,\"closed\":false,\"text\":\"Hello \\u003Cb\\u003E&amp;\\u003C/b\\u003E\",\"num\":42,\"float\":1.5,\"whole\":2,\"zero\":0,\"empty\":\"\",\"str0\":\"0\",\"list\":[\"a\",\"b\",\"c\"],\"obj\":{\"a\":1,\"nested\":{\"deep\":\"yes\"}},\"url\":\"https://example.com/?a=1&b=2\",\"color\":\"red\",\"items\":[{\"id\":1,\"name\":\"One\"},{\"id\":2,\"name\":\"Two\"}],\"nullv\":null,\"cls\":\"is-active\"}}}"
+    ],
+    [
+        "<div data-wp-interactive=\"myPlugin\"><a data-wp-bind--title=\"state.obj.length\" >x</a></div>",
+        "{\"state\":{\"myPlugin\":{\"open\":true,\"closed\":false,\"text\":\"Hello \\u003Cb\\u003E&amp;\\u003C/b\\u003E\",\"num\":42,\"float\":1.5,\"whole\":2,\"zero\":0,\"empty\":\"\",\"str0\":\"0\",\"list\":[\"a\",\"b\",\"c\"],\"obj\":{\"a\":1,\"nested\":{\"deep\":\"yes\"}},\"url\":\"https://example.com/?a=1&b=2\",\"color\":\"red\",\"items\":[{\"id\":1,\"name\":\"One\"},{\"id\":2,\"name\":\"Two\"}],\"nullv\":null,\"cls\":\"is-active\"}}}"
+    ],
+    [
+        "<div data-wp-interactive=\"myPlugin\"><a data-wp-bind--hidden=\"state.obj.nested.deep\" hidden=\"yes\">x</a></div>",
+        "{\"state\":{\"myPlugin\":{\"open\":true,\"closed\":false,\"text\":\"Hello \\u003Cb\\u003E&amp;\\u003C/b\\u003E\",\"num\":42,\"float\":1.5,\"whole\":2,\"zero\":0,\"empty\":\"\",\"str0\":\"0\",\"list\":[\"a\",\"b\",\"c\"],\"obj\":{\"a\":1,\"nested\":{\"deep\":\"yes\"}},\"url\":\"https://example.com/?a=1&b=2\",\"color\":\"red\",\"items\":[{\"id\":1,\"name\":\"One\"},{\"id\":2,\"name\":\"Two\"}],\"nullv\":null,\"cls\":\"is-active\"}}}"
+    ],
+    [
+        "<div data-wp-interactive=\"myPlugin\"><a data-wp-bind--aria-expanded=\"state.obj.nested.deep\" aria-expanded=\"yes\">x</a></div>",
+        "{\"state\":{\"myPlugin\":{\"open\":true,\"closed\":false,\"text\":\"Hello \\u003Cb\\u003E&amp;\\u003C/b\\u003E\",\"num\":42,\"float\":1.5,\"whole\":2,\"zero\":0,\"empty\":\"\",\"str0\":\"0\",\"list\":[\"a\",\"b\",\"c\"],\"obj\":{\"a\":1,\"nested\":{\"deep\":\"yes\"}},\"url\":\"https://example.com/?a=1&b=2\",\"color\":\"red\",\"items\":[{\"id\":1,\"name\":\"One\"},{\"id\":2,\"name\":\"Two\"}],\"nullv\":null,\"cls\":\"is-active\"}}}"
+    ],
+    [
+        "<div data-wp-interactive=\"myPlugin\"><a data-wp-bind--data-x=\"state.obj.nested.deep\" data-x=\"yes\">x</a></div>",
+        "{\"state\":{\"myPlugin\":{\"open\":true,\"closed\":false,\"text\":\"Hello \\u003Cb\\u003E&amp;\\u003C/b\\u003E\",\"num\":42,\"float\":1.5,\"whole\":2,\"zero\":0,\"empty\":\"\",\"str0\":\"0\",\"list\":[\"a\",\"b\",\"c\"],\"obj\":{\"a\":1,\"nested\":{\"deep\":\"yes\"}},\"url\":\"https://example.com/?a=1&b=2\",\"color\":\"red\",\"items\":[{\"id\":1,\"name\":\"One\"},{\"id\":2,\"name\":\"Two\"}],\"nullv\":null,\"cls\":\"is-active\"}}}"
+    ],
+    [
+        "<div data-wp-interactive=\"myPlugin\"><a data-wp-bind--href=\"state.obj.nested.deep\" href=\"http://yes\">x</a></div>",
+        "{\"state\":{\"myPlugin\":{\"open\":true,\"closed\":false,\"text\":\"Hello \\u003Cb\\u003E&amp;\\u003C/b\\u003E\",\"num\":42,\"float\":1.5,\"whole\":2,\"zero\":0,\"empty\":\"\",\"str0\":\"0\",\"list\":[\"a\",\"b\",\"c\"],\"obj\":{\"a\":1,\"nested\":{\"deep\":\"yes\"}},\"url\":\"https://example.com/?a=1&b=2\",\"color\":\"red\",\"items\":[{\"id\":1,\"name\":\"One\"},{\"id\":2,\"name\":\"Two\"}],\"nullv\":null,\"cls\":\"is-active\"}}}"
+    ],
+    [
+        "<div data-wp-interactive=\"myPlugin\"><a data-wp-bind--value=\"state.obj.nested.deep\" value=\"yes\">x</a></div>",
+        "{\"state\":{\"myPlugin\":{\"open\":true,\"closed\":false,\"text\":\"Hello \\u003Cb\\u003E&amp;\\u003C/b\\u003E\",\"num\":42,\"float\":1.5,\"whole\":2,\"zero\":0,\"empty\":\"\",\"str0\":\"0\",\"list\":[\"a\",\"b\",\"c\"],\"obj\":{\"a\":1,\"nested\":{\"deep\":\"yes\"}},\"url\":\"https://example.com/?a=1&b=2\",\"color\":\"red\",\"items\":[{\"id\":1,\"name\":\"One\"},{\"id\":2,\"name\":\"Two\"}],\"nullv\":null,\"cls\":\"is-active\"}}}"
+    ],
+    [
+        "<div data-wp-interactive=\"myPlugin\"><a data-wp-bind--title=\"state.obj.nested.deep\" title=\"yes\">x</a></div>",
+        "{\"state\":{\"myPlugin\":{\"open\":true,\"closed\":false,\"text\":\"Hello \\u003Cb\\u003E&amp;\\u003C/b\\u003E\",\"num\":42,\"float\":1.5,\"whole\":2,\"zero\":0,\"empty\":\"\",\"str0\":\"0\",\"list\":[\"a\",\"b\",\"c\"],\"obj\":{\"a\":1,\"nested\":{\"deep\":\"yes\"}},\"url\":\"https://example.com/?a=1&b=2\",\"color\":\"red\",\"items\":[{\"id\":1,\"name\":\"One\"},{\"id\":2,\"name\":\"Two\"}],\"nullv\":null,\"cls\":\"is-active\"}}}"
+    ],
+    [
+        "<div data-wp-interactive=\"myPlugin\"><a data-wp-bind--hidden=\"state.list.1\" hidden=\"b\">x</a></div>",
+        "{\"state\":{\"myPlugin\":{\"open\":true,\"closed\":false,\"text\":\"Hello \\u003Cb\\u003E&amp;\\u003C/b\\u003E\",\"num\":42,\"float\":1.5,\"whole\":2,\"zero\":0,\"empty\":\"\",\"str0\":\"0\",\"list\":[\"a\",\"b\",\"c\"],\"obj\":{\"a\":1,\"nested\":{\"deep\":\"yes\"}},\"url\":\"https://example.com/?a=1&b=2\",\"color\":\"red\",\"items\":[{\"id\":1,\"name\":\"One\"},{\"id\":2,\"name\":\"Two\"}],\"nullv\":null,\"cls\":\"is-active\"}}}"
+    ],
+    [
+        "<div data-wp-interactive=\"myPlugin\"><a data-wp-bind--aria-expanded=\"state.list.1\" aria-expanded=\"b\">x</a></div>",
+        "{\"state\":{\"myPlugin\":{\"open\":true,\"closed\":false,\"text\":\"Hello \\u003Cb\\u003E&amp;\\u003C/b\\u003E\",\"num\":42,\"float\":1.5,\"whole\":2,\"zero\":0,\"empty\":\"\",\"str0\":\"0\",\"list\":[\"a\",\"b\",\"c\"],\"obj\":{\"a\":1,\"nested\":{\"deep\":\"yes\"}},\"url\":\"https://example.com/?a=1&b=2\",\"color\":\"red\",\"items\":[{\"id\":1,\"name\":\"One\"},{\"id\":2,\"name\":\"Two\"}],\"nullv\":null,\"cls\":\"is-active\"}}}"
+    ],
+    [
+        "<div data-wp-interactive=\"myPlugin\"><a data-wp-bind--data-x=\"state.list.1\" data-x=\"b\">x</a></div>",
+        "{\"state\":{\"myPlugin\":{\"open\":true,\"closed\":false,\"text\":\"Hello \\u003Cb\\u003E&amp;\\u003C/b\\u003E\",\"num\":42,\"float\":1.5,\"whole\":2,\"zero\":0,\"empty\":\"\",\"str0\":\"0\",\"list\":[\"a\",\"b\",\"c\"],\"obj\":{\"a\":1,\"nested\":{\"deep\":\"yes\"}},\"url\":\"https://example.com/?a=1&b=2\",\"color\":\"red\",\"items\":[{\"id\":1,\"name\":\"One\"},{\"id\":2,\"name\":\"Two\"}],\"nullv\":null,\"cls\":\"is-active\"}}}"
+    ],
+    [
+        "<div data-wp-interactive=\"myPlugin\"><a data-wp-bind--href=\"state.list.1\" href=\"http://b\">x</a></div>",
+        "{\"state\":{\"myPlugin\":{\"open\":true,\"closed\":false,\"text\":\"Hello \\u003Cb\\u003E&amp;\\u003C/b\\u003E\",\"num\":42,\"float\":1.5,\"whole\":2,\"zero\":0,\"empty\":\"\",\"str0\":\"0\",\"list\":[\"a\",\"b\",\"c\"],\"obj\":{\"a\":1,\"nested\":{\"deep\":\"yes\"}},\"url\":\"https://example.com/?a=1&b=2\",\"color\":\"red\",\"items\":[{\"id\":1,\"name\":\"One\"},{\"id\":2,\"name\":\"Two\"}],\"nullv\":null,\"cls\":\"is-active\"}}}"
+    ],
+    [
+        "<div data-wp-interactive=\"myPlugin\"><a data-wp-bind--value=\"state.list.1\" value=\"b\">x</a></div>",
+        "{\"state\":{\"myPlugin\":{\"open\":true,\"closed\":false,\"text\":\"Hello \\u003Cb\\u003E&amp;\\u003C/b\\u003E\",\"num\":42,\"float\":1.5,\"whole\":2,\"zero\":0,\"empty\":\"\",\"str0\":\"0\",\"list\":[\"a\",\"b\",\"c\"],\"obj\":{\"a\":1,\"nested\":{\"deep\":\"yes\"}},\"url\":\"https://example.com/?a=1&b=2\",\"color\":\"red\",\"items\":[{\"id\":1,\"name\":\"One\"},{\"id\":2,\"name\":\"Two\"}],\"nullv\":null,\"cls\":\"is-active\"}}}"
+    ],
+    [
+        "<div data-wp-interactive=\"myPlugin\"><a data-wp-bind--title=\"state.list.1\" title=\"b\">x</a></div>",
+        "{\"state\":{\"myPlugin\":{\"open\":true,\"closed\":false,\"text\":\"Hello \\u003Cb\\u003E&amp;\\u003C/b\\u003E\",\"num\":42,\"float\":1.5,\"whole\":2,\"zero\":0,\"empty\":\"\",\"str0\":\"0\",\"list\":[\"a\",\"b\",\"c\"],\"obj\":{\"a\":1,\"nested\":{\"deep\":\"yes\"}},\"url\":\"https://example.com/?a=1&b=2\",\"color\":\"red\",\"items\":[{\"id\":1,\"name\":\"One\"},{\"id\":2,\"name\":\"Two\"}],\"nullv\":null,\"cls\":\"is-active\"}}}"
+    ],
+    [
+        "<div data-wp-interactive=\"myPlugin\"><a data-wp-bind--hidden=\"state.items.0.name\" hidden=\"One\">x</a></div>",
+        "{\"state\":{\"myPlugin\":{\"open\":true,\"closed\":false,\"text\":\"Hello \\u003Cb\\u003E&amp;\\u003C/b\\u003E\",\"num\":42,\"float\":1.5,\"whole\":2,\"zero\":0,\"empty\":\"\",\"str0\":\"0\",\"list\":[\"a\",\"b\",\"c\"],\"obj\":{\"a\":1,\"nested\":{\"deep\":\"yes\"}},\"url\":\"https://example.com/?a=1&b=2\",\"color\":\"red\",\"items\":[{\"id\":1,\"name\":\"One\"},{\"id\":2,\"name\":\"Two\"}],\"nullv\":null,\"cls\":\"is-active\"}}}"
+    ],
+    [
+        "<div data-wp-interactive=\"myPlugin\"><a data-wp-bind--aria-expanded=\"state.items.0.name\" aria-expanded=\"One\">x</a></div>",
+        "{\"state\":{\"myPlugin\":{\"open\":true,\"closed\":false,\"text\":\"Hello \\u003Cb\\u003E&amp;\\u003C/b\\u003E\",\"num\":42,\"float\":1.5,\"whole\":2,\"zero\":0,\"empty\":\"\",\"str0\":\"0\",\"list\":[\"a\",\"b\",\"c\"],\"obj\":{\"a\":1,\"nested\":{\"deep\":\"yes\"}},\"url\":\"https://example.com/?a=1&b=2\",\"color\":\"red\",\"items\":[{\"id\":1,\"name\":\"One\"},{\"id\":2,\"name\":\"Two\"}],\"nullv\":null,\"cls\":\"is-active\"}}}"
+    ],
+    [
+        "<div data-wp-interactive=\"myPlugin\"><a data-wp-bind--data-x=\"state.items.0.name\" data-x=\"One\">x</a></div>",
+        "{\"state\":{\"myPlugin\":{\"open\":true,\"closed\":false,\"text\":\"Hello \\u003Cb\\u003E&amp;\\u003C/b\\u003E\",\"num\":42,\"float\":1.5,\"whole\":2,\"zero\":0,\"empty\":\"\",\"str0\":\"0\",\"list\":[\"a\",\"b\",\"c\"],\"obj\":{\"a\":1,\"nested\":{\"deep\":\"yes\"}},\"url\":\"https://example.com/?a=1&b=2\",\"color\":\"red\",\"items\":[{\"id\":1,\"name\":\"One\"},{\"id\":2,\"name\":\"Two\"}],\"nullv\":null,\"cls\":\"is-active\"}}}"
+    ],
+    [
+        "<div data-wp-interactive=\"myPlugin\"><a data-wp-bind--href=\"state.items.0.name\" href=\"http://One\">x</a></div>",
+        "{\"state\":{\"myPlugin\":{\"open\":true,\"closed\":false,\"text\":\"Hello \\u003Cb\\u003E&amp;\\u003C/b\\u003E\",\"num\":42,\"float\":1.5,\"whole\":2,\"zero\":0,\"empty\":\"\",\"str0\":\"0\",\"list\":[\"a\",\"b\",\"c\"],\"obj\":{\"a\":1,\"nested\":{\"deep\":\"yes\"}},\"url\":\"https://example.com/?a=1&b=2\",\"color\":\"red\",\"items\":[{\"id\":1,\"name\":\"One\"},{\"id\":2,\"name\":\"Two\"}],\"nullv\":null,\"cls\":\"is-active\"}}}"
+    ],
+    [
+        "<div data-wp-interactive=\"myPlugin\"><a data-wp-bind--value=\"state.items.0.name\" value=\"One\">x</a></div>",
+        "{\"state\":{\"myPlugin\":{\"open\":true,\"closed\":false,\"text\":\"Hello \\u003Cb\\u003E&amp;\\u003C/b\\u003E\",\"num\":42,\"float\":1.5,\"whole\":2,\"zero\":0,\"empty\":\"\",\"str0\":\"0\",\"list\":[\"a\",\"b\",\"c\"],\"obj\":{\"a\":1,\"nested\":{\"deep\":\"yes\"}},\"url\":\"https://example.com/?a=1&b=2\",\"color\":\"red\",\"items\":[{\"id\":1,\"name\":\"One\"},{\"id\":2,\"name\":\"Two\"}],\"nullv\":null,\"cls\":\"is-active\"}}}"
+    ],
+    [
+        "<div data-wp-interactive=\"myPlugin\"><a data-wp-bind--title=\"state.items.0.name\" title=\"One\">x</a></div>",
+        "{\"state\":{\"myPlugin\":{\"open\":true,\"closed\":false,\"text\":\"Hello \\u003Cb\\u003E&amp;\\u003C/b\\u003E\",\"num\":42,\"float\":1.5,\"whole\":2,\"zero\":0,\"empty\":\"\",\"str0\":\"0\",\"list\":[\"a\",\"b\",\"c\"],\"obj\":{\"a\":1,\"nested\":{\"deep\":\"yes\"}},\"url\":\"https://example.com/?a=1&b=2\",\"color\":\"red\",\"items\":[{\"id\":1,\"name\":\"One\"},{\"id\":2,\"name\":\"Two\"}],\"nullv\":null,\"cls\":\"is-active\"}}}"
+    ],
+    [
+        "<div data-wp-interactive=\"myPlugin\"><a data-wp-bind--hidden=\"myPlugin::state.text\" hidden=\"Hello &lt;b&gt;&amp;amp;&lt;/b&gt;\">x</a></div>",
+        "{\"state\":{\"myPlugin\":{\"open\":true,\"closed\":false,\"text\":\"Hello \\u003Cb\\u003E&amp;\\u003C/b\\u003E\",\"num\":42,\"float\":1.5,\"whole\":2,\"zero\":0,\"empty\":\"\",\"str0\":\"0\",\"list\":[\"a\",\"b\",\"c\"],\"obj\":{\"a\":1,\"nested\":{\"deep\":\"yes\"}},\"url\":\"https://example.com/?a=1&b=2\",\"color\":\"red\",\"items\":[{\"id\":1,\"name\":\"One\"},{\"id\":2,\"name\":\"Two\"}],\"nullv\":null,\"cls\":\"is-active\"}}}"
+    ],
+    [
+        "<div data-wp-interactive=\"myPlugin\"><a data-wp-bind--aria-expanded=\"myPlugin::state.text\" aria-expanded=\"Hello &lt;b&gt;&amp;amp;&lt;/b&gt;\">x</a></div>",
+        "{\"state\":{\"myPlugin\":{\"open\":true,\"closed\":false,\"text\":\"Hello \\u003Cb\\u003E&amp;\\u003C/b\\u003E\",\"num\":42,\"float\":1.5,\"whole\":2,\"zero\":0,\"empty\":\"\",\"str0\":\"0\",\"list\":[\"a\",\"b\",\"c\"],\"obj\":{\"a\":1,\"nested\":{\"deep\":\"yes\"}},\"url\":\"https://example.com/?a=1&b=2\",\"color\":\"red\",\"items\":[{\"id\":1,\"name\":\"One\"},{\"id\":2,\"name\":\"Two\"}],\"nullv\":null,\"cls\":\"is-active\"}}}"
+    ],
+    [
+        "<div data-wp-interactive=\"myPlugin\"><a data-wp-bind--data-x=\"myPlugin::state.text\" data-x=\"Hello &lt;b&gt;&amp;amp;&lt;/b&gt;\">x</a></div>",
+        "{\"state\":{\"myPlugin\":{\"open\":true,\"closed\":false,\"text\":\"Hello \\u003Cb\\u003E&amp;\\u003C/b\\u003E\",\"num\":42,\"float\":1.5,\"whole\":2,\"zero\":0,\"empty\":\"\",\"str0\":\"0\",\"list\":[\"a\",\"b\",\"c\"],\"obj\":{\"a\":1,\"nested\":{\"deep\":\"yes\"}},\"url\":\"https://example.com/?a=1&b=2\",\"color\":\"red\",\"items\":[{\"id\":1,\"name\":\"One\"},{\"id\":2,\"name\":\"Two\"}],\"nullv\":null,\"cls\":\"is-active\"}}}"
+    ],
+    [
+        "<div data-wp-interactive=\"myPlugin\"><a data-wp-bind--href=\"myPlugin::state.text\" href=\"http://Hello%20b&#038;/b\">x</a></div>",
+        "{\"state\":{\"myPlugin\":{\"open\":true,\"closed\":false,\"text\":\"Hello \\u003Cb\\u003E&amp;\\u003C/b\\u003E\",\"num\":42,\"float\":1.5,\"whole\":2,\"zero\":0,\"empty\":\"\",\"str0\":\"0\",\"list\":[\"a\",\"b\",\"c\"],\"obj\":{\"a\":1,\"nested\":{\"deep\":\"yes\"}},\"url\":\"https://example.com/?a=1&b=2\",\"color\":\"red\",\"items\":[{\"id\":1,\"name\":\"One\"},{\"id\":2,\"name\":\"Two\"}],\"nullv\":null,\"cls\":\"is-active\"}}}"
+    ],
+    [
+        "<div data-wp-interactive=\"myPlugin\"><a data-wp-bind--value=\"myPlugin::state.text\" value=\"Hello &lt;b&gt;&amp;amp;&lt;/b&gt;\">x</a></div>",
+        "{\"state\":{\"myPlugin\":{\"open\":true,\"closed\":false,\"text\":\"Hello \\u003Cb\\u003E&amp;\\u003C/b\\u003E\",\"num\":42,\"float\":1.5,\"whole\":2,\"zero\":0,\"empty\":\"\",\"str0\":\"0\",\"list\":[\"a\",\"b\",\"c\"],\"obj\":{\"a\":1,\"nested\":{\"deep\":\"yes\"}},\"url\":\"https://example.com/?a=1&b=2\",\"color\":\"red\",\"items\":[{\"id\":1,\"name\":\"One\"},{\"id\":2,\"name\":\"Two\"}],\"nullv\":null,\"cls\":\"is-active\"}}}"
+    ],
+    [
+        "<div data-wp-interactive=\"myPlugin\"><a data-wp-bind--title=\"myPlugin::state.text\" title=\"Hello &lt;b&gt;&amp;amp;&lt;/b&gt;\">x</a></div>",
+        "{\"state\":{\"myPlugin\":{\"open\":true,\"closed\":false,\"text\":\"Hello \\u003Cb\\u003E&amp;\\u003C/b\\u003E\",\"num\":42,\"float\":1.5,\"whole\":2,\"zero\":0,\"empty\":\"\",\"str0\":\"0\",\"list\":[\"a\",\"b\",\"c\"],\"obj\":{\"a\":1,\"nested\":{\"deep\":\"yes\"}},\"url\":\"https://example.com/?a=1&b=2\",\"color\":\"red\",\"items\":[{\"id\":1,\"name\":\"One\"},{\"id\":2,\"name\":\"Two\"}],\"nullv\":null,\"cls\":\"is-active\"}}}"
+    ],
+    [
+        "<div data-wp-interactive=\"myPlugin\"><a data-wp-bind--hidden=\"other::state.text\" >x</a></div>",
+        "{\"state\":{\"myPlugin\":{\"open\":true,\"closed\":false,\"text\":\"Hello \\u003Cb\\u003E&amp;\\u003C/b\\u003E\",\"num\":42,\"float\":1.5,\"whole\":2,\"zero\":0,\"empty\":\"\",\"str0\":\"0\",\"list\":[\"a\",\"b\",\"c\"],\"obj\":{\"a\":1,\"nested\":{\"deep\":\"yes\"}},\"url\":\"https://example.com/?a=1&b=2\",\"color\":\"red\",\"items\":[{\"id\":1,\"name\":\"One\"},{\"id\":2,\"name\":\"Two\"}],\"nullv\":null,\"cls\":\"is-active\"}}}"
+    ],
+    [
+        "<div data-wp-interactive=\"myPlugin\"><a data-wp-bind--aria-expanded=\"other::state.text\" >x</a></div>",
+        "{\"state\":{\"myPlugin\":{\"open\":true,\"closed\":false,\"text\":\"Hello \\u003Cb\\u003E&amp;\\u003C/b\\u003E\",\"num\":42,\"float\":1.5,\"whole\":2,\"zero\":0,\"empty\":\"\",\"str0\":\"0\",\"list\":[\"a\",\"b\",\"c\"],\"obj\":{\"a\":1,\"nested\":{\"deep\":\"yes\"}},\"url\":\"https://example.com/?a=1&b=2\",\"color\":\"red\",\"items\":[{\"id\":1,\"name\":\"One\"},{\"id\":2,\"name\":\"Two\"}],\"nullv\":null,\"cls\":\"is-active\"}}}"
+    ],
+    [
+        "<div data-wp-interactive=\"myPlugin\"><a data-wp-bind--data-x=\"other::state.text\" >x</a></div>",
+        "{\"state\":{\"myPlugin\":{\"open\":true,\"closed\":false,\"text\":\"Hello \\u003Cb\\u003E&amp;\\u003C/b\\u003E\",\"num\":42,\"float\":1.5,\"whole\":2,\"zero\":0,\"empty\":\"\",\"str0\":\"0\",\"list\":[\"a\",\"b\",\"c\"],\"obj\":{\"a\":1,\"nested\":{\"deep\":\"yes\"}},\"url\":\"https://example.com/?a=1&b=2\",\"color\":\"red\",\"items\":[{\"id\":1,\"name\":\"One\"},{\"id\":2,\"name\":\"Two\"}],\"nullv\":null,\"cls\":\"is-active\"}}}"
+    ],
+    [
+        "<div data-wp-interactive=\"myPlugin\"><a data-wp-bind--href=\"other::state.text\" >x</a></div>",
+        "{\"state\":{\"myPlugin\":{\"open\":true,\"closed\":false,\"text\":\"Hello \\u003Cb\\u003E&amp;\\u003C/b\\u003E\",\"num\":42,\"float\":1.5,\"whole\":2,\"zero\":0,\"empty\":\"\",\"str0\":\"0\",\"list\":[\"a\",\"b\",\"c\"],\"obj\":{\"a\":1,\"nested\":{\"deep\":\"yes\"}},\"url\":\"https://example.com/?a=1&b=2\",\"color\":\"red\",\"items\":[{\"id\":1,\"name\":\"One\"},{\"id\":2,\"name\":\"Two\"}],\"nullv\":null,\"cls\":\"is-active\"}}}"
+    ],
+    [
+        "<div data-wp-interactive=\"myPlugin\"><a data-wp-bind--value=\"other::state.text\" >x</a></div>",
+        "{\"state\":{\"myPlugin\":{\"open\":true,\"closed\":false,\"text\":\"Hello \\u003Cb\\u003E&amp;\\u003C/b\\u003E\",\"num\":42,\"float\":1.5,\"whole\":2,\"zero\":0,\"empty\":\"\",\"str0\":\"0\",\"list\":[\"a\",\"b\",\"c\"],\"obj\":{\"a\":1,\"nested\":{\"deep\":\"yes\"}},\"url\":\"https://example.com/?a=1&b=2\",\"color\":\"red\",\"items\":[{\"id\":1,\"name\":\"One\"},{\"id\":2,\"name\":\"Two\"}],\"nullv\":null,\"cls\":\"is-active\"}}}"
+    ],
+    [
+        "<div data-wp-interactive=\"myPlugin\"><a data-wp-bind--title=\"other::state.text\" >x</a></div>",
+        "{\"state\":{\"myPlugin\":{\"open\":true,\"closed\":false,\"text\":\"Hello \\u003Cb\\u003E&amp;\\u003C/b\\u003E\",\"num\":42,\"float\":1.5,\"whole\":2,\"zero\":0,\"empty\":\"\",\"str0\":\"0\",\"list\":[\"a\",\"b\",\"c\"],\"obj\":{\"a\":1,\"nested\":{\"deep\":\"yes\"}},\"url\":\"https://example.com/?a=1&b=2\",\"color\":\"red\",\"items\":[{\"id\":1,\"name\":\"One\"},{\"id\":2,\"name\":\"Two\"}],\"nullv\":null,\"cls\":\"is-active\"}}}"
+    ],
+    [
+        "<div data-wp-interactive=\"myPlugin\"><a data-wp-bind--hidden=\"!state.list\" >x</a></div>",
+        "{\"state\":{\"myPlugin\":{\"open\":true,\"closed\":false,\"text\":\"Hello \\u003Cb\\u003E&amp;\\u003C/b\\u003E\",\"num\":42,\"float\":1.5,\"whole\":2,\"zero\":0,\"empty\":\"\",\"str0\":\"0\",\"list\":[\"a\",\"b\",\"c\"],\"obj\":{\"a\":1,\"nested\":{\"deep\":\"yes\"}},\"url\":\"https://example.com/?a=1&b=2\",\"color\":\"red\",\"items\":[{\"id\":1,\"name\":\"One\"},{\"id\":2,\"name\":\"Two\"}],\"nullv\":null,\"cls\":\"is-active\"}}}"
+    ],
+    [
+        "<div data-wp-interactive=\"myPlugin\"><a data-wp-bind--aria-expanded=\"!state.list\" aria-expanded=\"false\">x</a></div>",
+        "{\"state\":{\"myPlugin\":{\"open\":true,\"closed\":false,\"text\":\"Hello \\u003Cb\\u003E&amp;\\u003C/b\\u003E\",\"num\":42,\"float\":1.5,\"whole\":2,\"zero\":0,\"empty\":\"\",\"str0\":\"0\",\"list\":[\"a\",\"b\",\"c\"],\"obj\":{\"a\":1,\"nested\":{\"deep\":\"yes\"}},\"url\":\"https://example.com/?a=1&b=2\",\"color\":\"red\",\"items\":[{\"id\":1,\"name\":\"One\"},{\"id\":2,\"name\":\"Two\"}],\"nullv\":null,\"cls\":\"is-active\"}}}"
+    ],
+    [
+        "<div data-wp-interactive=\"myPlugin\"><a data-wp-bind--data-x=\"!state.list\" data-x=\"false\">x</a></div>",
+        "{\"state\":{\"myPlugin\":{\"open\":true,\"closed\":false,\"text\":\"Hello \\u003Cb\\u003E&amp;\\u003C/b\\u003E\",\"num\":42,\"float\":1.5,\"whole\":2,\"zero\":0,\"empty\":\"\",\"str0\":\"0\",\"list\":[\"a\",\"b\",\"c\"],\"obj\":{\"a\":1,\"nested\":{\"deep\":\"yes\"}},\"url\":\"https://example.com/?a=1&b=2\",\"color\":\"red\",\"items\":[{\"id\":1,\"name\":\"One\"},{\"id\":2,\"name\":\"Two\"}],\"nullv\":null,\"cls\":\"is-active\"}}}"
+    ],
+    [
+        "<div data-wp-interactive=\"myPlugin\"><a data-wp-bind--href=\"!state.list\" >x</a></div>",
+        "{\"state\":{\"myPlugin\":{\"open\":true,\"closed\":false,\"text\":\"Hello \\u003Cb\\u003E&amp;\\u003C/b\\u003E\",\"num\":42,\"float\":1.5,\"whole\":2,\"zero\":0,\"empty\":\"\",\"str0\":\"0\",\"list\":[\"a\",\"b\",\"c\"],\"obj\":{\"a\":1,\"nested\":{\"deep\":\"yes\"}},\"url\":\"https://example.com/?a=1&b=2\",\"color\":\"red\",\"items\":[{\"id\":1,\"name\":\"One\"},{\"id\":2,\"name\":\"Two\"}],\"nullv\":null,\"cls\":\"is-active\"}}}"
+    ],
+    [
+        "<div data-wp-interactive=\"myPlugin\"><a data-wp-bind--value=\"!state.list\" >x</a></div>",
+        "{\"state\":{\"myPlugin\":{\"open\":true,\"closed\":false,\"text\":\"Hello \\u003Cb\\u003E&amp;\\u003C/b\\u003E\",\"num\":42,\"float\":1.5,\"whole\":2,\"zero\":0,\"empty\":\"\",\"str0\":\"0\",\"list\":[\"a\",\"b\",\"c\"],\"obj\":{\"a\":1,\"nested\":{\"deep\":\"yes\"}},\"url\":\"https://example.com/?a=1&b=2\",\"color\":\"red\",\"items\":[{\"id\":1,\"name\":\"One\"},{\"id\":2,\"name\":\"Two\"}],\"nullv\":null,\"cls\":\"is-active\"}}}"
+    ],
+    [
+        "<div data-wp-interactive=\"myPlugin\"><a data-wp-bind--title=\"!state.list\" >x</a></div>",
+        "{\"state\":{\"myPlugin\":{\"open\":true,\"closed\":false,\"text\":\"Hello \\u003Cb\\u003E&amp;\\u003C/b\\u003E\",\"num\":42,\"float\":1.5,\"whole\":2,\"zero\":0,\"empty\":\"\",\"str0\":\"0\",\"list\":[\"a\",\"b\",\"c\"],\"obj\":{\"a\":1,\"nested\":{\"deep\":\"yes\"}},\"url\":\"https://example.com/?a=1&b=2\",\"color\":\"red\",\"items\":[{\"id\":1,\"name\":\"One\"},{\"id\":2,\"name\":\"Two\"}],\"nullv\":null,\"cls\":\"is-active\"}}}"
+    ],
+    [
+        "<div data-wp-interactive=\"myPlugin\"><a data-wp-bind--hidden=\"!state.missing\" hidden>x</a></div>",
+        "{\"state\":{\"myPlugin\":{\"open\":true,\"closed\":false,\"text\":\"Hello \\u003Cb\\u003E&amp;\\u003C/b\\u003E\",\"num\":42,\"float\":1.5,\"whole\":2,\"zero\":0,\"empty\":\"\",\"str0\":\"0\",\"list\":[\"a\",\"b\",\"c\"],\"obj\":{\"a\":1,\"nested\":{\"deep\":\"yes\"}},\"url\":\"https://example.com/?a=1&b=2\",\"color\":\"red\",\"items\":[{\"id\":1,\"name\":\"One\"},{\"id\":2,\"name\":\"Two\"}],\"nullv\":null,\"cls\":\"is-active\"}}}"
+    ],
+    [
+        "<div data-wp-interactive=\"myPlugin\"><a data-wp-bind--aria-expanded=\"!state.missing\" aria-expanded=\"true\">x</a></div>",
+        "{\"state\":{\"myPlugin\":{\"open\":true,\"closed\":false,\"text\":\"Hello \\u003Cb\\u003E&amp;\\u003C/b\\u003E\",\"num\":42,\"float\":1.5,\"whole\":2,\"zero\":0,\"empty\":\"\",\"str0\":\"0\",\"list\":[\"a\",\"b\",\"c\"],\"obj\":{\"a\":1,\"nested\":{\"deep\":\"yes\"}},\"url\":\"https://example.com/?a=1&b=2\",\"color\":\"red\",\"items\":[{\"id\":1,\"name\":\"One\"},{\"id\":2,\"name\":\"Two\"}],\"nullv\":null,\"cls\":\"is-active\"}}}"
+    ],
+    [
+        "<div data-wp-interactive=\"myPlugin\"><a data-wp-bind--data-x=\"!state.missing\" data-x=\"true\">x</a></div>",
+        "{\"state\":{\"myPlugin\":{\"open\":true,\"closed\":false,\"text\":\"Hello \\u003Cb\\u003E&amp;\\u003C/b\\u003E\",\"num\":42,\"float\":1.5,\"whole\":2,\"zero\":0,\"empty\":\"\",\"str0\":\"0\",\"list\":[\"a\",\"b\",\"c\"],\"obj\":{\"a\":1,\"nested\":{\"deep\":\"yes\"}},\"url\":\"https://example.com/?a=1&b=2\",\"color\":\"red\",\"items\":[{\"id\":1,\"name\":\"One\"},{\"id\":2,\"name\":\"Two\"}],\"nullv\":null,\"cls\":\"is-active\"}}}"
+    ],
+    [
+        "<div data-wp-interactive=\"myPlugin\"><a data-wp-bind--href=\"!state.missing\" href>x</a></div>",
+        "{\"state\":{\"myPlugin\":{\"open\":true,\"closed\":false,\"text\":\"Hello \\u003Cb\\u003E&amp;\\u003C/b\\u003E\",\"num\":42,\"float\":1.5,\"whole\":2,\"zero\":0,\"empty\":\"\",\"str0\":\"0\",\"list\":[\"a\",\"b\",\"c\"],\"obj\":{\"a\":1,\"nested\":{\"deep\":\"yes\"}},\"url\":\"https://example.com/?a=1&b=2\",\"color\":\"red\",\"items\":[{\"id\":1,\"name\":\"One\"},{\"id\":2,\"name\":\"Two\"}],\"nullv\":null,\"cls\":\"is-active\"}}}"
+    ],
+    [
+        "<div data-wp-interactive=\"myPlugin\"><a data-wp-bind--value=\"!state.missing\" value>x</a></div>",
+        "{\"state\":{\"myPlugin\":{\"open\":true,\"closed\":false,\"text\":\"Hello \\u003Cb\\u003E&amp;\\u003C/b\\u003E\",\"num\":42,\"float\":1.5,\"whole\":2,\"zero\":0,\"empty\":\"\",\"str0\":\"0\",\"list\":[\"a\",\"b\",\"c\"],\"obj\":{\"a\":1,\"nested\":{\"deep\":\"yes\"}},\"url\":\"https://example.com/?a=1&b=2\",\"color\":\"red\",\"items\":[{\"id\":1,\"name\":\"One\"},{\"id\":2,\"name\":\"Two\"}],\"nullv\":null,\"cls\":\"is-active\"}}}"
+    ],
+    [
+        "<div data-wp-interactive=\"myPlugin\"><a data-wp-bind--title=\"!state.missing\" title>x</a></div>",
+        "{\"state\":{\"myPlugin\":{\"open\":true,\"closed\":false,\"text\":\"Hello \\u003Cb\\u003E&amp;\\u003C/b\\u003E\",\"num\":42,\"float\":1.5,\"whole\":2,\"zero\":0,\"empty\":\"\",\"str0\":\"0\",\"list\":[\"a\",\"b\",\"c\"],\"obj\":{\"a\":1,\"nested\":{\"deep\":\"yes\"}},\"url\":\"https://example.com/?a=1&b=2\",\"color\":\"red\",\"items\":[{\"id\":1,\"name\":\"One\"},{\"id\":2,\"name\":\"Two\"}],\"nullv\":null,\"cls\":\"is-active\"}}}"
+    ],
+    [
+        "<div data-wp-interactive=\"myPlugin\"><a data-wp-bind--hidden=\"state.url\" hidden=\"https://example.com/?a=1&amp;b=2\">x</a></div>",
+        "{\"state\":{\"myPlugin\":{\"open\":true,\"closed\":false,\"text\":\"Hello \\u003Cb\\u003E&amp;\\u003C/b\\u003E\",\"num\":42,\"float\":1.5,\"whole\":2,\"zero\":0,\"empty\":\"\",\"str0\":\"0\",\"list\":[\"a\",\"b\",\"c\"],\"obj\":{\"a\":1,\"nested\":{\"deep\":\"yes\"}},\"url\":\"https://example.com/?a=1&b=2\",\"color\":\"red\",\"items\":[{\"id\":1,\"name\":\"One\"},{\"id\":2,\"name\":\"Two\"}],\"nullv\":null,\"cls\":\"is-active\"}}}"
+    ],
+    [
+        "<div data-wp-interactive=\"myPlugin\"><a data-wp-bind--aria-expanded=\"state.url\" aria-expanded=\"https://example.com/?a=1&amp;b=2\">x</a></div>",
+        "{\"state\":{\"myPlugin\":{\"open\":true,\"closed\":false,\"text\":\"Hello \\u003Cb\\u003E&amp;\\u003C/b\\u003E\",\"num\":42,\"float\":1.5,\"whole\":2,\"zero\":0,\"empty\":\"\",\"str0\":\"0\",\"list\":[\"a\",\"b\",\"c\"],\"obj\":{\"a\":1,\"nested\":{\"deep\":\"yes\"}},\"url\":\"https://example.com/?a=1&b=2\",\"color\":\"red\",\"items\":[{\"id\":1,\"name\":\"One\"},{\"id\":2,\"name\":\"Two\"}],\"nullv\":null,\"cls\":\"is-active\"}}}"
+    ],
+    [
+        "<div data-wp-interactive=\"myPlugin\"><a data-wp-bind--data-x=\"state.url\" data-x=\"https://example.com/?a=1&amp;b=2\">x</a></div>",
+        "{\"state\":{\"myPlugin\":{\"open\":true,\"closed\":false,\"text\":\"Hello \\u003Cb\\u003E&amp;\\u003C/b\\u003E\",\"num\":42,\"float\":1.5,\"whole\":2,\"zero\":0,\"empty\":\"\",\"str0\":\"0\",\"list\":[\"a\",\"b\",\"c\"],\"obj\":{\"a\":1,\"nested\":{\"deep\":\"yes\"}},\"url\":\"https://example.com/?a=1&b=2\",\"color\":\"red\",\"items\":[{\"id\":1,\"name\":\"One\"},{\"id\":2,\"name\":\"Two\"}],\"nullv\":null,\"cls\":\"is-active\"}}}"
+    ],
+    [
+        "<div data-wp-interactive=\"myPlugin\"><a data-wp-bind--href=\"state.url\" href=\"https://example.com/?a=1&#038;b=2\">x</a></div>",
+        "{\"state\":{\"myPlugin\":{\"open\":true,\"closed\":false,\"text\":\"Hello \\u003Cb\\u003E&amp;\\u003C/b\\u003E\",\"num\":42,\"float\":1.5,\"whole\":2,\"zero\":0,\"empty\":\"\",\"str0\":\"0\",\"list\":[\"a\",\"b\",\"c\"],\"obj\":{\"a\":1,\"nested\":{\"deep\":\"yes\"}},\"url\":\"https://example.com/?a=1&b=2\",\"color\":\"red\",\"items\":[{\"id\":1,\"name\":\"One\"},{\"id\":2,\"name\":\"Two\"}],\"nullv\":null,\"cls\":\"is-active\"}}}"
+    ],
+    [
+        "<div data-wp-interactive=\"myPlugin\"><a data-wp-bind--value=\"state.url\" value=\"https://example.com/?a=1&amp;b=2\">x</a></div>",
+        "{\"state\":{\"myPlugin\":{\"open\":true,\"closed\":false,\"text\":\"Hello \\u003Cb\\u003E&amp;\\u003C/b\\u003E\",\"num\":42,\"float\":1.5,\"whole\":2,\"zero\":0,\"empty\":\"\",\"str0\":\"0\",\"list\":[\"a\",\"b\",\"c\"],\"obj\":{\"a\":1,\"nested\":{\"deep\":\"yes\"}},\"url\":\"https://example.com/?a=1&b=2\",\"color\":\"red\",\"items\":[{\"id\":1,\"name\":\"One\"},{\"id\":2,\"name\":\"Two\"}],\"nullv\":null,\"cls\":\"is-active\"}}}"
+    ],
+    [
+        "<div data-wp-interactive=\"myPlugin\"><a data-wp-bind--title=\"state.url\" title=\"https://example.com/?a=1&amp;b=2\">x</a></div>",
+        "{\"state\":{\"myPlugin\":{\"open\":true,\"closed\":false,\"text\":\"Hello \\u003Cb\\u003E&amp;\\u003C/b\\u003E\",\"num\":42,\"float\":1.5,\"whole\":2,\"zero\":0,\"empty\":\"\",\"str0\":\"0\",\"list\":[\"a\",\"b\",\"c\"],\"obj\":{\"a\":1,\"nested\":{\"deep\":\"yes\"}},\"url\":\"https://example.com/?a=1&b=2\",\"color\":\"red\",\"items\":[{\"id\":1,\"name\":\"One\"},{\"id\":2,\"name\":\"Two\"}],\"nullv\":null,\"cls\":\"is-active\"}}}"
+    ],
+    [
+        "<div data-wp-interactive=\"myPlugin\"><input value=\"Hello &lt;b&gt;&amp;amp;&lt;/b&gt;\" data-wp-bind--value=\"state.text\" data-wp-bind--hidden=\"state.closed\" data-wp-bind--onclick=\"state.text\"></div>",
+        "{\"state\":{\"myPlugin\":{\"open\":true,\"closed\":false,\"text\":\"Hello \\u003Cb\\u003E&amp;\\u003C/b\\u003E\",\"num\":42,\"float\":1.5,\"whole\":2,\"zero\":0,\"empty\":\"\",\"str0\":\"0\",\"list\":[\"a\",\"b\",\"c\"],\"obj\":{\"a\":1,\"nested\":{\"deep\":\"yes\"}},\"url\":\"https://example.com/?a=1&b=2\",\"color\":\"red\",\"items\":[{\"id\":1,\"name\":\"One\"},{\"id\":2,\"name\":\"Two\"}],\"nullv\":null,\"cls\":\"is-active\"}}}"
+    ],
+    [
+        "<div data-wp-interactive=\"myPlugin\"><object data-foo=\"Hello &lt;b&gt;&amp;amp;&lt;/b&gt;\" width=\"42\"  data-wp-bind--width=\"state.num\" data-wp-bind--data-foo=\"state.text\"></object></div>",
+        "{\"state\":{\"myPlugin\":{\"open\":true,\"closed\":false,\"text\":\"Hello \\u003Cb\\u003E&amp;\\u003C/b\\u003E\",\"num\":42,\"float\":1.5,\"whole\":2,\"zero\":0,\"empty\":\"\",\"str0\":\"0\",\"list\":[\"a\",\"b\",\"c\"],\"obj\":{\"a\":1,\"nested\":{\"deep\":\"yes\"}},\"url\":\"https://example.com/?a=1&b=2\",\"color\":\"red\",\"items\":[{\"id\":1,\"name\":\"One\"},{\"id\":2,\"name\":\"Two\"}],\"nullv\":null,\"cls\":\"is-active\"}}}"
+    ],
+    [
+        "<div data-wp-interactive=\"myPlugin\"><a data-wp-bind--href---x=\"state.url\" data-wp-bind=\"state.url\" data-wp-bind--0=\"state.url\">x</a></div>",
+        "{\"state\":{\"myPlugin\":{\"open\":true,\"closed\":false,\"text\":\"Hello \\u003Cb\\u003E&amp;\\u003C/b\\u003E\",\"num\":42,\"float\":1.5,\"whole\":2,\"zero\":0,\"empty\":\"\",\"str0\":\"0\",\"list\":[\"a\",\"b\",\"c\"],\"obj\":{\"a\":1,\"nested\":{\"deep\":\"yes\"}},\"url\":\"https://example.com/?a=1&b=2\",\"color\":\"red\",\"items\":[{\"id\":1,\"name\":\"One\"},{\"id\":2,\"name\":\"Two\"}],\"nullv\":null,\"cls\":\"is-active\"}}}"
+    ],
+    [
+        "<div data-wp-interactive=\"myPlugin\"><span class=\"foo bar active\" data-wp-class--active=\"state.open\" data-wp-class--bar=\"state.open\">x</span></div>",
+        "{\"state\":{\"myPlugin\":{\"open\":true,\"closed\":false,\"text\":\"Hello \\u003Cb\\u003E&amp;\\u003C/b\\u003E\",\"num\":42,\"float\":1.5,\"whole\":2,\"zero\":0,\"empty\":\"\",\"str0\":\"0\",\"list\":[\"a\",\"b\",\"c\"],\"obj\":{\"a\":1,\"nested\":{\"deep\":\"yes\"}},\"url\":\"https://example.com/?a=1&b=2\",\"color\":\"red\",\"items\":[{\"id\":1,\"name\":\"One\"},{\"id\":2,\"name\":\"Two\"}],\"nullv\":null,\"cls\":\"is-active\"}}}"
+    ],
+    [
+        "<div data-wp-interactive=\"myPlugin\"><span class=\"foo\" data-wp-class--active=\"state.closed\" data-wp-class--bar=\"state.closed\">x</span></div>",
+        "{\"state\":{\"myPlugin\":{\"open\":true,\"closed\":false,\"text\":\"Hello \\u003Cb\\u003E&amp;\\u003C/b\\u003E\",\"num\":42,\"float\":1.5,\"whole\":2,\"zero\":0,\"empty\":\"\",\"str0\":\"0\",\"list\":[\"a\",\"b\",\"c\"],\"obj\":{\"a\":1,\"nested\":{\"deep\":\"yes\"}},\"url\":\"https://example.com/?a=1&b=2\",\"color\":\"red\",\"items\":[{\"id\":1,\"name\":\"One\"},{\"id\":2,\"name\":\"Two\"}],\"nullv\":null,\"cls\":\"is-active\"}}}"
+    ],
+    [
+        "<div data-wp-interactive=\"myPlugin\"><span class=\"foo\" data-wp-class--active=\"!state.open\" data-wp-class--bar=\"!state.open\">x</span></div>",
+        "{\"state\":{\"myPlugin\":{\"open\":true,\"closed\":false,\"text\":\"Hello \\u003Cb\\u003E&amp;\\u003C/b\\u003E\",\"num\":42,\"float\":1.5,\"whole\":2,\"zero\":0,\"empty\":\"\",\"str0\":\"0\",\"list\":[\"a\",\"b\",\"c\"],\"obj\":{\"a\":1,\"nested\":{\"deep\":\"yes\"}},\"url\":\"https://example.com/?a=1&b=2\",\"color\":\"red\",\"items\":[{\"id\":1,\"name\":\"One\"},{\"id\":2,\"name\":\"Two\"}],\"nullv\":null,\"cls\":\"is-active\"}}}"
+    ],
+    [
+        "<div data-wp-interactive=\"myPlugin\"><span class=\"foo\" data-wp-class--active=\"state.zero\" data-wp-class--bar=\"state.zero\">x</span></div>",
+        "{\"state\":{\"myPlugin\":{\"open\":true,\"closed\":false,\"text\":\"Hello \\u003Cb\\u003E&amp;\\u003C/b\\u003E\",\"num\":42,\"float\":1.5,\"whole\":2,\"zero\":0,\"empty\":\"\",\"str0\":\"0\",\"list\":[\"a\",\"b\",\"c\"],\"obj\":{\"a\":1,\"nested\":{\"deep\":\"yes\"}},\"url\":\"https://example.com/?a=1&b=2\",\"color\":\"red\",\"items\":[{\"id\":1,\"name\":\"One\"},{\"id\":2,\"name\":\"Two\"}],\"nullv\":null,\"cls\":\"is-active\"}}}"
+    ],
+    [
+        "<div data-wp-interactive=\"myPlugin\"><span class=\"foo\" data-wp-class--active=\"state.str0\" data-wp-class--bar=\"state.str0\">x</span></div>",
+        "{\"state\":{\"myPlugin\":{\"open\":true,\"closed\":false,\"text\":\"Hello \\u003Cb\\u003E&amp;\\u003C/b\\u003E\",\"num\":42,\"float\":1.5,\"whole\":2,\"zero\":0,\"empty\":\"\",\"str0\":\"0\",\"list\":[\"a\",\"b\",\"c\"],\"obj\":{\"a\":1,\"nested\":{\"deep\":\"yes\"}},\"url\":\"https://example.com/?a=1&b=2\",\"color\":\"red\",\"items\":[{\"id\":1,\"name\":\"One\"},{\"id\":2,\"name\":\"Two\"}],\"nullv\":null,\"cls\":\"is-active\"}}}"
+    ],
+    [
+        "<div data-wp-interactive=\"myPlugin\"><span class=\"foo bar active\" data-wp-class--active=\"state.list\" data-wp-class--bar=\"state.list\">x</span></div>",
+        "{\"state\":{\"myPlugin\":{\"open\":true,\"closed\":false,\"text\":\"Hello \\u003Cb\\u003E&amp;\\u003C/b\\u003E\",\"num\":42,\"float\":1.5,\"whole\":2,\"zero\":0,\"empty\":\"\",\"str0\":\"0\",\"list\":[\"a\",\"b\",\"c\"],\"obj\":{\"a\":1,\"nested\":{\"deep\":\"yes\"}},\"url\":\"https://example.com/?a=1&b=2\",\"color\":\"red\",\"items\":[{\"id\":1,\"name\":\"One\"},{\"id\":2,\"name\":\"Two\"}],\"nullv\":null,\"cls\":\"is-active\"}}}"
+    ],
+    [
+        "<div data-wp-interactive=\"myPlugin\"><span class=\"foo\" data-wp-class--active=\"state.missing\" data-wp-class--bar=\"state.missing\">x</span></div>",
+        "{\"state\":{\"myPlugin\":{\"open\":true,\"closed\":false,\"text\":\"Hello \\u003Cb\\u003E&amp;\\u003C/b\\u003E\",\"num\":42,\"float\":1.5,\"whole\":2,\"zero\":0,\"empty\":\"\",\"str0\":\"0\",\"list\":[\"a\",\"b\",\"c\"],\"obj\":{\"a\":1,\"nested\":{\"deep\":\"yes\"}},\"url\":\"https://example.com/?a=1&b=2\",\"color\":\"red\",\"items\":[{\"id\":1,\"name\":\"One\"},{\"id\":2,\"name\":\"Two\"}],\"nullv\":null,\"cls\":\"is-active\"}}}"
+    ],
+    [
+        "<div data-wp-interactive=\"myPlugin\"><span class=\"foo bar active\" data-wp-class--active=\"state.text\" data-wp-class--bar=\"state.text\">x</span></div>",
+        "{\"state\":{\"myPlugin\":{\"open\":true,\"closed\":false,\"text\":\"Hello \\u003Cb\\u003E&amp;\\u003C/b\\u003E\",\"num\":42,\"float\":1.5,\"whole\":2,\"zero\":0,\"empty\":\"\",\"str0\":\"0\",\"list\":[\"a\",\"b\",\"c\"],\"obj\":{\"a\":1,\"nested\":{\"deep\":\"yes\"}},\"url\":\"https://example.com/?a=1&b=2\",\"color\":\"red\",\"items\":[{\"id\":1,\"name\":\"One\"},{\"id\":2,\"name\":\"Two\"}],\"nullv\":null,\"cls\":\"is-active\"}}}"
+    ],
+    [
+        "<div data-wp-interactive=\"myPlugin\"><span data-wp-class--a---one=\"state.open\" data-wp-class--b---two=\"state.closed\" class=\"a---one\">x</span></div>",
+        "{\"state\":{\"myPlugin\":{\"open\":true,\"closed\":false,\"text\":\"Hello \\u003Cb\\u003E&amp;\\u003C/b\\u003E\",\"num\":42,\"float\":1.5,\"whole\":2,\"zero\":0,\"empty\":\"\",\"str0\":\"0\",\"list\":[\"a\",\"b\",\"c\"],\"obj\":{\"a\":1,\"nested\":{\"deep\":\"yes\"}},\"url\":\"https://example.com/?a=1&b=2\",\"color\":\"red\",\"items\":[{\"id\":1,\"name\":\"One\"},{\"id\":2,\"name\":\"Two\"}],\"nullv\":null,\"cls\":\"is-active\"}}}"
+    ],
+    [
+        "<div data-wp-interactive=\"myPlugin\"><span class=\"is-active\" data-wp-class--is-Active=\"state.open\">x</span></div>",
+        "{\"state\":{\"myPlugin\":{\"open\":true,\"closed\":false,\"text\":\"Hello \\u003Cb\\u003E&amp;\\u003C/b\\u003E\",\"num\":42,\"float\":1.5,\"whole\":2,\"zero\":0,\"empty\":\"\",\"str0\":\"0\",\"list\":[\"a\",\"b\",\"c\"],\"obj\":{\"a\":1,\"nested\":{\"deep\":\"yes\"}},\"url\":\"https://example.com/?a=1&b=2\",\"color\":\"red\",\"items\":[{\"id\":1,\"name\":\"One\"},{\"id\":2,\"name\":\"Two\"}],\"nullv\":null,\"cls\":\"is-active\"}}}"
+    ],
+    [
+        "<div data-wp-interactive=\"myPlugin\"><p style=\"color:red;\" data-wp-style--color=\"state.color\">x</p></div>",
+        "{\"state\":{\"myPlugin\":{\"open\":true,\"closed\":false,\"text\":\"Hello \\u003Cb\\u003E&amp;\\u003C/b\\u003E\",\"num\":42,\"float\":1.5,\"whole\":2,\"zero\":0,\"empty\":\"\",\"str0\":\"0\",\"list\":[\"a\",\"b\",\"c\"],\"obj\":{\"a\":1,\"nested\":{\"deep\":\"yes\"}},\"url\":\"https://example.com/?a=1&b=2\",\"color\":\"red\",\"items\":[{\"id\":1,\"name\":\"One\"},{\"id\":2,\"name\":\"Two\"}],\"nullv\":null,\"cls\":\"is-active\"}}}"
+    ],
+    [
+        "<div data-wp-interactive=\"myPlugin\"><p data-wp-style--color=\"state.color\" style=\"color:red;\">x</p></div>",
+        "{\"state\":{\"myPlugin\":{\"open\":true,\"closed\":false,\"text\":\"Hello \\u003Cb\\u003E&amp;\\u003C/b\\u003E\",\"num\":42,\"float\":1.5,\"whole\":2,\"zero\":0,\"empty\":\"\",\"str0\":\"0\",\"list\":[\"a\",\"b\",\"c\"],\"obj\":{\"a\":1,\"nested\":{\"deep\":\"yes\"}},\"url\":\"https://example.com/?a=1&b=2\",\"color\":\"red\",\"items\":[{\"id\":1,\"name\":\"One\"},{\"id\":2,\"name\":\"Two\"}],\"nullv\":null,\"cls\":\"is-active\"}}}"
+    ],
+    [
+        "<div data-wp-interactive=\"myPlugin\"><p data-wp-style--color=\"state.color\" style=\"background:green;margin:0;color:red;\">x</p></div>",
+        "{\"state\":{\"myPlugin\":{\"open\":true,\"closed\":false,\"text\":\"Hello \\u003Cb\\u003E&amp;\\u003C/b\\u003E\",\"num\":42,\"float\":1.5,\"whole\":2,\"zero\":0,\"empty\":\"\",\"str0\":\"0\",\"list\":[\"a\",\"b\",\"c\"],\"obj\":{\"a\":1,\"nested\":{\"deep\":\"yes\"}},\"url\":\"https://example.com/?a=1&b=2\",\"color\":\"red\",\"items\":[{\"id\":1,\"name\":\"One\"},{\"id\":2,\"name\":\"Two\"}],\"nullv\":null,\"cls\":\"is-active\"}}}"
+    ],
+    [
+        "<div data-wp-interactive=\"myPlugin\"><p data-wp-style--color=\"state.color\" style=\"background:url(http;color:red;\">x</p></div>",
+        "{\"state\":{\"myPlugin\":{\"open\":true,\"closed\":false,\"text\":\"Hello \\u003Cb\\u003E&amp;\\u003C/b\\u003E\",\"num\":42,\"float\":1.5,\"whole\":2,\"zero\":0,\"empty\":\"\",\"str0\":\"0\",\"list\":[\"a\",\"b\",\"c\"],\"obj\":{\"a\":1,\"nested\":{\"deep\":\"yes\"}},\"url\":\"https://example.com/?a=1&b=2\",\"color\":\"red\",\"items\":[{\"id\":1,\"name\":\"One\"},{\"id\":2,\"name\":\"Two\"}],\"nullv\":null,\"cls\":\"is-active\"}}}"
+    ],
+    [
+        "<div data-wp-interactive=\"myPlugin\"><p data-wp-style--color=\"state.missing\">x</p></div>",
+        "{\"state\":{\"myPlugin\":{\"open\":true,\"closed\":false,\"text\":\"Hello \\u003Cb\\u003E&amp;\\u003C/b\\u003E\",\"num\":42,\"float\":1.5,\"whole\":2,\"zero\":0,\"empty\":\"\",\"str0\":\"0\",\"list\":[\"a\",\"b\",\"c\"],\"obj\":{\"a\":1,\"nested\":{\"deep\":\"yes\"}},\"url\":\"https://example.com/?a=1&b=2\",\"color\":\"red\",\"items\":[{\"id\":1,\"name\":\"One\"},{\"id\":2,\"name\":\"Two\"}],\"nullv\":null,\"cls\":\"is-active\"}}}"
+    ],
+    [
+        "<div data-wp-interactive=\"myPlugin\"><p data-wp-style--color=\"state.missing\" >x</p></div>",
+        "{\"state\":{\"myPlugin\":{\"open\":true,\"closed\":false,\"text\":\"Hello \\u003Cb\\u003E&amp;\\u003C/b\\u003E\",\"num\":42,\"float\":1.5,\"whole\":2,\"zero\":0,\"empty\":\"\",\"str0\":\"0\",\"list\":[\"a\",\"b\",\"c\"],\"obj\":{\"a\":1,\"nested\":{\"deep\":\"yes\"}},\"url\":\"https://example.com/?a=1&b=2\",\"color\":\"red\",\"items\":[{\"id\":1,\"name\":\"One\"},{\"id\":2,\"name\":\"Two\"}],\"nullv\":null,\"cls\":\"is-active\"}}}"
+    ],
+    [
+        "<div data-wp-interactive=\"myPlugin\"><p data-wp-style--color=\"state.missing\" style=\"background:green;margin:0;\">x</p></div>",
+        "{\"state\":{\"myPlugin\":{\"open\":true,\"closed\":false,\"text\":\"Hello \\u003Cb\\u003E&amp;\\u003C/b\\u003E\",\"num\":42,\"float\":1.5,\"whole\":2,\"zero\":0,\"empty\":\"\",\"str0\":\"0\",\"list\":[\"a\",\"b\",\"c\"],\"obj\":{\"a\":1,\"nested\":{\"deep\":\"yes\"}},\"url\":\"https://example.com/?a=1&b=2\",\"color\":\"red\",\"items\":[{\"id\":1,\"name\":\"One\"},{\"id\":2,\"name\":\"Two\"}],\"nullv\":null,\"cls\":\"is-active\"}}}"
+    ],
+    [
+        "<div data-wp-interactive=\"myPlugin\"><p data-wp-style--color=\"state.missing\" style=\"background:url(http;\">x</p></div>",
+        "{\"state\":{\"myPlugin\":{\"open\":true,\"closed\":false,\"text\":\"Hello \\u003Cb\\u003E&amp;\\u003C/b\\u003E\",\"num\":42,\"float\":1.5,\"whole\":2,\"zero\":0,\"empty\":\"\",\"str0\":\"0\",\"list\":[\"a\",\"b\",\"c\"],\"obj\":{\"a\":1,\"nested\":{\"deep\":\"yes\"}},\"url\":\"https://example.com/?a=1&b=2\",\"color\":\"red\",\"items\":[{\"id\":1,\"name\":\"One\"},{\"id\":2,\"name\":\"Two\"}],\"nullv\":null,\"cls\":\"is-active\"}}}"
+    ],
+    [
+        "<div data-wp-interactive=\"myPlugin\"><p style=\"color:42;\" data-wp-style--color=\"state.num\">x</p></div>",
+        "{\"state\":{\"myPlugin\":{\"open\":true,\"closed\":false,\"text\":\"Hello \\u003Cb\\u003E&amp;\\u003C/b\\u003E\",\"num\":42,\"float\":1.5,\"whole\":2,\"zero\":0,\"empty\":\"\",\"str0\":\"0\",\"list\":[\"a\",\"b\",\"c\"],\"obj\":{\"a\":1,\"nested\":{\"deep\":\"yes\"}},\"url\":\"https://example.com/?a=1&b=2\",\"color\":\"red\",\"items\":[{\"id\":1,\"name\":\"One\"},{\"id\":2,\"name\":\"Two\"}],\"nullv\":null,\"cls\":\"is-active\"}}}"
+    ],
+    [
+        "<div data-wp-interactive=\"myPlugin\"><p data-wp-style--color=\"state.num\" style=\"color:42;\">x</p></div>",
+        "{\"state\":{\"myPlugin\":{\"open\":true,\"closed\":false,\"text\":\"Hello \\u003Cb\\u003E&amp;\\u003C/b\\u003E\",\"num\":42,\"float\":1.5,\"whole\":2,\"zero\":0,\"empty\":\"\",\"str0\":\"0\",\"list\":[\"a\",\"b\",\"c\"],\"obj\":{\"a\":1,\"nested\":{\"deep\":\"yes\"}},\"url\":\"https://example.com/?a=1&b=2\",\"color\":\"red\",\"items\":[{\"id\":1,\"name\":\"One\"},{\"id\":2,\"name\":\"Two\"}],\"nullv\":null,\"cls\":\"is-active\"}}}"
+    ],
+    [
+        "<div data-wp-interactive=\"myPlugin\"><p data-wp-style--color=\"state.num\" style=\"background:green;margin:0;color:42;\">x</p></div>",
+        "{\"state\":{\"myPlugin\":{\"open\":true,\"closed\":false,\"text\":\"Hello \\u003Cb\\u003E&amp;\\u003C/b\\u003E\",\"num\":42,\"float\":1.5,\"whole\":2,\"zero\":0,\"empty\":\"\",\"str0\":\"0\",\"list\":[\"a\",\"b\",\"c\"],\"obj\":{\"a\":1,\"nested\":{\"deep\":\"yes\"}},\"url\":\"https://example.com/?a=1&b=2\",\"color\":\"red\",\"items\":[{\"id\":1,\"name\":\"One\"},{\"id\":2,\"name\":\"Two\"}],\"nullv\":null,\"cls\":\"is-active\"}}}"
+    ],
+    [
+        "<div data-wp-interactive=\"myPlugin\"><p data-wp-style--color=\"state.num\" style=\"background:url(http;color:42;\">x</p></div>",
+        "{\"state\":{\"myPlugin\":{\"open\":true,\"closed\":false,\"text\":\"Hello \\u003Cb\\u003E&amp;\\u003C/b\\u003E\",\"num\":42,\"float\":1.5,\"whole\":2,\"zero\":0,\"empty\":\"\",\"str0\":\"0\",\"list\":[\"a\",\"b\",\"c\"],\"obj\":{\"a\":1,\"nested\":{\"deep\":\"yes\"}},\"url\":\"https://example.com/?a=1&b=2\",\"color\":\"red\",\"items\":[{\"id\":1,\"name\":\"One\"},{\"id\":2,\"name\":\"Two\"}],\"nullv\":null,\"cls\":\"is-active\"}}}"
+    ],
+    [
+        "<div data-wp-interactive=\"myPlugin\"><p data-wp-style--color=\"state.empty\">x</p></div>",
+        "{\"state\":{\"myPlugin\":{\"open\":true,\"closed\":false,\"text\":\"Hello \\u003Cb\\u003E&amp;\\u003C/b\\u003E\",\"num\":42,\"float\":1.5,\"whole\":2,\"zero\":0,\"empty\":\"\",\"str0\":\"0\",\"list\":[\"a\",\"b\",\"c\"],\"obj\":{\"a\":1,\"nested\":{\"deep\":\"yes\"}},\"url\":\"https://example.com/?a=1&b=2\",\"color\":\"red\",\"items\":[{\"id\":1,\"name\":\"One\"},{\"id\":2,\"name\":\"Two\"}],\"nullv\":null,\"cls\":\"is-active\"}}}"
+    ],
+    [
+        "<div data-wp-interactive=\"myPlugin\"><p data-wp-style--color=\"state.empty\" >x</p></div>",
+        "{\"state\":{\"myPlugin\":{\"open\":true,\"closed\":false,\"text\":\"Hello \\u003Cb\\u003E&amp;\\u003C/b\\u003E\",\"num\":42,\"float\":1.5,\"whole\":2,\"zero\":0,\"empty\":\"\",\"str0\":\"0\",\"list\":[\"a\",\"b\",\"c\"],\"obj\":{\"a\":1,\"nested\":{\"deep\":\"yes\"}},\"url\":\"https://example.com/?a=1&b=2\",\"color\":\"red\",\"items\":[{\"id\":1,\"name\":\"One\"},{\"id\":2,\"name\":\"Two\"}],\"nullv\":null,\"cls\":\"is-active\"}}}"
+    ],
+    [
+        "<div data-wp-interactive=\"myPlugin\"><p data-wp-style--color=\"state.empty\" style=\"background:green;margin:0;\">x</p></div>",
+        "{\"state\":{\"myPlugin\":{\"open\":true,\"closed\":false,\"text\":\"Hello \\u003Cb\\u003E&amp;\\u003C/b\\u003E\",\"num\":42,\"float\":1.5,\"whole\":2,\"zero\":0,\"empty\":\"\",\"str0\":\"0\",\"list\":[\"a\",\"b\",\"c\"],\"obj\":{\"a\":1,\"nested\":{\"deep\":\"yes\"}},\"url\":\"https://example.com/?a=1&b=2\",\"color\":\"red\",\"items\":[{\"id\":1,\"name\":\"One\"},{\"id\":2,\"name\":\"Two\"}],\"nullv\":null,\"cls\":\"is-active\"}}}"
+    ],
+    [
+        "<div data-wp-interactive=\"myPlugin\"><p data-wp-style--color=\"state.empty\" style=\"background:url(http;\">x</p></div>",
+        "{\"state\":{\"myPlugin\":{\"open\":true,\"closed\":false,\"text\":\"Hello \\u003Cb\\u003E&amp;\\u003C/b\\u003E\",\"num\":42,\"float\":1.5,\"whole\":2,\"zero\":0,\"empty\":\"\",\"str0\":\"0\",\"list\":[\"a\",\"b\",\"c\"],\"obj\":{\"a\":1,\"nested\":{\"deep\":\"yes\"}},\"url\":\"https://example.com/?a=1&b=2\",\"color\":\"red\",\"items\":[{\"id\":1,\"name\":\"One\"},{\"id\":2,\"name\":\"Two\"}],\"nullv\":null,\"cls\":\"is-active\"}}}"
+    ],
+    [
+        "<div data-wp-interactive=\"myPlugin\"><p style=\"color:1;\" data-wp-style--color=\"state.open\">x</p></div>",
+        "{\"state\":{\"myPlugin\":{\"open\":true,\"closed\":false,\"text\":\"Hello \\u003Cb\\u003E&amp;\\u003C/b\\u003E\",\"num\":42,\"float\":1.5,\"whole\":2,\"zero\":0,\"empty\":\"\",\"str0\":\"0\",\"list\":[\"a\",\"b\",\"c\"],\"obj\":{\"a\":1,\"nested\":{\"deep\":\"yes\"}},\"url\":\"https://example.com/?a=1&b=2\",\"color\":\"red\",\"items\":[{\"id\":1,\"name\":\"One\"},{\"id\":2,\"name\":\"Two\"}],\"nullv\":null,\"cls\":\"is-active\"}}}"
+    ],
+    [
+        "<div data-wp-interactive=\"myPlugin\"><p data-wp-style--color=\"state.open\" style=\"color:1;\">x</p></div>",
+        "{\"state\":{\"myPlugin\":{\"open\":true,\"closed\":false,\"text\":\"Hello \\u003Cb\\u003E&amp;\\u003C/b\\u003E\",\"num\":42,\"float\":1.5,\"whole\":2,\"zero\":0,\"empty\":\"\",\"str0\":\"0\",\"list\":[\"a\",\"b\",\"c\"],\"obj\":{\"a\":1,\"nested\":{\"deep\":\"yes\"}},\"url\":\"https://example.com/?a=1&b=2\",\"color\":\"red\",\"items\":[{\"id\":1,\"name\":\"One\"},{\"id\":2,\"name\":\"Two\"}],\"nullv\":null,\"cls\":\"is-active\"}}}"
+    ],
+    [
+        "<div data-wp-interactive=\"myPlugin\"><p data-wp-style--color=\"state.open\" style=\"background:green;margin:0;color:1;\">x</p></div>",
+        "{\"state\":{\"myPlugin\":{\"open\":true,\"closed\":false,\"text\":\"Hello \\u003Cb\\u003E&amp;\\u003C/b\\u003E\",\"num\":42,\"float\":1.5,\"whole\":2,\"zero\":0,\"empty\":\"\",\"str0\":\"0\",\"list\":[\"a\",\"b\",\"c\"],\"obj\":{\"a\":1,\"nested\":{\"deep\":\"yes\"}},\"url\":\"https://example.com/?a=1&b=2\",\"color\":\"red\",\"items\":[{\"id\":1,\"name\":\"One\"},{\"id\":2,\"name\":\"Two\"}],\"nullv\":null,\"cls\":\"is-active\"}}}"
+    ],
+    [
+        "<div data-wp-interactive=\"myPlugin\"><p data-wp-style--color=\"state.open\" style=\"background:url(http;color:1;\">x</p></div>",
+        "{\"state\":{\"myPlugin\":{\"open\":true,\"closed\":false,\"text\":\"Hello \\u003Cb\\u003E&amp;\\u003C/b\\u003E\",\"num\":42,\"float\":1.5,\"whole\":2,\"zero\":0,\"empty\":\"\",\"str0\":\"0\",\"list\":[\"a\",\"b\",\"c\"],\"obj\":{\"a\":1,\"nested\":{\"deep\":\"yes\"}},\"url\":\"https://example.com/?a=1&b=2\",\"color\":\"red\",\"items\":[{\"id\":1,\"name\":\"One\"},{\"id\":2,\"name\":\"Two\"}],\"nullv\":null,\"cls\":\"is-active\"}}}"
+    ],
+    [
+        "<div data-wp-interactive=\"myPlugin\"><p data-wp-style--color=\"state.color\" data-wp-style--background-color=\"state.color\" style=\"background-color:red;color:red;\">x</p></div>",
+        "{\"state\":{\"myPlugin\":{\"open\":true,\"closed\":false,\"text\":\"Hello \\u003Cb\\u003E&amp;\\u003C/b\\u003E\",\"num\":42,\"float\":1.5,\"whole\":2,\"zero\":0,\"empty\":\"\",\"str0\":\"0\",\"list\":[\"a\",\"b\",\"c\"],\"obj\":{\"a\":1,\"nested\":{\"deep\":\"yes\"}},\"url\":\"https://example.com/?a=1&b=2\",\"color\":\"red\",\"items\":[{\"id\":1,\"name\":\"One\"},{\"id\":2,\"name\":\"Two\"}],\"nullv\":null,\"cls\":\"is-active\"}}}"
+    ],
+    [
+        "<div data-wp-interactive=\"myPlugin\"><span data-wp-text=\"state.text\">Hello &lt;b&gt;&amp;&lt;/b&gt;</span></div>",
+        "{\"state\":{\"myPlugin\":{\"open\":true,\"closed\":false,\"text\":\"Hello \\u003Cb\\u003E&amp;\\u003C/b\\u003E\",\"num\":42,\"float\":1.5,\"whole\":2,\"zero\":0,\"empty\":\"\",\"str0\":\"0\",\"list\":[\"a\",\"b\",\"c\"],\"obj\":{\"a\":1,\"nested\":{\"deep\":\"yes\"}},\"url\":\"https://example.com/?a=1&b=2\",\"color\":\"red\",\"items\":[{\"id\":1,\"name\":\"One\"},{\"id\":2,\"name\":\"Two\"}],\"nullv\":null,\"cls\":\"is-active\"}}}"
+    ],
+    [
+        "<div data-wp-interactive=\"myPlugin\"><span data-wp-text=\"state.num\">42</span></div>",
+        "{\"state\":{\"myPlugin\":{\"open\":true,\"closed\":false,\"text\":\"Hello \\u003Cb\\u003E&amp;\\u003C/b\\u003E\",\"num\":42,\"float\":1.5,\"whole\":2,\"zero\":0,\"empty\":\"\",\"str0\":\"0\",\"list\":[\"a\",\"b\",\"c\"],\"obj\":{\"a\":1,\"nested\":{\"deep\":\"yes\"}},\"url\":\"https://example.com/?a=1&b=2\",\"color\":\"red\",\"items\":[{\"id\":1,\"name\":\"One\"},{\"id\":2,\"name\":\"Two\"}],\"nullv\":null,\"cls\":\"is-active\"}}}"
+    ],
+    [
+        "<div data-wp-interactive=\"myPlugin\"><span data-wp-text=\"state.float\">1.5</span></div>",
+        "{\"state\":{\"myPlugin\":{\"open\":true,\"closed\":false,\"text\":\"Hello \\u003Cb\\u003E&amp;\\u003C/b\\u003E\",\"num\":42,\"float\":1.5,\"whole\":2,\"zero\":0,\"empty\":\"\",\"str0\":\"0\",\"list\":[\"a\",\"b\",\"c\"],\"obj\":{\"a\":1,\"nested\":{\"deep\":\"yes\"}},\"url\":\"https://example.com/?a=1&b=2\",\"color\":\"red\",\"items\":[{\"id\":1,\"name\":\"One\"},{\"id\":2,\"name\":\"Two\"}],\"nullv\":null,\"cls\":\"is-active\"}}}"
+    ],
+    [
+        "<div data-wp-interactive=\"myPlugin\"><span data-wp-text=\"state.whole\">2</span></div>",
+        "{\"state\":{\"myPlugin\":{\"open\":true,\"closed\":false,\"text\":\"Hello \\u003Cb\\u003E&amp;\\u003C/b\\u003E\",\"num\":42,\"float\":1.5,\"whole\":2,\"zero\":0,\"empty\":\"\",\"str0\":\"0\",\"list\":[\"a\",\"b\",\"c\"],\"obj\":{\"a\":1,\"nested\":{\"deep\":\"yes\"}},\"url\":\"https://example.com/?a=1&b=2\",\"color\":\"red\",\"items\":[{\"id\":1,\"name\":\"One\"},{\"id\":2,\"name\":\"Two\"}],\"nullv\":null,\"cls\":\"is-active\"}}}"
+    ],
+    [
+        "<div data-wp-interactive=\"myPlugin\"><span data-wp-text=\"state.zero\">0</span></div>",
+        "{\"state\":{\"myPlugin\":{\"open\":true,\"closed\":false,\"text\":\"Hello \\u003Cb\\u003E&amp;\\u003C/b\\u003E\",\"num\":42,\"float\":1.5,\"whole\":2,\"zero\":0,\"empty\":\"\",\"str0\":\"0\",\"list\":[\"a\",\"b\",\"c\"],\"obj\":{\"a\":1,\"nested\":{\"deep\":\"yes\"}},\"url\":\"https://example.com/?a=1&b=2\",\"color\":\"red\",\"items\":[{\"id\":1,\"name\":\"One\"},{\"id\":2,\"name\":\"Two\"}],\"nullv\":null,\"cls\":\"is-active\"}}}"
+    ],
+    [
+        "<div data-wp-interactive=\"myPlugin\"><span data-wp-text=\"state.open\"></span></div>",
+        "{\"state\":{\"myPlugin\":{\"open\":true,\"closed\":false,\"text\":\"Hello \\u003Cb\\u003E&amp;\\u003C/b\\u003E\",\"num\":42,\"float\":1.5,\"whole\":2,\"zero\":0,\"empty\":\"\",\"str0\":\"0\",\"list\":[\"a\",\"b\",\"c\"],\"obj\":{\"a\":1,\"nested\":{\"deep\":\"yes\"}},\"url\":\"https://example.com/?a=1&b=2\",\"color\":\"red\",\"items\":[{\"id\":1,\"name\":\"One\"},{\"id\":2,\"name\":\"Two\"}],\"nullv\":null,\"cls\":\"is-active\"}}}"
+    ],
+    [
+        "<div data-wp-interactive=\"myPlugin\"><span data-wp-text=\"state.list\"></span></div>",
+        "{\"state\":{\"myPlugin\":{\"open\":true,\"closed\":false,\"text\":\"Hello \\u003Cb\\u003E&amp;\\u003C/b\\u003E\",\"num\":42,\"float\":1.5,\"whole\":2,\"zero\":0,\"empty\":\"\",\"str0\":\"0\",\"list\":[\"a\",\"b\",\"c\"],\"obj\":{\"a\":1,\"nested\":{\"deep\":\"yes\"}},\"url\":\"https://example.com/?a=1&b=2\",\"color\":\"red\",\"items\":[{\"id\":1,\"name\":\"One\"},{\"id\":2,\"name\":\"Two\"}],\"nullv\":null,\"cls\":\"is-active\"}}}"
+    ],
+    [
+        "<div data-wp-interactive=\"myPlugin\"><span data-wp-text=\"state.missing\"></span></div>",
+        "{\"state\":{\"myPlugin\":{\"open\":true,\"closed\":false,\"text\":\"Hello \\u003Cb\\u003E&amp;\\u003C/b\\u003E\",\"num\":42,\"float\":1.5,\"whole\":2,\"zero\":0,\"empty\":\"\",\"str0\":\"0\",\"list\":[\"a\",\"b\",\"c\"],\"obj\":{\"a\":1,\"nested\":{\"deep\":\"yes\"}},\"url\":\"https://example.com/?a=1&b=2\",\"color\":\"red\",\"items\":[{\"id\":1,\"name\":\"One\"},{\"id\":2,\"name\":\"Two\"}],\"nullv\":null,\"cls\":\"is-active\"}}}"
+    ],
+    [
+        "<div data-wp-interactive=\"myPlugin\"><span data-wp-text=\"state.empty\"></span></div>",
+        "{\"state\":{\"myPlugin\":{\"open\":true,\"closed\":false,\"text\":\"Hello \\u003Cb\\u003E&amp;\\u003C/b\\u003E\",\"num\":42,\"float\":1.5,\"whole\":2,\"zero\":0,\"empty\":\"\",\"str0\":\"0\",\"list\":[\"a\",\"b\",\"c\"],\"obj\":{\"a\":1,\"nested\":{\"deep\":\"yes\"}},\"url\":\"https://example.com/?a=1&b=2\",\"color\":\"red\",\"items\":[{\"id\":1,\"name\":\"One\"},{\"id\":2,\"name\":\"Two\"}],\"nullv\":null,\"cls\":\"is-active\"}}}"
+    ],
+    [
+        "<div data-wp-interactive=\"myPlugin\"><span data-wp-text=\"!state.open\"></span></div>",
+        "{\"state\":{\"myPlugin\":{\"open\":true,\"closed\":false,\"text\":\"Hello \\u003Cb\\u003E&amp;\\u003C/b\\u003E\",\"num\":42,\"float\":1.5,\"whole\":2,\"zero\":0,\"empty\":\"\",\"str0\":\"0\",\"list\":[\"a\",\"b\",\"c\"],\"obj\":{\"a\":1,\"nested\":{\"deep\":\"yes\"}},\"url\":\"https://example.com/?a=1&b=2\",\"color\":\"red\",\"items\":[{\"id\":1,\"name\":\"One\"},{\"id\":2,\"name\":\"Two\"}],\"nullv\":null,\"cls\":\"is-active\"}}}"
+    ],
+    [
+        "<div data-wp-interactive=\"myPlugin\"><span data-wp-text=\"\">old</span><span data-wp-text--x=\"state.text\">old2</span></div>",
+        "{\"state\":{\"myPlugin\":{\"open\":true,\"closed\":false,\"text\":\"Hello \\u003Cb\\u003E&amp;\\u003C/b\\u003E\",\"num\":42,\"float\":1.5,\"whole\":2,\"zero\":0,\"empty\":\"\",\"str0\":\"0\",\"list\":[\"a\",\"b\",\"c\"],\"obj\":{\"a\":1,\"nested\":{\"deep\":\"yes\"}},\"url\":\"https://example.com/?a=1&b=2\",\"color\":\"red\",\"items\":[{\"id\":1,\"name\":\"One\"},{\"id\":2,\"name\":\"Two\"}],\"nullv\":null,\"cls\":\"is-active\"}}}"
+    ],
+    [
+        "<div data-wp-interactive=\"myPlugin\"><span data-wp-text=\"state.text\">Hello &lt;b&gt;&amp;&lt;/b&gt;</span><span data-wp-text=\"state.num\">42</span></div>",
+        "{\"state\":{\"myPlugin\":{\"open\":true,\"closed\":false,\"text\":\"Hello \\u003Cb\\u003E&amp;\\u003C/b\\u003E\",\"num\":42,\"float\":1.5,\"whole\":2,\"zero\":0,\"empty\":\"\",\"str0\":\"0\",\"list\":[\"a\",\"b\",\"c\"],\"obj\":{\"a\":1,\"nested\":{\"deep\":\"yes\"}},\"url\":\"https://example.com/?a=1&b=2\",\"color\":\"red\",\"items\":[{\"id\":1,\"name\":\"One\"},{\"id\":2,\"name\":\"Two\"}],\"nullv\":null,\"cls\":\"is-active\"}}}"
+    ],
+    [
+        "<div data-wp-interactive=\"myPlugin\"><img data-wp-text=\"state.text\"><p data-wp-text=\"state.text\">Hello &lt;b&gt;&amp;&lt;/b&gt;</p></div>",
+        "{\"state\":{\"myPlugin\":{\"open\":true,\"closed\":false,\"text\":\"Hello \\u003Cb\\u003E&amp;\\u003C/b\\u003E\",\"num\":42,\"float\":1.5,\"whole\":2,\"zero\":0,\"empty\":\"\",\"str0\":\"0\",\"list\":[\"a\",\"b\",\"c\"],\"obj\":{\"a\":1,\"nested\":{\"deep\":\"yes\"}},\"url\":\"https://example.com/?a=1&b=2\",\"color\":\"red\",\"items\":[{\"id\":1,\"name\":\"One\"},{\"id\":2,\"name\":\"Two\"}],\"nullv\":null,\"cls\":\"is-active\"}}}"
+    ],
+    [
+        "<div data-wp-interactive=\"myPlugin\" data-wp-context='{\"a\":\"A\",\"nested\":{\"b\":\"B\"}}'><span data-wp-text=\"context.a\">A</span><div data-wp-context='{\"a\":\"A2\"}'><span data-wp-text=\"context.a\">A2</span><span data-wp-text=\"context.nested.b\">B</span></div><span data-wp-text=\"context.a\">A</span></div>",
+        "{\"state\":{\"myPlugin\":{\"open\":true,\"closed\":false,\"text\":\"Hello \\u003Cb\\u003E&amp;\\u003C/b\\u003E\",\"num\":42,\"float\":1.5,\"whole\":2,\"zero\":0,\"empty\":\"\",\"str0\":\"0\",\"list\":[\"a\",\"b\",\"c\"],\"obj\":{\"a\":1,\"nested\":{\"deep\":\"yes\"}},\"url\":\"https://example.com/?a=1&b=2\",\"color\":\"red\",\"items\":[{\"id\":1,\"name\":\"One\"},{\"id\":2,\"name\":\"Two\"}],\"nullv\":null,\"cls\":\"is-active\"}}}"
+    ],
+    [
+        "<div data-wp-interactive=\"myPlugin\" data-wp-context='other::{\"a\":\"OTHER\"}'><span data-wp-text=\"context.a\"></span><span data-wp-text=\"other::context.a\">OTHER</span></div>",
+        "{\"state\":{\"myPlugin\":{\"open\":true,\"closed\":false,\"text\":\"Hello \\u003Cb\\u003E&amp;\\u003C/b\\u003E\",\"num\":42,\"float\":1.5,\"whole\":2,\"zero\":0,\"empty\":\"\",\"str0\":\"0\",\"list\":[\"a\",\"b\",\"c\"],\"obj\":{\"a\":1,\"nested\":{\"deep\":\"yes\"}},\"url\":\"https://example.com/?a=1&b=2\",\"color\":\"red\",\"items\":[{\"id\":1,\"name\":\"One\"},{\"id\":2,\"name\":\"Two\"}],\"nullv\":null,\"cls\":\"is-active\"}}}"
+    ],
+    [
+        "<div data-wp-context='{\"a\":\"noNs\"}'><span data-wp-interactive=\"myPlugin\" data-wp-text=\"context.a\"></span></div>",
+        "{\"state\":{\"myPlugin\":{\"open\":true,\"closed\":false,\"text\":\"Hello \\u003Cb\\u003E&amp;\\u003C/b\\u003E\",\"num\":42,\"float\":1.5,\"whole\":2,\"zero\":0,\"empty\":\"\",\"str0\":\"0\",\"list\":[\"a\",\"b\",\"c\"],\"obj\":{\"a\":1,\"nested\":{\"deep\":\"yes\"}},\"url\":\"https://example.com/?a=1&b=2\",\"color\":\"red\",\"items\":[{\"id\":1,\"name\":\"One\"},{\"id\":2,\"name\":\"Two\"}],\"nullv\":null,\"cls\":\"is-active\"}}}"
+    ],
+    [
+        "<div data-wp-interactive=\"myPlugin\" data-wp-context='not json'><span data-wp-text=\"context.a\"></span></div>",
+        "{\"state\":{\"myPlugin\":{\"open\":true,\"closed\":false,\"text\":\"Hello \\u003Cb\\u003E&amp;\\u003C/b\\u003E\",\"num\":42,\"float\":1.5,\"whole\":2,\"zero\":0,\"empty\":\"\",\"str0\":\"0\",\"list\":[\"a\",\"b\",\"c\"],\"obj\":{\"a\":1,\"nested\":{\"deep\":\"yes\"}},\"url\":\"https://example.com/?a=1&b=2\",\"color\":\"red\",\"items\":[{\"id\":1,\"name\":\"One\"},{\"id\":2,\"name\":\"Two\"}],\"nullv\":null,\"cls\":\"is-active\"}}}"
+    ],
+    [
+        "<div data-wp-interactive=\"myPlugin\" data-wp-context='{\"list\":[1,2],\"t\":true}'><span hidden data-wp-bind--hidden=\"context.t\" data-wp-text=\"context.list.length\">2</span></div>",
+        "{\"state\":{\"myPlugin\":{\"open\":true,\"closed\":false,\"text\":\"Hello \\u003Cb\\u003E&amp;\\u003C/b\\u003E\",\"num\":42,\"float\":1.5,\"whole\":2,\"zero\":0,\"empty\":\"\",\"str0\":\"0\",\"list\":[\"a\",\"b\",\"c\"],\"obj\":{\"a\":1,\"nested\":{\"deep\":\"yes\"}},\"url\":\"https://example.com/?a=1&b=2\",\"color\":\"red\",\"items\":[{\"id\":1,\"name\":\"One\"},{\"id\":2,\"name\":\"Two\"}],\"nullv\":null,\"cls\":\"is-active\"}}}"
+    ],
+    [
+        "<div data-wp-interactive='{\"namespace\":\"myPlugin\"}'><span data-wp-text=\"state.text\">Hello &lt;b&gt;&amp;&lt;/b&gt;</span></div>",
+        "{\"state\":{\"myPlugin\":{\"open\":true,\"closed\":false,\"text\":\"Hello \\u003Cb\\u003E&amp;\\u003C/b\\u003E\",\"num\":42,\"float\":1.5,\"whole\":2,\"zero\":0,\"empty\":\"\",\"str0\":\"0\",\"list\":[\"a\",\"b\",\"c\"],\"obj\":{\"a\":1,\"nested\":{\"deep\":\"yes\"}},\"url\":\"https://example.com/?a=1&b=2\",\"color\":\"red\",\"items\":[{\"id\":1,\"name\":\"One\"},{\"id\":2,\"name\":\"Two\"}],\"nullv\":null,\"cls\":\"is-active\"}}}"
+    ],
+    [
+        "<div data-wp-interactive=\"myPlugin\"><div data-wp-interactive=\"other\"><span data-wp-text=\"state.text\"></span></div><span data-wp-text=\"state.text\">Hello &lt;b&gt;&amp;&lt;/b&gt;</span></div>",
+        "{\"state\":{\"myPlugin\":{\"open\":true,\"closed\":false,\"text\":\"Hello \\u003Cb\\u003E&amp;\\u003C/b\\u003E\",\"num\":42,\"float\":1.5,\"whole\":2,\"zero\":0,\"empty\":\"\",\"str0\":\"0\",\"list\":[\"a\",\"b\",\"c\"],\"obj\":{\"a\":1,\"nested\":{\"deep\":\"yes\"}},\"url\":\"https://example.com/?a=1&b=2\",\"color\":\"red\",\"items\":[{\"id\":1,\"name\":\"One\"},{\"id\":2,\"name\":\"Two\"}],\"nullv\":null,\"cls\":\"is-active\"}}}"
+    ],
+    [
+        "<div data-wp-interactive=\"myPlugin\"><div data-wp-interactive=\"\"><span data-wp-text=\"state.text\">Hello &lt;b&gt;&amp;&lt;/b&gt;</span></div></div>",
+        "{\"state\":{\"myPlugin\":{\"open\":true,\"closed\":false,\"text\":\"Hello \\u003Cb\\u003E&amp;\\u003C/b\\u003E\",\"num\":42,\"float\":1.5,\"whole\":2,\"zero\":0,\"empty\":\"\",\"str0\":\"0\",\"list\":[\"a\",\"b\",\"c\"],\"obj\":{\"a\":1,\"nested\":{\"deep\":\"yes\"}},\"url\":\"https://example.com/?a=1&b=2\",\"color\":\"red\",\"items\":[{\"id\":1,\"name\":\"One\"},{\"id\":2,\"name\":\"Two\"}],\"nullv\":null,\"cls\":\"is-active\"}}}"
+    ],
+    [
+        "<div data-wp-interactive=\"myPlugin\"><div data-wp-interactive><span data-wp-text=\"state.text\">Hello &lt;b&gt;&amp;&lt;/b&gt;</span></div></div>",
+        "{\"state\":{\"myPlugin\":{\"open\":true,\"closed\":false,\"text\":\"Hello \\u003Cb\\u003E&amp;\\u003C/b\\u003E\",\"num\":42,\"float\":1.5,\"whole\":2,\"zero\":0,\"empty\":\"\",\"str0\":\"0\",\"list\":[\"a\",\"b\",\"c\"],\"obj\":{\"a\":1,\"nested\":{\"deep\":\"yes\"}},\"url\":\"https://example.com/?a=1&b=2\",\"color\":\"red\",\"items\":[{\"id\":1,\"name\":\"One\"},{\"id\":2,\"name\":\"Two\"}],\"nullv\":null,\"cls\":\"is-active\"}}}"
+    ],
+    [
+        "<div data-wp-interactive=\"??\"><span data-wp-text=\"state.text\"></span></div>",
+        "{\"state\":{\"myPlugin\":{\"open\":true,\"closed\":false,\"text\":\"Hello \\u003Cb\\u003E&amp;\\u003C/b\\u003E\",\"num\":42,\"float\":1.5,\"whole\":2,\"zero\":0,\"empty\":\"\",\"str0\":\"0\",\"list\":[\"a\",\"b\",\"c\"],\"obj\":{\"a\":1,\"nested\":{\"deep\":\"yes\"}},\"url\":\"https://example.com/?a=1&b=2\",\"color\":\"red\",\"items\":[{\"id\":1,\"name\":\"One\"},{\"id\":2,\"name\":\"Two\"}],\"nullv\":null,\"cls\":\"is-active\"}}}"
+    ],
+    [
+        "<span data-wp-text=\"state.text\"></span>",
+        "{\"state\":{\"myPlugin\":{\"open\":true,\"closed\":false,\"text\":\"Hello \\u003Cb\\u003E&amp;\\u003C/b\\u003E\",\"num\":42,\"float\":1.5,\"whole\":2,\"zero\":0,\"empty\":\"\",\"str0\":\"0\",\"list\":[\"a\",\"b\",\"c\"],\"obj\":{\"a\":1,\"nested\":{\"deep\":\"yes\"}},\"url\":\"https://example.com/?a=1&b=2\",\"color\":\"red\",\"items\":[{\"id\":1,\"name\":\"One\"},{\"id\":2,\"name\":\"Two\"}],\"nullv\":null,\"cls\":\"is-active\"}}}"
+    ],
+    [
+        "<div data-wp-interactive=\"my-plugin/sub_ns\"><span data-wp-text=\"state.v\">sub</span></div>",
+        "{\"state\":{\"my-plugin/sub_ns\":{\"v\":\"sub\"}}}"
+    ],
+    [
+        "<div data-wp-interactive=\"myPlugin\"><span data-wp-text=\"state.text\">x</div>",
+        "{\"state\":{\"myPlugin\":{\"open\":true,\"closed\":false,\"text\":\"Hello \\u003Cb\\u003E&amp;\\u003C/b\\u003E\",\"num\":42,\"float\":1.5,\"whole\":2,\"zero\":0,\"empty\":\"\",\"str0\":\"0\",\"list\":[\"a\",\"b\",\"c\"],\"obj\":{\"a\":1,\"nested\":{\"deep\":\"yes\"}},\"url\":\"https://example.com/?a=1&b=2\",\"color\":\"red\",\"items\":[{\"id\":1,\"name\":\"One\"},{\"id\":2,\"name\":\"Two\"}],\"nullv\":null,\"cls\":\"is-active\"}}}"
+    ],
+    [
+        "<div data-wp-interactive=\"myPlugin\"><p data-wp-text=\"state.text\">x</p></span></div>",
+        "{\"state\":{\"myPlugin\":{\"open\":true,\"closed\":false,\"text\":\"Hello \\u003Cb\\u003E&amp;\\u003C/b\\u003E\",\"num\":42,\"float\":1.5,\"whole\":2,\"zero\":0,\"empty\":\"\",\"str0\":\"0\",\"list\":[\"a\",\"b\",\"c\"],\"obj\":{\"a\":1,\"nested\":{\"deep\":\"yes\"}},\"url\":\"https://example.com/?a=1&b=2\",\"color\":\"red\",\"items\":[{\"id\":1,\"name\":\"One\"},{\"id\":2,\"name\":\"Two\"}],\"nullv\":null,\"cls\":\"is-active\"}}}"
+    ],
+    [
+        "<div data-wp-interactive=\"myPlugin\"><p data-wp-text=\"state.text\">x</p>",
+        "{\"state\":{\"myPlugin\":{\"open\":true,\"closed\":false,\"text\":\"Hello \\u003Cb\\u003E&amp;\\u003C/b\\u003E\",\"num\":42,\"float\":1.5,\"whole\":2,\"zero\":0,\"empty\":\"\",\"str0\":\"0\",\"list\":[\"a\",\"b\",\"c\"],\"obj\":{\"a\":1,\"nested\":{\"deep\":\"yes\"}},\"url\":\"https://example.com/?a=1&b=2\",\"color\":\"red\",\"items\":[{\"id\":1,\"name\":\"One\"},{\"id\":2,\"name\":\"Two\"}],\"nullv\":null,\"cls\":\"is-active\"}}}"
+    ],
+    [
+        "<div data-wp-interactive=\"myPlugin\"><svg data-wp-bind--x=\"state.text\"><g data-wp-text=\"state.text\"></g></svg><span data-wp-text=\"state.text\">Hello &lt;b&gt;&amp;&lt;/b&gt;</span></div>",
+        "{\"state\":{\"myPlugin\":{\"open\":true,\"closed\":false,\"text\":\"Hello \\u003Cb\\u003E&amp;\\u003C/b\\u003E\",\"num\":42,\"float\":1.5,\"whole\":2,\"zero\":0,\"empty\":\"\",\"str0\":\"0\",\"list\":[\"a\",\"b\",\"c\"],\"obj\":{\"a\":1,\"nested\":{\"deep\":\"yes\"}},\"url\":\"https://example.com/?a=1&b=2\",\"color\":\"red\",\"items\":[{\"id\":1,\"name\":\"One\"},{\"id\":2,\"name\":\"Two\"}],\"nullv\":null,\"cls\":\"is-active\"}}}"
+    ],
+    [
+        "<div data-wp-interactive=\"myPlugin\"><math><mi data-wp-text=\"state.text\">x</mi></math><br hidden data-wp-bind--hidden=\"state.open\"><input value=\"Hello &lt;b&gt;&amp;amp;&lt;/b&gt;\" data-wp-bind--value=\"state.text\"></div>",
+        "{\"state\":{\"myPlugin\":{\"open\":true,\"closed\":false,\"text\":\"Hello \\u003Cb\\u003E&amp;\\u003C/b\\u003E\",\"num\":42,\"float\":1.5,\"whole\":2,\"zero\":0,\"empty\":\"\",\"str0\":\"0\",\"list\":[\"a\",\"b\",\"c\"],\"obj\":{\"a\":1,\"nested\":{\"deep\":\"yes\"}},\"url\":\"https://example.com/?a=1&b=2\",\"color\":\"red\",\"items\":[{\"id\":1,\"name\":\"One\"},{\"id\":2,\"name\":\"Two\"}],\"nullv\":null,\"cls\":\"is-active\"}}}"
+    ],
+    [
+        "<div data-wp-interactive=\"myPlugin\"><textarea hidden data-wp-bind--hidden=\"state.open\">a</textarea><script data-wp-text=\"state.text\">x</script></div>",
+        "{\"state\":{\"myPlugin\":{\"open\":true,\"closed\":false,\"text\":\"Hello \\u003Cb\\u003E&amp;\\u003C/b\\u003E\",\"num\":42,\"float\":1.5,\"whole\":2,\"zero\":0,\"empty\":\"\",\"str0\":\"0\",\"list\":[\"a\",\"b\",\"c\"],\"obj\":{\"a\":1,\"nested\":{\"deep\":\"yes\"}},\"url\":\"https://example.com/?a=1&b=2\",\"color\":\"red\",\"items\":[{\"id\":1,\"name\":\"One\"},{\"id\":2,\"name\":\"Two\"}],\"nullv\":null,\"cls\":\"is-active\"}}}"
+    ],
+    [
+        "<div data-wp-interactive=\"myPlugin\"><div class=\"x\" hidden style=\"color:red;\" data-wp-bind--hidden=\"state.open\" data-wp-class--x=\"state.open\" data-wp-style--color=\"state.color\" data-wp-text=\"state.text\" data-wp-context='{\"a\":1}'>Hello &lt;b&gt;&amp;&lt;/b&gt;</div></div>",
+        "{\"state\":{\"myPlugin\":{\"open\":true,\"closed\":false,\"text\":\"Hello \\u003Cb\\u003E&amp;\\u003C/b\\u003E\",\"num\":42,\"float\":1.5,\"whole\":2,\"zero\":0,\"empty\":\"\",\"str0\":\"0\",\"list\":[\"a\",\"b\",\"c\"],\"obj\":{\"a\":1,\"nested\":{\"deep\":\"yes\"}},\"url\":\"https://example.com/?a=1&b=2\",\"color\":\"red\",\"items\":[{\"id\":1,\"name\":\"One\"},{\"id\":2,\"name\":\"Two\"}],\"nullv\":null,\"cls\":\"is-active\"}}}"
+    ],
+    [
+        "<div>no directives</div>",
+        "{\"state\":{\"myPlugin\":{\"open\":true,\"closed\":false,\"text\":\"Hello \\u003Cb\\u003E&amp;\\u003C/b\\u003E\",\"num\":42,\"float\":1.5,\"whole\":2,\"zero\":0,\"empty\":\"\",\"str0\":\"0\",\"list\":[\"a\",\"b\",\"c\"],\"obj\":{\"a\":1,\"nested\":{\"deep\":\"yes\"}},\"url\":\"https://example.com/?a=1&b=2\",\"color\":\"red\",\"items\":[{\"id\":1,\"name\":\"One\"},{\"id\":2,\"name\":\"Two\"}],\"nullv\":null,\"cls\":\"is-active\"}}}"
+    ],
+    [
+        "<div data-wp-unknown=\"x\">unknown</div>",
+        "{\"state\":{\"myPlugin\":{\"open\":true,\"closed\":false,\"text\":\"Hello \\u003Cb\\u003E&amp;\\u003C/b\\u003E\",\"num\":42,\"float\":1.5,\"whole\":2,\"zero\":0,\"empty\":\"\",\"str0\":\"0\",\"list\":[\"a\",\"b\",\"c\"],\"obj\":{\"a\":1,\"nested\":{\"deep\":\"yes\"}},\"url\":\"https://example.com/?a=1&b=2\",\"color\":\"red\",\"items\":[{\"id\":1,\"name\":\"One\"},{\"id\":2,\"name\":\"Two\"}],\"nullv\":null,\"cls\":\"is-active\"}}}"
+    ],
+    [
+        "<div data-wp-interactive=\"myPlugin\" data-wp-on--click=\"actions.go\" data-wp-watch=\"callbacks.x\"><button data-wp-on--click=\"actions.toggle\">t</button></div>",
+        "{\"state\":{\"myPlugin\":{\"open\":true,\"closed\":false,\"text\":\"Hello \\u003Cb\\u003E&amp;\\u003C/b\\u003E\",\"num\":42,\"float\":1.5,\"whole\":2,\"zero\":0,\"empty\":\"\",\"str0\":\"0\",\"list\":[\"a\",\"b\",\"c\"],\"obj\":{\"a\":1,\"nested\":{\"deep\":\"yes\"}},\"url\":\"https://example.com/?a=1&b=2\",\"color\":\"red\",\"items\":[{\"id\":1,\"name\":\"One\"},{\"id\":2,\"name\":\"Two\"}],\"nullv\":null,\"cls\":\"is-active\"}}}"
+    ],
+    [
+        "<div data-wp-interactive=\"myPlugin\"><ul><template data-wp-each=\"state.list\"><li data-wp-text=\"context.item\"></li></template><li data-wp-each-child=\"myPlugin::state.list\" data-wp-text=\"context.item\">a</li><li data-wp-each-child=\"myPlugin::state.list\" data-wp-text=\"context.item\">b</li><li data-wp-each-child=\"myPlugin::state.list\" data-wp-text=\"context.item\">c</li></ul></div>",
+        "{\"state\":{\"myPlugin\":{\"open\":true,\"closed\":false,\"text\":\"Hello \\u003Cb\\u003E&amp;\\u003C/b\\u003E\",\"num\":42,\"float\":1.5,\"whole\":2,\"zero\":0,\"empty\":\"\",\"str0\":\"0\",\"list\":[\"a\",\"b\",\"c\"],\"obj\":{\"a\":1,\"nested\":{\"deep\":\"yes\"}},\"url\":\"https://example.com/?a=1&b=2\",\"color\":\"red\",\"items\":[{\"id\":1,\"name\":\"One\"},{\"id\":2,\"name\":\"Two\"}],\"nullv\":null,\"cls\":\"is-active\"}}}"
+    ],
+    [
+        "<div data-wp-interactive=\"myPlugin\"><ul><template data-wp-each--my-item=\"state.items\"><li data-wp-text=\"context.myItem.name\" data-wp-bind--data-id=\"context.myItem.id\"></li></template><li data-wp-each-child=\"myPlugin::state.items\" data-id=\"1\" data-wp-text=\"context.myItem.name\" data-wp-bind--data-id=\"context.myItem.id\">One</li><li data-wp-each-child=\"myPlugin::state.items\" data-id=\"2\" data-wp-text=\"context.myItem.name\" data-wp-bind--data-id=\"context.myItem.id\">Two</li></ul></div>",
+        "{\"state\":{\"myPlugin\":{\"open\":true,\"closed\":false,\"text\":\"Hello \\u003Cb\\u003E&amp;\\u003C/b\\u003E\",\"num\":42,\"float\":1.5,\"whole\":2,\"zero\":0,\"empty\":\"\",\"str0\":\"0\",\"list\":[\"a\",\"b\",\"c\"],\"obj\":{\"a\":1,\"nested\":{\"deep\":\"yes\"}},\"url\":\"https://example.com/?a=1&b=2\",\"color\":\"red\",\"items\":[{\"id\":1,\"name\":\"One\"},{\"id\":2,\"name\":\"Two\"}],\"nullv\":null,\"cls\":\"is-active\"}}}"
+    ],
+    [
+        "<div data-wp-interactive=\"myPlugin\"><ul><template data-wp-each=\"state.list\"><li data-wp-text=\"context.item\"></li><li>static</li></template><li data-wp-each-child=\"myPlugin::state.list\" data-wp-text=\"context.item\">a</li><li data-wp-each-child=\"myPlugin::state.list\">static</li><li data-wp-each-child=\"myPlugin::state.list\" data-wp-text=\"context.item\">b</li><li data-wp-each-child=\"myPlugin::state.list\">static</li><li data-wp-each-child=\"myPlugin::state.list\" data-wp-text=\"context.item\">c</li><li data-wp-each-child=\"myPlugin::state.list\">static</li></ul></div>",
+        "{\"state\":{\"myPlugin\":{\"open\":true,\"closed\":false,\"text\":\"Hello \\u003Cb\\u003E&amp;\\u003C/b\\u003E\",\"num\":42,\"float\":1.5,\"whole\":2,\"zero\":0,\"empty\":\"\",\"str0\":\"0\",\"list\":[\"a\",\"b\",\"c\"],\"obj\":{\"a\":1,\"nested\":{\"deep\":\"yes\"}},\"url\":\"https://example.com/?a=1&b=2\",\"color\":\"red\",\"items\":[{\"id\":1,\"name\":\"One\"},{\"id\":2,\"name\":\"Two\"}],\"nullv\":null,\"cls\":\"is-active\"}}}"
+    ],
+    [
+        "<div data-wp-interactive=\"myPlugin\"><ul><template data-wp-each=\"state.list\">text<li></li></template></ul></div>",
+        "{\"state\":{\"myPlugin\":{\"open\":true,\"closed\":false,\"text\":\"Hello \\u003Cb\\u003E&amp;\\u003C/b\\u003E\",\"num\":42,\"float\":1.5,\"whole\":2,\"zero\":0,\"empty\":\"\",\"str0\":\"0\",\"list\":[\"a\",\"b\",\"c\"],\"obj\":{\"a\":1,\"nested\":{\"deep\":\"yes\"}},\"url\":\"https://example.com/?a=1&b=2\",\"color\":\"red\",\"items\":[{\"id\":1,\"name\":\"One\"},{\"id\":2,\"name\":\"Two\"}],\"nullv\":null,\"cls\":\"is-active\"}}}"
+    ],
+    [
+        "<div data-wp-interactive=\"myPlugin\"><ul><template data-wp-each=\"state.obj\"><li data-wp-text=\"context.item\"></li></template></ul></div>",
+        "{\"state\":{\"myPlugin\":{\"open\":true,\"closed\":false,\"text\":\"Hello \\u003Cb\\u003E&amp;\\u003C/b\\u003E\",\"num\":42,\"float\":1.5,\"whole\":2,\"zero\":0,\"empty\":\"\",\"str0\":\"0\",\"list\":[\"a\",\"b\",\"c\"],\"obj\":{\"a\":1,\"nested\":{\"deep\":\"yes\"}},\"url\":\"https://example.com/?a=1&b=2\",\"color\":\"red\",\"items\":[{\"id\":1,\"name\":\"One\"},{\"id\":2,\"name\":\"Two\"}],\"nullv\":null,\"cls\":\"is-active\"}}}"
+    ],
+    [
+        "<div data-wp-interactive=\"myPlugin\"><ul><template data-wp-each=\"state.missing\"><li data-wp-text=\"context.item\"></li></template><li>after</li></ul></div>",
+        "{\"state\":{\"myPlugin\":{\"open\":true,\"closed\":false,\"text\":\"Hello \\u003Cb\\u003E&amp;\\u003C/b\\u003E\",\"num\":42,\"float\":1.5,\"whole\":2,\"zero\":0,\"empty\":\"\",\"str0\":\"0\",\"list\":[\"a\",\"b\",\"c\"],\"obj\":{\"a\":1,\"nested\":{\"deep\":\"yes\"}},\"url\":\"https://example.com/?a=1&b=2\",\"color\":\"red\",\"items\":[{\"id\":1,\"name\":\"One\"},{\"id\":2,\"name\":\"Two\"}],\"nullv\":null,\"cls\":\"is-active\"}}}"
+    ],
+    [
+        "<div data-wp-interactive=\"myPlugin\"><ul><template data-wp-each=\"state.list\"><li data-wp-text=\"context.item\"></li></template><li data-wp-each-child=\"x\">old</li></ul></div>",
+        "{\"state\":{\"myPlugin\":{\"open\":true,\"closed\":false,\"text\":\"Hello \\u003Cb\\u003E&amp;\\u003C/b\\u003E\",\"num\":42,\"float\":1.5,\"whole\":2,\"zero\":0,\"empty\":\"\",\"str0\":\"0\",\"list\":[\"a\",\"b\",\"c\"],\"obj\":{\"a\":1,\"nested\":{\"deep\":\"yes\"}},\"url\":\"https://example.com/?a=1&b=2\",\"color\":\"red\",\"items\":[{\"id\":1,\"name\":\"One\"},{\"id\":2,\"name\":\"Two\"}],\"nullv\":null,\"cls\":\"is-active\"}}}"
+    ],
+    [
+        "<div data-wp-interactive=\"myPlugin\"><template data-wp-each=\"state.items\"><div><template data-wp-each--sub=\"state.list\"><b data-wp-text=\"context.sub\"></b></template><i data-wp-text=\"context.item.name\"></i></div></template><div data-wp-each-child=\"myPlugin::state.items\"><template data-wp-each--sub=\"state.list\"><b data-wp-text=\"context.sub\"></b></template><b data-wp-each-child=\"myPlugin::state.list\" data-wp-text=\"context.sub\">a</b><b data-wp-each-child=\"myPlugin::state.list\" data-wp-text=\"context.sub\">b</b><b data-wp-each-child=\"myPlugin::state.list\" data-wp-text=\"context.sub\">c</b><i data-wp-text=\"context.item.name\">One</i></div><div data-wp-each-child=\"myPlugin::state.items\"><template data-wp-each--sub=\"state.list\"><b data-wp-text=\"context.sub\"></b></template><b data-wp-each-child=\"myPlugin::state.list\" data-wp-text=\"context.sub\">a</b><b data-wp-each-child=\"myPlugin::state.list\" data-wp-text=\"context.sub\">b</b><b data-wp-each-child=\"myPlugin::state.list\" data-wp-text=\"context.sub\">c</b><i data-wp-text=\"context.item.name\">Two</i></div></div>",
+        "{\"state\":{\"myPlugin\":{\"open\":true,\"closed\":false,\"text\":\"Hello \\u003Cb\\u003E&amp;\\u003C/b\\u003E\",\"num\":42,\"float\":1.5,\"whole\":2,\"zero\":0,\"empty\":\"\",\"str0\":\"0\",\"list\":[\"a\",\"b\",\"c\"],\"obj\":{\"a\":1,\"nested\":{\"deep\":\"yes\"}},\"url\":\"https://example.com/?a=1&b=2\",\"color\":\"red\",\"items\":[{\"id\":1,\"name\":\"One\"},{\"id\":2,\"name\":\"Two\"}],\"nullv\":null,\"cls\":\"is-active\"}}}"
+    ],
+    [
+        "<div data-wp-interactive=\"myPlugin\"><template data-wp-each=\"state.list\" data-wp-each--x=\"state.list\"><li></li></template></div>",
+        "{\"state\":{\"myPlugin\":{\"open\":true,\"closed\":false,\"text\":\"Hello \\u003Cb\\u003E&amp;\\u003C/b\\u003E\",\"num\":42,\"float\":1.5,\"whole\":2,\"zero\":0,\"empty\":\"\",\"str0\":\"0\",\"list\":[\"a\",\"b\",\"c\"],\"obj\":{\"a\":1,\"nested\":{\"deep\":\"yes\"}},\"url\":\"https://example.com/?a=1&b=2\",\"color\":\"red\",\"items\":[{\"id\":1,\"name\":\"One\"},{\"id\":2,\"name\":\"Two\"}],\"nullv\":null,\"cls\":\"is-active\"}}}"
+    ],
+    [
+        "<div data-wp-interactive=\"myPlugin\"><template data-wp-each---uid=\"state.list\"><li></li></template></div>",
+        "{\"state\":{\"myPlugin\":{\"open\":true,\"closed\":false,\"text\":\"Hello \\u003Cb\\u003E&amp;\\u003C/b\\u003E\",\"num\":42,\"float\":1.5,\"whole\":2,\"zero\":0,\"empty\":\"\",\"str0\":\"0\",\"list\":[\"a\",\"b\",\"c\"],\"obj\":{\"a\":1,\"nested\":{\"deep\":\"yes\"}},\"url\":\"https://example.com/?a=1&b=2\",\"color\":\"red\",\"items\":[{\"id\":1,\"name\":\"One\"},{\"id\":2,\"name\":\"Two\"}],\"nullv\":null,\"cls\":\"is-active\"}}}"
+    ],
+    [
+        "<div data-wp-interactive=\"myPlugin\"><template data-wp-each=\"state.list\"><li data-wp-text=\"context.item\"></template></div>",
+        "{\"state\":{\"myPlugin\":{\"open\":true,\"closed\":false,\"text\":\"Hello \\u003Cb\\u003E&amp;\\u003C/b\\u003E\",\"num\":42,\"float\":1.5,\"whole\":2,\"zero\":0,\"empty\":\"\",\"str0\":\"0\",\"list\":[\"a\",\"b\",\"c\"],\"obj\":{\"a\":1,\"nested\":{\"deep\":\"yes\"}},\"url\":\"https://example.com/?a=1&b=2\",\"color\":\"red\",\"items\":[{\"id\":1,\"name\":\"One\"},{\"id\":2,\"name\":\"Two\"}],\"nullv\":null,\"cls\":\"is-active\"}}}"
+    ],
+    [
+        "<div data-wp-interactive=\"myPlugin\" data-wp-context='{\"outer\":\"O\"}'><template data-wp-each=\"state.list\"><li data-wp-text=\"context.outer\" data-wp-class--x=\"context.item\"></li></template><li data-wp-each-child=\"myPlugin::state.list\" class=\"x\" data-wp-text=\"context.outer\" data-wp-class--x=\"context.item\">O</li><li data-wp-each-child=\"myPlugin::state.list\" class=\"x\" data-wp-text=\"context.outer\" data-wp-class--x=\"context.item\">O</li><li data-wp-each-child=\"myPlugin::state.list\" class=\"x\" data-wp-text=\"context.outer\" data-wp-class--x=\"context.item\">O</li></div>",
+        "{\"state\":{\"myPlugin\":{\"open\":true,\"closed\":false,\"text\":\"Hello \\u003Cb\\u003E&amp;\\u003C/b\\u003E\",\"num\":42,\"float\":1.5,\"whole\":2,\"zero\":0,\"empty\":\"\",\"str0\":\"0\",\"list\":[\"a\",\"b\",\"c\"],\"obj\":{\"a\":1,\"nested\":{\"deep\":\"yes\"}},\"url\":\"https://example.com/?a=1&b=2\",\"color\":\"red\",\"items\":[{\"id\":1,\"name\":\"One\"},{\"id\":2,\"name\":\"Two\"}],\"nullv\":null,\"cls\":\"is-active\"}}}"
+    ],
+    [
+        "<div data-wp-interactive=\"myPlugin\" data-wp-context='{\"x\":\"ctx-x\"}'><span data-wp-text=\"state.derived\">Derived!</span><span data-wp-text=\"state.deep.value\">7</span><span data-wp-text=\"state.fromCtx\">ctx-x</span><span data-wp-text=\"state.fromState\">red</span><span class=\"on\" data-wp-bind--hidden=\"!state.isTrue\" data-wp-class--on=\"state.isTrue\"></span><ul><template data-wp-each=\"state.list\"><li data-wp-text=\"context.item\"></li></template><li data-wp-each-child=\"myPlugin::state.list\" data-wp-text=\"context.item\">x</li><li data-wp-each-child=\"myPlugin::state.list\" data-wp-text=\"context.item\">y</li></ul><b id=\"el-1\" data-wp-text=\"state.elId\">el-1</b></div>",
+        "{\"state\":{\"myPlugin\":{\"open\":true,\"closed\":false,\"text\":\"Hello \\u003Cb\\u003E&amp;\\u003C/b\\u003E\",\"num\":42,\"float\":1.5,\"whole\":2,\"zero\":0,\"empty\":\"\",\"str0\":\"0\",\"list\":{},\"obj\":{\"a\":1,\"nested\":{\"deep\":\"yes\"}},\"url\":\"https://example.com/?a=1&b=2\",\"color\":\"red\",\"items\":[{\"id\":1,\"name\":\"One\"},{\"id\":2,\"name\":\"Two\"}],\"nullv\":null,\"cls\":\"is-active\",\"derived\":{},\"deep\":{\"value\":{}},\"fromCtx\":{},\"fromState\":{},\"isTrue\":{},\"elId\":{}}},\"derivedStateClosures\":{\"myPlugin\":[\"state.derived\",\"state.deep.value\",\"state.fromCtx\",\"state.fromState\",\"state.isTrue\",\"state.list\",\"state.elId\"]}}"
+    ],
+    [
+        "<div data-wp-interactive=\"myPlugin\"><span data-wp-text=\"state.unused\"></span></div>",
+        "{\"state\":{\"myPlugin\":{\"open\":true,\"closed\":false,\"text\":\"Hello \\u003Cb\\u003E&amp;\\u003C/b\\u003E\",\"num\":42,\"float\":1.5,\"whole\":2,\"zero\":0,\"empty\":\"\",\"str0\":\"0\",\"list\":[\"a\",\"b\",\"c\"],\"obj\":{\"a\":1,\"nested\":{\"deep\":\"yes\"}},\"url\":\"https://example.com/?a=1&b=2\",\"color\":\"red\",\"items\":[{\"id\":1,\"name\":\"One\"},{\"id\":2,\"name\":\"Two\"}],\"nullv\":null,\"cls\":\"is-active\",\"neverRead\":{}}}}"
+    ],
+    [
+        "<div data-wp-interactive=\"myPlugin\"><span data-wp-text=\"state.derived.length\">4</span></div>",
+        "{\"state\":{\"myPlugin\":{\"open\":true,\"closed\":false,\"text\":\"Hello \\u003Cb\\u003E&amp;\\u003C/b\\u003E\",\"num\":42,\"float\":1.5,\"whole\":2,\"zero\":0,\"empty\":\"\",\"str0\":\"0\",\"list\":[\"a\",\"b\",\"c\"],\"obj\":{\"a\":1,\"nested\":{\"deep\":\"yes\"}},\"url\":\"https://example.com/?a=1&b=2\",\"color\":\"red\",\"items\":[{\"id\":1,\"name\":\"One\"},{\"id\":2,\"name\":\"Two\"}],\"nullv\":null,\"cls\":\"is-active\",\"derived\":{}}},\"derivedStateClosures\":{\"myPlugin\":[\"state.derived\"]}}"
+    ],
+    [
+        "<div>x</div>",
+        "{\"config\":{\"a\":{\"k\":[1,2]}},\"state\":{\"a\":{\"x\":1},\"c\":{\"s\":\"\\u003C/script\\u003E\",\"u\":\"é\u2028\",\"f\":0.5,\"w\":3}}}"
+    ],
+    [
+        "<div>x</div>",
+        ""
+    ],
+    [
+        "<div data-wp-interactive=\"myPlugin\"><a data-wp-bind--x---y=\"state.text\">x</a></div>",
+        "{\"state\":{\"myPlugin\":{\"open\":true,\"closed\":false,\"text\":\"Hello \\u003Cb\\u003E&amp;\\u003C/b\\u003E\",\"num\":42,\"float\":1.5,\"whole\":2,\"zero\":0,\"empty\":\"\",\"str0\":\"0\",\"list\":[\"a\",\"b\",\"c\"],\"obj\":{\"a\":1,\"nested\":{\"deep\":\"yes\"}},\"url\":\"https://example.com/?a=1&b=2\",\"color\":\"red\",\"items\":[{\"id\":1,\"name\":\"One\"},{\"id\":2,\"name\":\"Two\"}],\"nullv\":null,\"cls\":\"is-active\"}}}"
+    ],
+    [
+        "<div data-wp-interactive=\"myPlugin\"><a --x=\"Hello &lt;b&gt;&amp;amp;&lt;/b&gt;\" data-wp-bind----x=\"state.text\">x</a></div>",
+        "{\"state\":{\"myPlugin\":{\"open\":true,\"closed\":false,\"text\":\"Hello \\u003Cb\\u003E&amp;\\u003C/b\\u003E\",\"num\":42,\"float\":1.5,\"whole\":2,\"zero\":0,\"empty\":\"\",\"str0\":\"0\",\"list\":[\"a\",\"b\",\"c\"],\"obj\":{\"a\":1,\"nested\":{\"deep\":\"yes\"}},\"url\":\"https://example.com/?a=1&b=2\",\"color\":\"red\",\"items\":[{\"id\":1,\"name\":\"One\"},{\"id\":2,\"name\":\"Two\"}],\"nullv\":null,\"cls\":\"is-active\"}}}"
+    ],
+    [
+        "<div data-wp-interactive=\"myPlugin\"><a data-wp--bind=\"state.text\">x</a></div>",
+        "{\"state\":{\"myPlugin\":{\"open\":true,\"closed\":false,\"text\":\"Hello \\u003Cb\\u003E&amp;\\u003C/b\\u003E\",\"num\":42,\"float\":1.5,\"whole\":2,\"zero\":0,\"empty\":\"\",\"str0\":\"0\",\"list\":[\"a\",\"b\",\"c\"],\"obj\":{\"a\":1,\"nested\":{\"deep\":\"yes\"}},\"url\":\"https://example.com/?a=1&b=2\",\"color\":\"red\",\"items\":[{\"id\":1,\"name\":\"One\"},{\"id\":2,\"name\":\"Two\"}],\"nullv\":null,\"cls\":\"is-active\"}}}"
+    ],
+    [
+        "<div data-wp-interactive=\"myPlugin\"><a data-wp-bind---=\"state.text\">x</a></div>",
+        "{\"state\":{\"myPlugin\":{\"open\":true,\"closed\":false,\"text\":\"Hello \\u003Cb\\u003E&amp;\\u003C/b\\u003E\",\"num\":42,\"float\":1.5,\"whole\":2,\"zero\":0,\"empty\":\"\",\"str0\":\"0\",\"list\":[\"a\",\"b\",\"c\"],\"obj\":{\"a\":1,\"nested\":{\"deep\":\"yes\"}},\"url\":\"https://example.com/?a=1&b=2\",\"color\":\"red\",\"items\":[{\"id\":1,\"name\":\"One\"},{\"id\":2,\"name\":\"Two\"}],\"nullv\":null,\"cls\":\"is-active\"}}}"
+    ],
+    [
+        "<div data-wp-interactive=\"myPlugin\"><a a--b=\"Hello &lt;b&gt;&amp;amp;&lt;/b&gt;\" data-wp-bind--a--b=\"state.text\">x</a></div>",
+        "{\"state\":{\"myPlugin\":{\"open\":true,\"closed\":false,\"text\":\"Hello \\u003Cb\\u003E&amp;\\u003C/b\\u003E\",\"num\":42,\"float\":1.5,\"whole\":2,\"zero\":0,\"empty\":\"\",\"str0\":\"0\",\"list\":[\"a\",\"b\",\"c\"],\"obj\":{\"a\":1,\"nested\":{\"deep\":\"yes\"}},\"url\":\"https://example.com/?a=1&b=2\",\"color\":\"red\",\"items\":[{\"id\":1,\"name\":\"One\"},{\"id\":2,\"name\":\"Two\"}],\"nullv\":null,\"cls\":\"is-active\"}}}"
+    ],
+    [
+        "<div data-wp-interactive=\"myPlugin\"><a a----b=\"Hello &lt;b&gt;&amp;amp;&lt;/b&gt;\" data-wp-bind--a----b=\"state.text\">x</a></div>",
+        "{\"state\":{\"myPlugin\":{\"open\":true,\"closed\":false,\"text\":\"Hello \\u003Cb\\u003E&amp;\\u003C/b\\u003E\",\"num\":42,\"float\":1.5,\"whole\":2,\"zero\":0,\"empty\":\"\",\"str0\":\"0\",\"list\":[\"a\",\"b\",\"c\"],\"obj\":{\"a\":1,\"nested\":{\"deep\":\"yes\"}},\"url\":\"https://example.com/?a=1&b=2\",\"color\":\"red\",\"items\":[{\"id\":1,\"name\":\"One\"},{\"id\":2,\"name\":\"Two\"}],\"nullv\":null,\"cls\":\"is-active\"}}}"
+    ],
+    [
+        "<div data-wp-interactive=\"myPlugin\"><a data-wp-bind--a---b---c=\"state.text\">x</a></div>",
+        "{\"state\":{\"myPlugin\":{\"open\":true,\"closed\":false,\"text\":\"Hello \\u003Cb\\u003E&amp;\\u003C/b\\u003E\",\"num\":42,\"float\":1.5,\"whole\":2,\"zero\":0,\"empty\":\"\",\"str0\":\"0\",\"list\":[\"a\",\"b\",\"c\"],\"obj\":{\"a\":1,\"nested\":{\"deep\":\"yes\"}},\"url\":\"https://example.com/?a=1&b=2\",\"color\":\"red\",\"items\":[{\"id\":1,\"name\":\"One\"},{\"id\":2,\"name\":\"Two\"}],\"nullv\":null,\"cls\":\"is-active\"}}}"
+    ],
+    [
+        "<div data-wp-interactive=\"myPlugin\"><a data-wp-bind--a.b=\"state.text\">x</a></div>",
+        "{\"state\":{\"myPlugin\":{\"open\":true,\"closed\":false,\"text\":\"Hello \\u003Cb\\u003E&amp;\\u003C/b\\u003E\",\"num\":42,\"float\":1.5,\"whole\":2,\"zero\":0,\"empty\":\"\",\"str0\":\"0\",\"list\":[\"a\",\"b\",\"c\"],\"obj\":{\"a\":1,\"nested\":{\"deep\":\"yes\"}},\"url\":\"https://example.com/?a=1&b=2\",\"color\":\"red\",\"items\":[{\"id\":1,\"name\":\"One\"},{\"id\":2,\"name\":\"Two\"}],\"nullv\":null,\"cls\":\"is-active\"}}}"
+    ],
+    [
+        "<div data-wp-interactive=\"myPlugin\"><a x-=\"Hello &lt;b&gt;&amp;amp;&lt;/b&gt;\" data-wp-bind--x-=\"state.text\">x</a></div>",
+        "{\"state\":{\"myPlugin\":{\"open\":true,\"closed\":false,\"text\":\"Hello \\u003Cb\\u003E&amp;\\u003C/b\\u003E\",\"num\":42,\"float\":1.5,\"whole\":2,\"zero\":0,\"empty\":\"\",\"str0\":\"0\",\"list\":[\"a\",\"b\",\"c\"],\"obj\":{\"a\":1,\"nested\":{\"deep\":\"yes\"}},\"url\":\"https://example.com/?a=1&b=2\",\"color\":\"red\",\"items\":[{\"id\":1,\"name\":\"One\"},{\"id\":2,\"name\":\"Two\"}],\"nullv\":null,\"cls\":\"is-active\"}}}"
+    ],
+    [
+        "<div data-wp-interactive=\"myPlugin\"><a 10=\"42\" 9=\"42\" title=\"Hello &lt;b&gt;&amp;amp;&lt;/b&gt;\" data-wp-bind--title---b=\"state.color\" data-wp-bind--title=\"state.text\" data-wp-bind--title---a=\"state.num\" data-wp-bind--10=\"state.num\" data-wp-bind--9=\"state.num\">x</a></div>",
+        "{\"state\":{\"myPlugin\":{\"open\":true,\"closed\":false,\"text\":\"Hello \\u003Cb\\u003E&amp;\\u003C/b\\u003E\",\"num\":42,\"float\":1.5,\"whole\":2,\"zero\":0,\"empty\":\"\",\"str0\":\"0\",\"list\":[\"a\",\"b\",\"c\"],\"obj\":{\"a\":1,\"nested\":{\"deep\":\"yes\"}},\"url\":\"https://example.com/?a=1&b=2\",\"color\":\"red\",\"items\":[{\"id\":1,\"name\":\"One\"},{\"id\":2,\"name\":\"Two\"}],\"nullv\":null,\"cls\":\"is-active\"}}}"
+    ],
+    [
+        "<div data-wp-interactive=\"myPlugin\"><p data-wp-text=\"myPlugin::state.text\">Hello &lt;b&gt;&amp;&lt;/b&gt;</p><p data-wp-text=\"state.text\" data-wp-interactive=\"nope\"></p></div>",
+        "{\"state\":{\"myPlugin\":{\"open\":true,\"closed\":false,\"text\":\"Hello \\u003Cb\\u003E&amp;\\u003C/b\\u003E\",\"num\":42,\"float\":1.5,\"whole\":2,\"zero\":0,\"empty\":\"\",\"str0\":\"0\",\"list\":[\"a\",\"b\",\"c\"],\"obj\":{\"a\":1,\"nested\":{\"deep\":\"yes\"}},\"url\":\"https://example.com/?a=1&b=2\",\"color\":\"red\",\"items\":[{\"id\":1,\"name\":\"One\"},{\"id\":2,\"name\":\"Two\"}],\"nullv\":null,\"cls\":\"is-active\"}}}"
+    ],
+    [
+        "<figure data-wp-context=\"{&quot;imageId&quot;:&quot;6b178afc64e11&quot;}\" data-wp-interactive=\"core/image\" data-wp-key=\"6b178afc64e11\" class=\"wp-block-image size-large wp-lightbox-container\"><img data-wp-class--hide=\"state.isContentHidden\" data-wp-class--show=\"state.isContentVisible\" data-wp-init=\"callbacks.setButtonStyles\" data-wp-on--click=\"actions.showLightbox\" data-wp-on--load=\"callbacks.setButtonStyles\" data-wp-on--pointerdown=\"actions.preloadImage\" data-wp-on--pointerenter=\"actions.preloadImageWithDelay\" data-wp-on--pointerleave=\"actions.cancelPreload\" data-wp-on-window--resize=\"callbacks.setButtonStyles\" src=\"http://127.0.0.1:8082/wp-content/uploads/x.jpg\" alt=\"Alt &amp; text\" class=\"wp-image-1\"/><button\n\t\t\tclass=\"lightbox-trigger\"\n\t\t\ttype=\"button\"\n\t\t\taria-haspopup=\"dialog\"\n\t\t\tdata-wp-bind--aria-label=\"state.thisImage.triggerButtonAriaLabel\"\n\t\t\tdata-wp-init=\"callbacks.initTriggerButton\"\n\t\t\tdata-wp-on--click=\"actions.showLightbox\"\n\t\t\tdata-wp-style--right=\"state.thisImage.buttonRight\"\n\t\t\tdata-wp-style--top=\"state.thisImage.buttonTop\"\n\t\t>\n\t\t\t<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"12\" height=\"12\" fill=\"none\" viewBox=\"0 0 12 12\">\n\t\t\t\t<path fill=\"#fff\" d=\"M2 0a2 2 0 0 0-2 2v2h1.5V2a.5.5 0 0 1 .5-.5h2V0H2Zm2 10.5H2a.5.5 0 0 1-.5-.5V8H0v2a2 2 0 0 0 2 2h2v-1.5ZM8 12v-1.5h2a.5.5 0 0 0 .5-.5V8H12v2a2 2 0 0 1-2 2H8Zm2-12a2 2 0 0 1 2 2v2h-1.5V2a.5.5 0 0 0-.5-.5H8V0h2Z\" />\n\t\t\t</svg>\n\t\t</button><figcaption class=\"wp-element-caption\">Caption</figcaption></figure>",
+        "{\"config\":{\"core/image\":{\"defaultAriaLabel\":\"Enlarged image\",\"closeButtonText\":\"Close\",\"prevButtonText\":\"Previous\",\"nextButtonText\":\"Next\"}},\"state\":{\"core/image\":{\"metadata\":{\"6b178afc64e11\":{\"uploadedSrc\":false,\"lightboxSrcset\":false,\"figureClassNames\":\"wp-block-image size-large\",\"figureStyles\":null,\"imgClassNames\":\"wp-image-1\",\"imgStyles\":null,\"targetWidth\":\"none\",\"targetHeight\":\"none\",\"scaleAttr\":false,\"alt\":\"Alt & text\",\"galleryId\":null,\"customAriaLabel\":\"Enlarged image: Alt & text\",\"navigationButtonType\":\"icon\",\"triggerButtonAriaLabel\":\"Enlarge\"}}}}}"
+    ],
+    [
+        "<form role=\"search\" method=\"get\" action=\"http://127.0.0.1:8082/\" class=\"wp-block-search__button-only wp-block-search__searchfield-hidden wp-block-search__icon-button wp-block-search\" \n\t\t data-wp-interactive=\"core/search\"\n\t\t data-wp-context='{\"isSearchInputVisible\":false,\"inputId\":\"wp-block-search__input-1\",\"ariaLabelExpanded\":\"Submit Search\",\"ariaLabelCollapsed\":\"Expand search field\"}'\n\t\t data-wp-class--wp-block-search__searchfield-hidden=\"!context.isSearchInputVisible\"\n\t\t data-wp-on--keydown=\"actions.handleSearchKeydown\"\n\t\t data-wp-on--focusout=\"actions.handleSearchFocusout\"\n\t\t><label class=\"wp-block-search__label screen-reader-text\" for=\"wp-block-search__input-1\" >Search</label><div class=\"wp-block-search__inside-wrapper\" ><input aria-hidden=\"true\" class=\"wp-block-search__input\" data-wp-bind--aria-hidden=\"!context.isSearchInputVisible\" data-wp-bind--tabindex=\"state.tabindex\" id=\"wp-block-search__input-1\" placeholder=\"\"  value=\"\" type=\"search\" name=\"s\" required /><button  aria-expanded=\"false\"  class=\"wp-block-search__button has-icon wp-element-button\" data-wp-bind--aria-controls=\"state.ariaControls\" data-wp-bind--aria-expanded=\"context.isSearchInputVisible\" data-wp-bind--aria-label=\"state.ariaLabel\" data-wp-bind--type=\"state.type\" data-wp-on--click=\"actions.openSearchInput\"  ><svg class=\"search-icon\" viewBox=\"0 0 24 24\" width=\"24\" height=\"24\">\n\t\t\t\t\t<path d=\"M13 5c-3.3 0-6 2.7-6 6 0 1.4.5 2.7 1.3 3.7l-3.8 3.8 1.1 1.1 3.8-3.8c1 .8 2.3 1.3 3.7 1.3 3.3 0 6-2.7 6-6S16.3 5 13 5zm0 10.5c-2.5 0-4.5-2-4.5-4.5s2-4.5 4.5-4.5 4.5 2 4.5 4.5-2 4.5-4.5 4.5z\"></path>\n\t\t\t\t</svg></button></div></form>",
+        ""
+    ],
+    [
+        "<form role=\"search\" method=\"get\" action=\"http://127.0.0.1:8082/\" class=\"wp-block-search__button-outside wp-block-search__text-button wp-block-search\" ><label class=\"wp-block-search__label\" for=\"wp-block-search__input-2\" >Search</label><div class=\"wp-block-search__inside-wrapper\" ><input class=\"wp-block-search__input\" id=\"wp-block-search__input-2\" placeholder=\"\" value=\"\" type=\"search\" name=\"s\" required /><button aria-label=\"Search\" class=\"wp-block-search__button wp-element-button\" type=\"submit\" >Search</button></div></form>",
+        ""
+    ],
+    [
+        "<nav class=\"is-responsive wp-block-navigation is-layout-flex wp-block-navigation-is-layout-flex\" \n\t\t data-wp-interactive=\"core/navigation\" data-wp-context='{\"overlayOpenedBy\":{\"click\":false,\"hover\":false,\"focus\":false},\"type\":\"overlay\",\"roleAttribute\":\"\",\"ariaLabel\":\"Menu\"}'><button aria-haspopup=\"dialog\" aria-label=\"Open menu\" class=\"wp-block-navigation__responsive-container-open always-shown\" \n\t\t\t\tdata-wp-on--click=\"actions.openMenuOnClick\"\n\t\t\t\tdata-wp-on--keydown=\"actions.handleMenuKeydown\"\n\t\t\t><svg width=\"24\" height=\"24\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" aria-hidden=\"true\" focusable=\"false\"><path d=\"M4 7.5h16v1.5H4z\"></path><path d=\"M4 15h16v1.5H4z\"></path></svg></button>\n\t\t\t\t<div class=\"wp-block-navigation__responsive-container hidden-by-default\"  id=\"modal-3\" \n\t\t\t\tdata-wp-class--has-modal-open=\"state.isMenuOpen\"\n\t\t\t\tdata-wp-class--is-menu-open=\"state.isMenuOpen\"\n\t\t\t\tdata-wp-watch=\"callbacks.initMenu\"\n\t\t\t\tdata-wp-on--keydown=\"actions.handleMenuKeydown\"\n\t\t\t\tdata-wp-on--focusout=\"actions.handleMenuFocusout\"\n\t\t\t\ttabindex=\"-1\"\n\t\t\t>\n\t\t\t\t\t<div class=\"wp-block-navigation__responsive-close\" tabindex=\"-1\">\n\t\t\t\t\t\t<div class=\"wp-block-navigation__responsive-dialog\" \n\t\t\t\tdata-wp-bind--aria-modal=\"state.ariaModal\"\n\t\t\t\tdata-wp-bind--aria-label=\"state.ariaLabel\"\n\t\t\t\tdata-wp-bind--role=\"state.roleAttribute\"\n\t\t\t>\n\t\t\t\t\t\t\t<button aria-label=\"Close menu\" class=\"wp-block-navigation__responsive-container-close\" \n\t\t\t\tdata-wp-on--click=\"actions.closeMenuOnClick\"\n\t\t\t><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" width=\"24\" height=\"24\" aria-hidden=\"true\" focusable=\"false\"><path d=\"m13.06 12 6.47-6.47-1.06-1.06L12 10.94 5.53 4.47 4.47 5.53 10.94 12l-6.47 6.47 1.06 1.06L12 13.06l6.47 6.47 1.06-1.06L13.06 12Z\"></path></svg></button>\n\t\t\t\t\t\t\t<div class=\"wp-block-navigation__responsive-container-content\" \n\t\t\t\tdata-wp-watch=\"callbacks.focusFirstElement\"\n\t\t\t id=\"modal-3-content\">\n\t\t\t\t\t\t\t\t<ul class=\"wp-block-navigation__container is-responsive wp-block-navigation\"><li class=\"wp-block-navigation-item wp-block-navigation-link\"><a class=\"wp-block-navigation-item__content\"  href=\"http://example.com/\"><span class=\"wp-block-navigation-item__label\">Home</span></a></li><li data-wp-context=\"{ &quot;submenuOpenedBy&quot;: { &quot;click&quot;: false, &quot;hover&quot;: false, &quot;focus&quot;: false }, &quot;type&quot;: &quot;submenu&quot;, &quot;modal&quot;: null, &quot;previousFocus&quot;: null }\" data-wp-interactive=\"core/navigation\" data-wp-on--focusout=\"actions.handleMenuFocusout\" data-wp-on--keydown=\"actions.handleMenuKeydown\" data-wp-on--pointerenter=\"actions.openMenuOnHover\" data-wp-on--pointerleave=\"actions.closeMenuOnHover\" data-wp-watch=\"callbacks.initMenu\" tabindex=\"-1\" class=\"wp-block-navigation-item has-child open-on-hover-click wp-block-navigation-submenu\"><a class=\"wp-block-navigation-item__content\" href=\"#\"><span class=\"wp-block-navigation-item__label\">More</span></a><button data-wp-bind--aria-expanded=\"state.isSubmenuOpen\" data-wp-on--click=\"actions.toggleMenuOnClick\" aria-label=\"More submenu\" class=\"wp-block-navigation__submenu-icon wp-block-navigation-submenu__toggle\" ><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"12\" height=\"12\" viewBox=\"0 0 12 12\" fill=\"none\" aria-hidden=\"true\" focusable=\"false\"><path d=\"M1.50002 4L6.00002 8L10.5 4\" stroke-width=\"1.5\"></path></svg></button><ul data-wp-on--focus=\"actions.openMenuOnFocus\" class=\"wp-block-navigation__submenu-container wp-block-navigation-submenu\"><li class=\"wp-block-navigation-item wp-block-navigation-link\"><a class=\"wp-block-navigation-item__content\"  href=\"http://example.com/sub\"><span class=\"wp-block-navigation-item__label\">Sub</span></a></li></ul></li></ul>\n\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t</div>\n\t\t\t\t\t\t</div>\n\t\t\t\t\t</div>\n\t\t\t\t</div></nav>",
+        ""
+    ],
+    [
+        "<nav class=\"is-responsive wp-block-navigation is-layout-flex wp-block-navigation-is-layout-flex\" aria-label=\" 2\" \n\t\t data-wp-interactive=\"core/navigation\" data-wp-context='{\"overlayOpenedBy\":{\"click\":false,\"hover\":false,\"focus\":false},\"type\":\"overlay\",\"roleAttribute\":\"\",\"ariaLabel\":\"Menu\"}'><button aria-haspopup=\"dialog\" aria-label=\"Open menu\" class=\"wp-block-navigation__responsive-container-open\" \n\t\t\t\tdata-wp-on--click=\"actions.openMenuOnClick\"\n\t\t\t\tdata-wp-on--keydown=\"actions.handleMenuKeydown\"\n\t\t\t><svg width=\"24\" height=\"24\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" aria-hidden=\"true\" focusable=\"false\"><path d=\"M4 7.5h16v1.5H4z\"></path><path d=\"M4 15h16v1.5H4z\"></path></svg></button>\n\t\t\t\t<div class=\"wp-block-navigation__responsive-container\"  id=\"modal-4\" \n\t\t\t\tdata-wp-class--has-modal-open=\"state.isMenuOpen\"\n\t\t\t\tdata-wp-class--is-menu-open=\"state.isMenuOpen\"\n\t\t\t\tdata-wp-watch=\"callbacks.initMenu\"\n\t\t\t\tdata-wp-on--keydown=\"actions.handleMenuKeydown\"\n\t\t\t\tdata-wp-on--focusout=\"actions.handleMenuFocusout\"\n\t\t\t\ttabindex=\"-1\"\n\t\t\t>\n\t\t\t\t\t<div class=\"wp-block-navigation__responsive-close\" tabindex=\"-1\">\n\t\t\t\t\t\t<div class=\"wp-block-navigation__responsive-dialog\" \n\t\t\t\tdata-wp-bind--aria-modal=\"state.ariaModal\"\n\t\t\t\tdata-wp-bind--aria-label=\"state.ariaLabel\"\n\t\t\t\tdata-wp-bind--role=\"state.roleAttribute\"\n\t\t\t>\n\t\t\t\t\t\t\t<button aria-label=\"Close menu\" class=\"wp-block-navigation__responsive-container-close\" \n\t\t\t\tdata-wp-on--click=\"actions.closeMenuOnClick\"\n\t\t\t><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" width=\"24\" height=\"24\" aria-hidden=\"true\" focusable=\"false\"><path d=\"m13.06 12 6.47-6.47-1.06-1.06L12 10.94 5.53 4.47 4.47 5.53 10.94 12l-6.47 6.47 1.06 1.06L12 13.06l6.47 6.47 1.06-1.06L13.06 12Z\"></path></svg></button>\n\t\t\t\t\t\t\t<div class=\"wp-block-navigation__responsive-container-content\" \n\t\t\t\tdata-wp-watch=\"callbacks.focusFirstElement\"\n\t\t\t id=\"modal-4-content\">\n\t\t\t\t\t\t\t\t<ul class=\"wp-block-navigation__container is-responsive wp-block-navigation\"><li class=\"wp-block-navigation-item wp-block-navigation-link\"><a class=\"wp-block-navigation-item__content\"  href=\"http://example.com/a\"><span class=\"wp-block-navigation-item__label\">A</span></a></li></ul>\n\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t</div>\n\t\t\t\t\t\t</div>\n\t\t\t\t\t</div>\n\t\t\t\t</div></nav>",
+        ""
+    ],
+    [
+        "<div data-wp-context=\"{}\" data-wp-interactive=\"core/query\" data-wp-key=\"7\" data-wp-router-region=\"query-7\" class=\"wp-block-query is-layout-flow wp-block-query-is-layout-flow\"><ul class=\"wp-block-post-template is-layout-flow wp-block-post-template-is-layout-flow\"><li data-wp-key=\"post-template-item-1\" class=\"wp-block-post post-1 post type-post status-publish format-standard hentry category-uncategorized\"><h2 class=\"wp-block-post-title\">Hello world!</h2></li></ul></div>",
+        "{\"state\":{\"core/router\":{\"url\":\"http://127.0.0.1:8082/\"}}}"
+    ],
+    [
+        "<div data-wp-interactive=\"core/file\" class=\"wp-block-file\"><object data-wp-bind--hidden=\"!state.hasPdfPreview\" hidden class=\"wp-block-file__embed\" data=\"http://127.0.0.1:8082/wp-content/uploads/doc.pdf\" type=\"application/pdf\" style=\"width:100%;height:600px\" aria-label=\"Embed of Embed of doc..\"></object><a id=\"wp-block-file--media-x\" href=\"http://127.0.0.1:8082/wp-content/uploads/doc.pdf\">doc</a><a href=\"http://127.0.0.1:8082/wp-content/uploads/doc.pdf\" class=\"wp-block-file__button wp-element-button\" download aria-describedby=\"wp-block-file--media-x\">Download</a></div>",
+        ""
+    ],
+    [
+        "<div data-wp-context=\"{ &quot;autoclose&quot;: false, &quot;accordionItems&quot;: [] }\" data-wp-interactive=\"core/accordion\" role=\"group\" class=\"wp-block-accordion is-layout-flow wp-block-accordion-is-layout-flow\"><div data-wp-class--is-open=\"state.isOpen\" data-wp-context=\"{ &quot;id&quot;: &quot;accordion-item-5&quot;, &quot;openByDefault&quot;: false }\" data-wp-init=\"callbacks.initAccordionItems\" data-wp-on-window--hashchange=\"callbacks.hashChange\" class=\"wp-block-accordion-item is-layout-flow wp-block-accordion-item-is-layout-flow\"><h3 class=\"wp-block-accordion-heading\"><button aria-controls=\"accordion-item-5-panel\" data-wp-bind--aria-expanded=\"state.isOpen\" data-wp-on--click=\"actions.toggle\" id=\"accordion-item-5\" class=\"wp-block-accordion-heading__toggle\"><span class=\"wp-block-accordion-heading__toggle-title\">Title</span><span class=\"wp-block-accordion-heading__toggle-icon\" aria-hidden=\"true\">+</span></button></h3><div aria-labelledby=\"accordion-item-5\" data-wp-bind--hidden=\"state.isHidden\" data-wp-on--beforematch=\"actions.handleBeforeMatch\" id=\"accordion-item-5-panel\" role=\"region\" class=\"wp-block-accordion-panel is-layout-flow wp-block-accordion-panel-is-layout-flow\"><p class=\"wp-block-paragraph\">Panel</p></div></div></div>",
+        "{\"state\":{\"core/accordion\":{\"isOpen\":[]}}}"
+    ]
+]

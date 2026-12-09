@@ -1,0 +1,259 @@
+{
+ "dup": [
+  "term_exists",
+  "A term with the name provided already exists with this parent.",
+  5
+ ],
+ "empty": [
+  "empty_term_name",
+  "A name is required for this term."
+ ],
+ "badtax": [
+  "invalid_taxonomy",
+  "Invalid taxonomy."
+ ],
+ "set_ids_count": 2,
+ "post_tags": [
+  "New Tag",
+  "Tag One"
+ ],
+ "post_cats": [
+  "Beta Child",
+  "Uncategorized"
+ ],
+ "the_terms": [
+  "Beta Child",
+  "Uncategorized"
+ ],
+ "children": 1,
+ "term_query": [
+  [
+   {
+    "taxonomy": "category",
+    "hide_empty": false
+   },
+   "SELECT  t.term_id\n\t\t\t FROM wp_terms AS t  INNER JOIN wp_term_taxonomy AS tt ON t.term_id = tt.term_id\n\t\t\t WHERE tt.taxonomy IN ('category')\n\t\t\t ORDER BY t.name ASC\n\t\t\t ",
+   [
+    [
+     "Alpha",
+     0,
+     0
+    ],
+    [
+     "Beta Child",
+     1,
+     5
+    ],
+    [
+     "Uncategorized",
+     1,
+     0
+    ]
+   ]
+  ],
+  [
+   {
+    "taxonomy": "category"
+   },
+   "SELECT  t.term_id\n\t\t\t FROM wp_terms AS t  INNER JOIN wp_term_taxonomy AS tt ON t.term_id = tt.term_id\n\t\t\t WHERE tt.taxonomy IN ('category')\n\t\t\t ORDER BY t.name ASC\n\t\t\t ",
+   [
+    [
+     "Alpha",
+     0,
+     0
+    ],
+    [
+     "Beta Child",
+     1,
+     5
+    ],
+    [
+     "Uncategorized",
+     1,
+     0
+    ]
+   ]
+  ],
+  [
+   {
+    "taxonomy": [
+     "category",
+     "post_tag"
+    ],
+    "hide_empty": false,
+    "orderby": "count",
+    "order": "DESC",
+    "fields": "names"
+   },
+   "SELECT  t.term_id\n\t\t\t FROM wp_terms AS t  INNER JOIN wp_term_taxonomy AS tt ON t.term_id = tt.term_id\n\t\t\t WHERE tt.taxonomy IN ('category', 'post_tag')\n\t\t\t ORDER BY tt.count DESC\n\t\t\t ",
+   [
+    "Beta Child",
+    "New Tag",
+    "Tag One",
+    "Uncategorized",
+    "Alpha"
+   ]
+  ],
+  [
+   {
+    "taxonomy": "category",
+    "hide_empty": false,
+    "search": "alp"
+   },
+   "SELECT  t.term_id\n\t\t\t FROM wp_terms AS t  INNER JOIN wp_term_taxonomy AS tt ON t.term_id = tt.term_id\n\t\t\t WHERE tt.taxonomy IN ('category') AND ((t.name LIKE '%alp%') OR (t.slug LIKE '%alp%'))\n\t\t\t ORDER BY t.name ASC\n\t\t\t ",
+   [
+    [
+     "Alpha",
+     0,
+     0
+    ]
+   ]
+  ],
+  [
+   {
+    "taxonomy": "category",
+    "hide_empty": false,
+    "name__like": "bet",
+    "fields": "id=>name"
+   },
+   "SELECT  t.term_id\n\t\t\t FROM wp_terms AS t  INNER JOIN wp_term_taxonomy AS tt ON t.term_id = tt.term_id\n\t\t\t WHERE tt.taxonomy IN ('category') AND t.name LIKE '%bet%'\n\t\t\t ORDER BY t.name ASC\n\t\t\t ",
+   [
+    "Beta Child"
+   ]
+  ],
+  [
+   {
+    "taxonomy": "category",
+    "hide_empty": false,
+    "child_of": 5
+   },
+   "SELECT  t.term_id\n\t\t\t FROM wp_terms AS t  INNER JOIN wp_term_taxonomy AS tt ON t.term_id = tt.term_id\n\t\t\t WHERE tt.taxonomy IN ('category')\n\t\t\t ORDER BY t.name ASC\n\t\t\t ",
+   [
+    [
+     "Beta Child",
+     1,
+     5
+    ]
+   ]
+  ],
+  [
+   {
+    "taxonomy": "category",
+    "hide_empty": false,
+    "parent": 0,
+    "fields": "count"
+   },
+   "SELECT  COUNT(*)\n\t\t\t FROM wp_terms AS t  INNER JOIN wp_term_taxonomy AS tt ON t.term_id = tt.term_id\n\t\t\t WHERE tt.taxonomy IN ('category') AND tt.parent = '0'\n\t\t\t \n\t\t\t ",
+   "2"
+  ],
+  [
+   {
+    "taxonomy": "post_tag",
+    "object_ids": [
+     1
+    ],
+    "orderby": "name"
+   },
+   "SELECT DISTINCT t.term_id\n\t\t\t FROM wp_terms AS t  INNER JOIN wp_term_taxonomy AS tt ON t.term_id = tt.term_id INNER JOIN wp_term_relationships AS tr ON tr.term_taxonomy_id = tt.term_taxonomy_id\n\t\t\t WHERE tt.taxonomy IN ('post_tag') AND tr.object_id IN (1)\n\t\t\t ORDER BY t.name ASC\n\t\t\t ",
+   [
+    [
+     "New Tag",
+     1,
+     0
+    ],
+    [
+     "Tag One",
+     1,
+     0
+    ]
+   ]
+  ],
+  [
+   {
+    "taxonomy": "category",
+    "hide_empty": false,
+    "slug": [
+     "alpha",
+     "uncategorized"
+    ],
+    "orderby": "slug__in"
+   },
+   "SELECT  t.term_id\n\t\t\t FROM wp_terms AS t  INNER JOIN wp_term_taxonomy AS tt ON t.term_id = tt.term_id\n\t\t\t WHERE tt.taxonomy IN ('category') AND t.slug IN ('alpha', 'uncategorized')\n\t\t\t ORDER BY FIELD( t.slug, 'alpha', 'uncategorized') ASC\n\t\t\t ",
+   [
+    [
+     "Alpha",
+     0,
+     0
+    ],
+    [
+     "Uncategorized",
+     1,
+     0
+    ]
+   ]
+  ],
+  [
+   {
+    "taxonomy": "category",
+    "hide_empty": false,
+    "meta_key": "color",
+    "meta_value": "red"
+   },
+   "SELECT DISTINCT t.term_id\n\t\t\t FROM wp_terms AS t  INNER JOIN wp_termmeta ON ( t.term_id = wp_termmeta.term_id ) INNER JOIN wp_term_taxonomy AS tt ON t.term_id = tt.term_id\n\t\t\t WHERE tt.taxonomy IN ('category') AND ( \n  ( wp_termmeta.meta_key = 'color' AND wp_termmeta.meta_value = 'red' )\n)\n\t\t\t ORDER BY t.name ASC\n\t\t\t ",
+   []
+  ],
+  [
+   {
+    "taxonomy": "category",
+    "hide_empty": false,
+    "number": 1,
+    "offset": 1,
+    "orderby": "term_id"
+   },
+   "SELECT  t.term_id\n\t\t\t FROM wp_terms AS t  INNER JOIN wp_term_taxonomy AS tt ON t.term_id = tt.term_id\n\t\t\t WHERE tt.taxonomy IN ('category')\n\t\t\t ORDER BY t.term_id ASC\n\t\t\t ",
+   [
+    [
+     "Alpha",
+     0,
+     0
+    ]
+   ]
+  ],
+  [
+   {
+    "taxonomy": "category",
+    "hide_empty": true,
+    "hierarchical": true,
+    "pad_counts": true
+   },
+   "SELECT  t.term_id\n\t\t\t FROM wp_terms AS t  INNER JOIN wp_term_taxonomy AS tt ON t.term_id = tt.term_id\n\t\t\t WHERE tt.taxonomy IN ('category')\n\t\t\t ORDER BY t.name ASC\n\t\t\t ",
+   [
+    [
+     "Alpha",
+     1,
+     0
+    ],
+    [
+     "Beta Child",
+     1,
+     5
+    ],
+    [
+     "Uncategorized",
+     1,
+     0
+    ]
+   ]
+  ]
+ ],
+ "upd_slug": "beta-renamed",
+ "cat_count_after": 1,
+ "term_by_slug": "no",
+ "term_exists": {
+  "term_id": "5",
+  "term_taxonomy_id": "5"
+ },
+ "del": true,
+ "child_parent_after_del": 0,
+ "count_terms": 2
+}

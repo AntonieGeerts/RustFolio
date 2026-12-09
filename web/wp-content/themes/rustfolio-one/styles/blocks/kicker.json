@@ -1,0 +1,24 @@
+{
+	"$schema": "https://schemas.wp.org/wp/6.7/theme.json",
+	"version": 3,
+	"slug": "kicker",
+	"title": "Kicker",
+	"blockTypes": [
+		"core/paragraph",
+		"core/heading"
+	],
+	"styles": {
+		"color": {
+			"text": "var(--rf-kicker, var(--wp--preset--color--accent-1))"
+		},
+		"css": "&::before{content:\"\";display:inline-block;width:1.4em;height:2px;margin-right:.65em;vertical-align:.3em;background:currentColor}",
+		"typography": {
+			"fontFamily": "var:preset|font-family|fira-code",
+			"fontSize": "var:preset|font-size|x-small",
+			"fontWeight": "500",
+			"letterSpacing": "0.1em",
+			"textTransform": "uppercase",
+			"lineHeight": "1.5"
+		}
+	}
+}

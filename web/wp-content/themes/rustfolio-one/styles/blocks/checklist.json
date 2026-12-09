@@ -1,0 +1,17 @@
+{
+	"$schema": "https://schemas.wp.org/wp/6.7/theme.json",
+	"version": 3,
+	"slug": "checklist",
+	"title": "Checklist",
+	"blockTypes": [
+		"core/list"
+	],
+	"styles": {
+		"spacing": {
+			"padding": {
+				"left": "0"
+			}
+		},
+		"css": "list-style:none& li{position:relative;padding-left:1.9em;margin-bottom:.45em}& li::before{content:\"\";position:absolute;left:0;top:.3em;width:1.15em;height:1.15em;border-radius:50%;background:var(--wp--preset--color--accent-1) url(\"data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath d='M4 8.5l2.6 2.5L12 5.5' fill='none' stroke='%23fff' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E\") center/70% no-repeat}"
+	}
+}

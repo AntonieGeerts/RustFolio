@@ -1,0 +1,19 @@
+; php-fpm.conf — PHP 8.3 FPM, run as the current (non-root) user.
+; Generated from bench/templates/php-fpm.conf.tmpl by scripts/setup.sh; @VARS@ are substituted.
+[global]
+pid = @RUN@/php-fpm/php-fpm.pid
+error_log = @RUN@/php-fpm/error.log
+log_level = warning
+daemonize = no
+
+[bench]
+listen = @RUN@/php-fpm/php-fpm.sock
+listen.backlog = 511
+; Production-style fixed pool: one worker per CPU, never recycled during a run.
+pm = static
+pm.max_children = @WORKERS@
+pm.max_requests = 0
+catch_workers_output = yes
+clear_env = yes
+php_admin_value[error_log] = @RUN@/php-fpm/php-errors.log
+php_admin_flag[log_errors] = on

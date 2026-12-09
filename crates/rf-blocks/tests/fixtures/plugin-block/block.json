@@ -1,0 +1,29 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "rfb/test",
+	"title": "RF Test",
+	"category": "widgets",
+	"icon": "smiley",
+	"description": "Test block.",
+	"keywords": ["one", "two"],
+	"textdomain": "rfb",
+	"attributes": {
+		"message": { "type": "string", "source": "html", "selector": "p", "default": "Hi" },
+		"count": { "type": "integer", "default": 3 }
+	},
+	"providesContext": { "rfb/count": "count" },
+	"usesContext": ["postId"],
+	"supports": { "html": false, "color": { "background": true, "text": true }, "align": ["wide"], "interactivity": true },
+	"styles": [ { "name": "default", "label": "Default", "isDefault": true }, { "name": "fancy", "label": "Fancy" } ],
+	"example": { "attributes": { "message": "Ex" } },
+	"blockHooks": { "core/post-content": "after", "rfb/test": "before", "core/group": "lastChild", "core/x": "nowhere" },
+	"editorScript": ["file:./index.js", "wp-blocks"],
+	"script": "file:./script.js",
+	"viewScript": "file:./view.js",
+	"viewScriptModule": "file:./module.js",
+	"editorStyle": "file:./editor.css",
+	"style": ["file:./style.css", "wp-block-library"],
+	"viewStyle": "file:./view.css",
+	"render": "file:./render.php"
+}

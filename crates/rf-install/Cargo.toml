@@ -1,0 +1,31 @@
+[package]
+name = "rf-install"
+version.workspace = true
+edition.workspace = true
+
+[dependencies]
+rf-core.workspace = true
+rf-schema.workspace = true
+rf-assets.workspace = true
+rf-l10n.workspace = true
+rf-auth.workspace = true
+rf-formatting.workspace = true
+rf-models.workspace = true
+mysql.workspace = true
+rand.workspace = true
+regex.workspace = true
+once_cell.workspace = true
+serde_json.workspace = true
+indexmap.workspace = true
+tracing.workspace = true
+percent-encoding.workspace = true
+ureq.workspace = true
+
+[dev-dependencies]
+tempfile.workspace = true
+rf-html.workspace = true
+rf-themejson.workspace = true
+rf-blocks.workspace = true
+
+[lints]
+workspace = true

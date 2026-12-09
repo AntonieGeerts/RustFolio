@@ -1,0 +1,131 @@
+{
+	"$schema": "https://schemas.wp.org/wp/6.7/theme.json",
+	"version": 3,
+	"title": "Crate",
+	"settings": {
+		"color": {
+			"palette": [
+				{
+					"color": "#F1F1EE",
+					"name": "Base",
+					"slug": "base"
+				},
+				{
+					"color": "#E4E4DF",
+					"name": "Base 2",
+					"slug": "base-2"
+				},
+				{
+					"color": "#111315",
+					"name": "Contrast",
+					"slug": "contrast"
+				},
+				{
+					"color": "#4A4D50",
+					"name": "Contrast 2",
+					"slug": "contrast-2"
+				},
+				{
+					"color": "#A3431A",
+					"name": "Accent 1",
+					"slug": "accent-1"
+				},
+				{
+					"color": "#7E3213",
+					"name": "Accent 2",
+					"slug": "accent-2"
+				},
+				{
+					"color": "#F08A3C",
+					"name": "Accent 3",
+					"slug": "accent-3"
+				},
+				{
+					"color": "#F6C9A6",
+					"name": "Accent 4",
+					"slug": "accent-4"
+				},
+				{
+					"color": "#1A1C1E",
+					"name": "Accent 5",
+					"slug": "accent-5"
+				},
+				{
+					"color": "#CFCFC9",
+					"name": "Accent 6",
+					"slug": "accent-6"
+				}
+			]
+		},
+		"custom": {
+			"code": {
+				"background": "#111315",
+				"text": "#F1F1EE",
+				"accent": "#F08A3C"
+			},
+			"font": {
+				"heading": "var(--wp--preset--font-family--fira-code)"
+			}
+		}
+	},
+	"styles": {
+		"elements": {
+			"heading": {
+				"typography": {
+					"fontFamily": "var:preset|font-family|fira-code",
+					"fontWeight": "600",
+					"letterSpacing": "-0.03em",
+					"lineHeight": "1.15"
+				}
+			},
+			"button": {
+				"border": {
+					"radius": "0px",
+					"color": "var:preset|color|contrast"
+				},
+				"shadow": "4px 4px 0 0 var(--wp--preset--color--contrast)",
+				"typography": {
+					"fontFamily": "var:preset|font-family|fira-code",
+					"fontWeight": "600",
+					"fontSize": "var:preset|font-size|small"
+				}
+			}
+		},
+		"blocks": {
+			"core/site-title": {
+				"typography": {
+					"fontFamily": "var:preset|font-family|fira-code",
+					"fontWeight": "700",
+					"letterSpacing": "-0.04em"
+				}
+			},
+			"core/navigation": {
+				"typography": {
+					"fontFamily": "var:preset|font-family|fira-code",
+					"fontWeight": "500"
+				}
+			},
+			"core/image": {
+				"border": {
+					"radius": "0px"
+				}
+			},
+			"core/post-featured-image": {
+				"border": {
+					"radius": "0px"
+				}
+			},
+			"core/code": {
+				"border": {
+					"radius": "0px"
+				}
+			},
+			"core/pullquote": {
+				"typography": {
+					"fontFamily": "var:preset|font-family|fira-code",
+					"fontWeight": "500"
+				}
+			}
+		}
+	}
+}

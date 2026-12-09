@@ -1,0 +1,53 @@
+{
+ "$schema": "http://json-schema.org/draft-04/schema#",
+ "title": "font-collection",
+ "type": "object",
+ "properties": {
+  "slug": {
+   "description": "Unique identifier for the font collection.",
+   "type": "string",
+   "context": [
+    "view",
+    "edit",
+    "embed"
+   ],
+   "readonly": true
+  },
+  "name": {
+   "description": "The name for the font collection.",
+   "type": "string",
+   "context": [
+    "view",
+    "edit",
+    "embed"
+   ]
+  },
+  "description": {
+   "description": "The description for the font collection.",
+   "type": "string",
+   "context": [
+    "view",
+    "edit",
+    "embed"
+   ]
+  },
+  "font_families": {
+   "description": "The font families for the font collection.",
+   "type": "array",
+   "context": [
+    "view",
+    "edit",
+    "embed"
+   ]
+  },
+  "categories": {
+   "description": "The categories for the font collection.",
+   "type": "array",
+   "context": [
+    "view",
+    "edit",
+    "embed"
+   ]
+  }
+ }
+}

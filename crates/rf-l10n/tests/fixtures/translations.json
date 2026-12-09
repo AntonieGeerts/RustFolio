@@ -1,0 +1,509 @@
+{
+    "load_rftest": true,
+    "rftest": [
+        "Ahoj",
+        "Příspěvek (podst.)",
+        "Publikovat",
+        "Příspěvek",
+        "Post",
+        "Missing",
+        "Citace &quot;tohle&quot; &amp; &lt;tamto&gt; &#039;x&#039;",
+        "Citace &quot;tohle&quot; &amp; &lt;tamto&gt; &#039;x&#039;",
+        "Už &amp; escapováno &amp;apos;",
+        "Publikovat",
+        "Příspěvek (podst.)"
+    ],
+    "rftest_n": [
+        [
+            "%s souborů",
+            "%s položek",
+            "Jen jednotné",
+            "%s missings"
+        ],
+        [
+            "%s soubor",
+            "%s položka",
+            "Jen jednotné",
+            "%s missing"
+        ],
+        [
+            "%s soubory",
+            "%s položky",
+            "Jen jednotné",
+            "%s missings"
+        ],
+        [
+            "%s soubory",
+            "%s položky",
+            "Jen jednotné",
+            "%s missings"
+        ],
+        [
+            "%s soubory",
+            "%s položky",
+            "Jen jednotné",
+            "%s missings"
+        ],
+        [
+            "%s souborů",
+            "%s položek",
+            "Jen jednotné",
+            "%s missings"
+        ],
+        [
+            "%s souborů",
+            "%s položek",
+            "Jen jednotné",
+            "%s missings"
+        ],
+        [
+            "%s souborů",
+            "%s položek",
+            "Jen jednotné",
+            "%s missings"
+        ],
+        [
+            "%s souborů",
+            "%s položek",
+            "Jen jednotné",
+            "%s missings"
+        ]
+    ],
+    "rftest_misc": [
+        true,
+        true,
+        false,
+        "%s soubory",
+        "%s položky",
+        "%s souborů"
+    ],
+    "rftest_headers": {
+        "Project-Id-Version": "RF Test Plugin 1.0",
+        "Po-Revision-Date": "2024-01-02 03:04:05+0000",
+        "X-Generator": "Hand",
+        "Language": "cs_CZ",
+        "Plural-Forms": "nplurals=3; plural=(n==1) ? 0 : (n>=2 && n<=4) ? 1 : 2;"
+    },
+    "rftest_entries": [
+        [
+            null,
+            "Hello",
+            [
+                "Ahoj"
+            ],
+            false
+        ],
+        [
+            null,
+            "Hello, %s!",
+            [
+                "Ahoj, %s!"
+            ],
+            false
+        ],
+        [
+            null,
+            "Post",
+            [
+                "Příspěvek"
+            ],
+            false
+        ],
+        [
+            "noun",
+            "Post",
+            [
+                "Příspěvek (podst.)"
+            ],
+            false
+        ],
+        [
+            "verb",
+            "Post",
+            [
+                "Publikovat"
+            ],
+            false
+        ],
+        [
+            null,
+            "%s file",
+            [
+                "%s soubor",
+                "%s soubory",
+                "%s souborů"
+            ],
+            true
+        ],
+        [
+            "context",
+            "%s item",
+            [
+                "%s položka",
+                "%s položky",
+                "%s položek"
+            ],
+            true
+        ],
+        [
+            null,
+            "Quote \"this\" & <that>",
+            [
+                "Citace \"tohle\" & <tamto> 'x'"
+            ],
+            false
+        ],
+        [
+            null,
+            "Already &amp; escaped",
+            [
+                "Už &amp; escapováno &apos;"
+            ],
+            false
+        ],
+        [
+            null,
+            "Only singular",
+            [
+                "Jen jednotné"
+            ],
+            false
+        ]
+    ],
+    "unload": [
+        true,
+        "Hello",
+        false,
+        false,
+        true,
+        "Ahoj"
+    ],
+    "load_rfmo": true,
+    "rfmo_n": [
+        "%s commentaire",
+        "%s commentaire",
+        "%s commentaires",
+        "%s commentaires"
+    ],
+    "rfmo": [
+        "Bonjour",
+        "Enregistrer",
+        "Hello",
+        {
+            "Project-Id-Version": "RF MO",
+            "Language": "fr_FR",
+            "Plural-Forms": "nplurals=2; plural=n > 1;"
+        }
+    ],
+    "load_bad": [
+        false,
+        false
+    ],
+    "available": [
+        "ar",
+        "pl_PL"
+    ],
+    "load_pl": true,
+    "pl_locale": [
+        [
+            "niedziela",
+            "poniedziałek",
+            "wtorek",
+            "środa",
+            "czwartek",
+            "piątek",
+            "sobota"
+        ],
+        {
+            "niedziela": "S",
+            "poniedziałek": "M",
+            "wtorek": "T",
+            "środa": "W",
+            "czwartek": "T",
+            "piątek": "F",
+            "sobota": "S"
+        },
+        {
+            "niedziela": "niedz.",
+            "poniedziałek": "pon.",
+            "wtorek": "wt.",
+            "środa": "śr.",
+            "czwartek": "czw.",
+            "piątek": "pt.",
+            "sobota": "sob."
+        },
+        {
+            "01": "styczeń",
+            "02": "luty",
+            "03": "marzec",
+            "04": "kwiecień",
+            "05": "maj",
+            "06": "czerwiec",
+            "07": "lipiec",
+            "08": "sierpień",
+            "09": "wrzesień",
+            "10": "październik",
+            "11": "listopad",
+            "12": "grudzień"
+        },
+        {
+            "01": "stycznia",
+            "02": "lutego",
+            "03": "marca",
+            "04": "kwietnia",
+            "05": "maja",
+            "06": "czerwca",
+            "07": "lipca",
+            "08": "sierpnia",
+            "09": "września",
+            "10": "października",
+            "11": "listopada",
+            "12": "grudnia"
+        },
+        {
+            "styczeń": "sty",
+            "luty": "lut",
+            "marzec": "mar",
+            "kwiecień": "kwi",
+            "maj": "maj",
+            "czerwiec": "cze",
+            "lipiec": "lip",
+            "sierpień": "sie",
+            "wrzesień": "wrz",
+            "październik": "paź",
+            "listopad": "lis",
+            "grudzień": "gru"
+        },
+        {
+            "am": "am",
+            "pm": "pm",
+            "AM": "AM",
+            "PM": "PM"
+        },
+        {
+            "thousands_sep": "&nbsp;",
+            "decimal_point": ","
+        },
+        "ltr",
+        ", ",
+        "words"
+    ],
+    "pl_dates": [
+        [
+            "j F Y",
+            1700000000,
+            "14 listopada 2023"
+        ],
+        [
+            "F j, Y",
+            1700000000,
+            "14 listopada, 2023"
+        ],
+        [
+            "l, j F Y",
+            1700000000,
+            "wtorek, 14 listopada 2023"
+        ],
+        [
+            "D M",
+            1700000000,
+            "wt. lis"
+        ],
+        [
+            "F Y",
+            1700000000,
+            "listopad 2023"
+        ],
+        [
+            "j F",
+            1700000000,
+            "14 listopada"
+        ],
+        [
+            "F jS",
+            1700000000,
+            "14 listopada"
+        ],
+        [
+            "d.m.Y H:i",
+            1700000000,
+            "14.11.2023 23:13"
+        ],
+        [
+            "\\F F",
+            1700000000,
+            "F listopad"
+        ],
+        [
+            "j. F Y",
+            1700000000,
+            "14. listopada 2023"
+        ],
+        [
+            "F 5th",
+            1700000000,
+            "listopad 53011"
+        ],
+        [
+            "r",
+            1700000000,
+            "wt., 14 lis 2023 23:13:20 +0100"
+        ],
+        [
+            "j F Y",
+            1709251199,
+            "1 marca 2024"
+        ],
+        [
+            "F j, Y",
+            1709251199,
+            "1 marca, 2024"
+        ],
+        [
+            "l, j F Y",
+            1709251199,
+            "piątek, 1 marca 2024"
+        ],
+        [
+            "D M",
+            1709251199,
+            "pt. mar"
+        ],
+        [
+            "F Y",
+            1709251199,
+            "marzec 2024"
+        ],
+        [
+            "j F",
+            1709251199,
+            "1 marca"
+        ],
+        [
+            "F jS",
+            1709251199,
+            "1 marca"
+        ],
+        [
+            "d.m.Y H:i",
+            1709251199,
+            "01.03.2024 00:59"
+        ],
+        [
+            "\\F F",
+            1709251199,
+            "F marzec"
+        ],
+        [
+            "j. F Y",
+            1709251199,
+            "1. marca 2024"
+        ],
+        [
+            "F 5th",
+            1709251199,
+            "marzec 53112"
+        ],
+        [
+            "r",
+            1709251199,
+            "pt., 01 mar 2024 00:59:59 +0100"
+        ],
+        [
+            "j F Y",
+            1688169600,
+            "1 lipca 2023"
+        ],
+        [
+            "F j, Y",
+            1688169600,
+            "1 lipca, 2023"
+        ],
+        [
+            "l, j F Y",
+            1688169600,
+            "sobota, 1 lipca 2023"
+        ],
+        [
+            "D M",
+            1688169600,
+            "sob. lip"
+        ],
+        [
+            "F Y",
+            1688169600,
+            "lipiec 2023"
+        ],
+        [
+            "j F",
+            1688169600,
+            "1 lipca"
+        ],
+        [
+            "F jS",
+            1688169600,
+            "1 lipca"
+        ],
+        [
+            "d.m.Y H:i",
+            1688169600,
+            "01.07.2023 02:00"
+        ],
+        [
+            "\\F F",
+            1688169600,
+            "F lipiec"
+        ],
+        [
+            "j. F Y",
+            1688169600,
+            "1. lipca 2023"
+        ],
+        [
+            "F 5th",
+            1688169600,
+            "lipiec 53102"
+        ],
+        [
+            "r",
+            1688169600,
+            "sob., 01 lip 2023 02:00:00 +0200"
+        ]
+    ],
+    "pl_dates_nofmt": [
+        "14 listopada 2023",
+        "14 listopada",
+        "listopad 2023"
+    ],
+    "pl_numbers": [
+        "1&nbsp;234&nbsp;567,89",
+        "1,5 KB",
+        "5 MB",
+        "3 minuty",
+        "22 minuty",
+        "5 godzin",
+        "1 sekunda",
+        "2 dni",
+        "1 godzina, 2 minuty, 3 sekundy",
+        ", ",
+        "words",
+        false
+    ],
+    "load_ar": true,
+    "ar": [
+        true,
+        "، ",
+        "1,234.5"
+    ],
+    "ar_n": [
+        "0 %s",
+        "1 %s",
+        "2 %s",
+        "3 %s",
+        "3 %s",
+        "4 %s",
+        "4 %s",
+        "5 %s",
+        "5 %s"
+    ]
+}

@@ -1,0 +1,154 @@
+# endpoints.toml — what the benchmark measures.
+#
+# Every endpoint is requested once on both sides before timing (correctness gate):
+#   * the HTTP status must be equal on both sides, otherwise the endpoint is excluded ("status-mismatch");
+#   * if RustFolio answers with its placeholder (body contains `placeholder_marker`), the endpoint is
+#     skipped as "not-implemented" — this is how the front-end pages below switch themselves on once the
+#     wave-3 front controller lands, without editing this file;
+#   * body sizes are logged; a size difference above `size_tolerance` (fraction) is flagged in SUMMARY.md.
+#
+# Fields:
+#   name          unique id (used in file names)
+#   group         static | auth | rest | xmlrpc | admin | misc | frontend
+#   method        GET (default) | POST
+#   path          request path + query. Placeholders filled from .run/fixtures.json (written by setup.sh):
+#                 {post_id} {post_path} {page_path} {cat_path} {tag_path} {author_path} {year} {search}
+#   body          request body (POST)            content_type   Content-Type of the body
+#   auth          true = send the admin's auth cookies (logged in once per side via wp-login.php)
+#   enabled       false = never run (documented, but excluded)
+#   note          free text, copied into the report
+
+placeholder_marker = "no front controller registered yet"
+size_tolerance = 0.05
+
+# --- baseline: a static file (Apache sendfile vs RustFolio's static handler) ---------------------------
+[[endpoint]]
+name = "static-css"
+group = "static"
+path = "/wp-includes/css/dashicons.min.css"
+note = "static file, no PHP / no WordPress bootstrap"
+
+# --- login screen ------------------------------------------------------------------------------------
+[[endpoint]]
+name = "login-page"
+group = "auth"
+path = "/wp-login.php"
+
+# --- REST API --------------------------------------------------------------------------------------------
+[[endpoint]]
+name = "rest-posts"
+group = "rest"
+path = "/?rest_route=/wp/v2/posts"
+note = "10 latest posts, embedded content rendered (do_blocks, wpautop, ...)"
+
+[[endpoint]]
+name = "rest-posts-pretty"
+group = "rest"
+path = "/wp-json/wp/v2/posts"
+note = "same as rest-posts through the /wp-json/ rewrite (Apache: .htaccess -> index.php)"
+
+[[endpoint]]
+name = "rest-post-single"
+group = "rest"
+path = "/?rest_route=/wp/v2/posts/{post_id}"
+
+[[endpoint]]
+name = "rest-categories"
+group = "rest"
+path = "/?rest_route=/wp/v2/categories"
+
+[[endpoint]]
+name = "rest-index"
+group = "rest"
+path = "/wp-json/"
+note = "REST index: every route's schema (large JSON)"
+
+# --- XML-RPC -------------------------------------------------------------------------------------------
+[[endpoint]]
+name = "xmlrpc-listmethods"
+group = "xmlrpc"
+method = "POST"
+path = "/xmlrpc.php"
+content_type = "text/xml"
+body = "<?xml version=\"1.0\"?><methodCall><methodName>system.listMethods</methodName><params></params></methodCall>"
+
+# --- wp-admin (logged in as admin) -------------------------------------------------------------------------
+[[endpoint]]
+name = "admin-dashboard"
+group = "admin"
+path = "/wp-admin/"
+auth = true
+
+[[endpoint]]
+name = "admin-options-general"
+group = "admin"
+path = "/wp-admin/options-general.php"
+auth = true
+
+# --- misc ---------------------------------------------------------------------------------------------------
+[[endpoint]]
+name = "robots-query"
+group = "misc"
+path = "/?robots=1"
+
+[[endpoint]]
+name = "robots-txt"
+group = "misc"
+path = "/robots.txt"
+note = "Apache: no such file -> .htaccess -> index.php"
+
+# --- front end (auto-skipped while RustFolio returns its placeholder; wave 3) ----------------------------------
+[[endpoint]]
+name = "front-home"
+group = "frontend"
+path = "/"
+
+[[endpoint]]
+name = "front-single-post"
+group = "frontend"
+path = "{post_path}"
+
+[[endpoint]]
+name = "front-page"
+group = "frontend"
+path = "{page_path}"
+
+[[endpoint]]
+name = "front-category"
+group = "frontend"
+path = "{cat_path}"
+
+[[endpoint]]
+name = "front-tag"
+group = "frontend"
+path = "{tag_path}"
+
+[[endpoint]]
+name = "front-author"
+group = "frontend"
+path = "{author_path}"
+
+[[endpoint]]
+name = "front-year-archive"
+group = "frontend"
+path = "/{year}/"
+
+[[endpoint]]
+name = "front-search"
+group = "frontend"
+path = "/?s={search}"
+
+[[endpoint]]
+name = "front-feed"
+group = "frontend"
+path = "/feed/"
+
+[[endpoint]]
+name = "front-comments-feed"
+group = "frontend"
+path = "/comments/feed/"
+
+[[endpoint]]
+name = "front-sitemap"
+group = "frontend"
+path = "/wp-sitemap.xml"

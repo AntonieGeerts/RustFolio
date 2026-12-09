@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="470" viewBox="0 0 860 470" font-family="Helvetica, Arial, sans-serif" font-size="12">
+<rect width="860" height="470" fill="#ffffff"/>
+<text x="190" y="22" font-size="15" font-weight="bold" fill="#222">Median latency at concurrency 1 (ms, lower is better)</text>
+<rect x="190" y="32" width="12" height="12" fill="#4f6bed"/><text x="208" y="42" fill="#333">PHP WordPress</text>
+<rect x="320" y="32" width="12" height="12" fill="#d9622b"/><text x="338" y="42" fill="#333">RustFolio</text>
+<text x="182" y="72" text-anchor="end" fill="#222">login-page</text>
+<rect x="190" y="56" width="64.3" height="12" fill="#4f6bed"/>
+<text x="258.3" y="66" fill="#333">14.1 ms</text>
+<rect x="190" y="70" width="30.7" height="12" fill="#d9622b"/>
+<text x="224.7" y="80" fill="#333">6.7 ms</text>
+<text x="182" y="106" text-anchor="end" fill="#222">rest-posts</text>
+<rect x="190" y="90" width="274.1" height="12" fill="#4f6bed"/>
+<text x="468.1" y="100" fill="#333">60.3 ms</text>
+<rect x="190" y="104" width="319.0" height="12" fill="#d9622b"/>
+<text x="513.0" y="114" fill="#333">70.2 ms</text>
+<text x="182" y="140" text-anchor="end" fill="#222">rest-posts-pretty</text>
+<rect x="190" y="124" width="220.3" height="12" fill="#4f6bed"/>
+<text x="414.3" y="134" fill="#333">48.4 ms</text>
+<rect x="190" y="138" width="304.5" height="12" fill="#d9622b"/>
+<text x="498.5" y="148" fill="#333">66.9 ms</text>
+<text x="182" y="174" text-anchor="end" fill="#222">rest-post-single</text>
+<rect x="190" y="158" width="106.8" height="12" fill="#4f6bed"/>
+<text x="300.8" y="168" fill="#333">23.5 ms</text>
+<rect x="190" y="172" width="112.0" height="12" fill="#d9622b"/>
+<text x="306.0" y="182" fill="#333">24.6 ms</text>
+<text x="182" y="208" text-anchor="end" fill="#222">rest-categories</text>
+<rect x="190" y="192" width="94.2" height="12" fill="#4f6bed"/>
+<text x="288.2" y="202" fill="#333">20.7 ms</text>
+<rect x="190" y="206" width="101.8" height="12" fill="#d9622b"/>
+<text x="295.8" y="216" fill="#333">22.4 ms</text>
+<text x="182" y="242" text-anchor="end" fill="#222">rest-index</text>
+<rect x="190" y="226" width="76.5" height="12" fill="#4f6bed"/>
+<text x="270.5" y="236" fill="#333">16.8 ms</text>
+<rect x="190" y="240" width="87.0" height="12" fill="#d9622b"/>
+<text x="281.0" y="250" fill="#333">19.1 ms</text>
+<text x="182" y="276" text-anchor="end" fill="#222">xmlrpc-listmethods</text>
+<rect x="190" y="260" width="52.4" height="12" fill="#4f6bed"/>
+<text x="246.4" y="270" fill="#333">11.5 ms</text>
+<rect x="190" y="274" width="27.8" height="12" fill="#d9622b"/>
+<text x="221.8" y="284" fill="#333">6.1 ms</text>
+<text x="182" y="310" text-anchor="end" fill="#222">admin-dashboard</text>
+<rect x="190" y="294" width="250.9" height="12" fill="#4f6bed"/>
+<text x="444.9" y="304" fill="#333">55.2 ms</text>
+<rect x="190" y="308" width="277.3" height="12" fill="#d9622b"/>
+<text x="471.3" y="318" fill="#333">61.0 ms</text>
+<text x="182" y="344" text-anchor="end" fill="#222">admin-options-general</text>
+<rect x="190" y="328" width="206.9" height="12" fill="#4f6bed"/>
+<text x="400.9" y="338" fill="#333">45.5 ms</text>
+<rect x="190" y="342" width="580.0" height="12" fill="#d9622b"/>
+<text x="774.0" y="352" fill="#333">127.5 ms</text>
+<text x="182" y="378" text-anchor="end" fill="#222">robots-query</text>
+<rect x="190" y="362" width="69.8" height="12" fill="#4f6bed"/>
+<text x="263.8" y="372" fill="#333">15.4 ms</text>
+<rect x="190" y="376" width="45.6" height="12" fill="#d9622b"/>
+<text x="239.6" y="386" fill="#333">10.0 ms</text>
+<text x="182" y="412" text-anchor="end" fill="#222">robots-txt</text>
+<rect x="190" y="396" width="68.9" height="12" fill="#4f6bed"/>
+<text x="262.9" y="406" fill="#333">15.1 ms</text>
+<rect x="190" y="410" width="46.2" height="12" fill="#d9622b"/>
+<text x="240.2" y="420" fill="#333">10.2 ms</text>
+<line x1="190" y1="52" x2="190" y2="440" stroke="#999"/>
+</svg>

@@ -1,0 +1,19 @@
+[package]
+name = "rf-l10n"
+version.workspace = true
+edition.workspace = true
+
+[dependencies]
+rf-core.workspace = true
+serde.workspace = true
+serde_json.workspace = true
+indexmap.workspace = true
+regex.workspace = true
+once_cell.workspace = true
+tracing.workspace = true
+chrono.workspace = true
+chrono-tz.workspace = true
+parking_lot.workspace = true
+
+[lints]
+workspace = true

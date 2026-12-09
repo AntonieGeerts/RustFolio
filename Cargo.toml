@@ -1,0 +1,103 @@
+[workspace]
+resolver = "3"
+members = ["crates/*"]
+
+[workspace.package]
+# RustFolio's own version (rf_core::RUSTFOLIO_VERSION). The WordPress compatibility version
+# (rf_core::WP_VERSION, $wp_version, db_version, asset ?ver=) stays 7.1.5.
+version = "0.0.1"
+edition = "2024"
+
+[workspace.lints.rust]
+unsafe_code = "forbid"
+
+[workspace.lints.cargo]
+unused_workspace_dependencies = "allow"
+
+[workspace.dependencies]
+rf-core = { path = "crates/rf-core" }
+rf-formatting = { path = "crates/rf-formatting" }
+rf-l10n = { path = "crates/rf-l10n" }
+rf-models = { path = "crates/rf-models" }
+rf-auth = { path = "crates/rf-auth" }
+rf-schema = { path = "crates/rf-schema" }
+rf-html = { path = "crates/rf-html" }
+rf-blocks = { path = "crates/rf-blocks" }
+rf-themejson = { path = "crates/rf-themejson" }
+rf-assets = { path = "crates/rf-assets" }
+rf-query = { path = "crates/rf-query" }
+rf-theme = { path = "crates/rf-theme" }
+rf-rest = { path = "crates/rf-rest" }
+rf-admin = { path = "crates/rf-admin" }
+rf-frontend = { path = "crates/rf-frontend" }
+rf-media = { path = "crates/rf-media" }
+rf-rewrite = { path = "crates/rf-rewrite" }
+rf-supports = { path = "crates/rf-supports" }
+rf-login = { path = "crates/rf-login" }
+rf-xmlrpc = { path = "crates/rf-xmlrpc" }
+rf-install = { path = "crates/rf-install" }
+rf-blocklib-site = { path = "crates/rf-blocklib-site" }
+rf-blocklib-query = { path = "crates/rf-blocklib-query" }
+rf-blocklib-content = { path = "crates/rf-blocklib-content" }
+rf-feeds = { path = "crates/rf-feeds" }
+rf-rest-site = { path = "crates/rf-rest-site" }
+rf-admin-content = { path = "crates/rf-admin-content" }
+rf-admin-site = { path = "crates/rf-admin-site" }
+rf-widgets = { path = "crates/rf-widgets" }
+
+mysql = { version = "28", default-features = false, features = ["minimal-rust", "rustls-tls-ring"] }
+serde = { version = "1", features = ["derive"] }
+serde_json = { version = "1", features = ["preserve_order"] }
+indexmap = { version = "2", features = ["serde"] }
+regex = "1"
+fancy-regex = "0.16"
+once_cell = "1"
+parking_lot = "0.12"
+md-5 = "0.10"
+md5 = "0.7"
+sha1 = "0.10"
+sha2 = "0.10"
+hmac = "0.12"
+rand = "0.8"
+base64 = "0.22"
+chrono = "0.4"
+chrono-tz = "0.10"
+percent-encoding = "2"
+url = "2"
+tokio = { version = "1", features = ["full"] }
+axum = { version = "0.8", features = ["multipart"] }
+tower-http = { version = "0.6", features = ["fs", "compression-gzip"] }
+tracing = "0.1"
+tracing-subscriber = { version = "0.3", features = ["env-filter"] }
+thiserror = "2"
+anyhow = "1"
+image = "0.25"
+bcrypt = "0.17"
+mime_guess = "2"
+lettre = { version = "0.11", default-features = false, features = ["builder", "smtp-transport", "sendmail-transport", "rustls-tls", "hostname"] }
+quick-xml = "0.41"
+hex = "0.4"
+unicode-normalization = "0.1"
+crc32fast = "1"
+flate2 = "1"
+tempfile = "3"
+urlencoding = "2"
+blake2 = "0.10"
+aho-corasick = "1"
+unicode-segmentation = "1"
+subtle = "2"
+ureq = { version = "3", default-features = false, features = ["rustls", "gzip"] }
+kamadak-exif = "0.6"
+similar = "2"
+rustls = { version = "0.23", default-features = false, features = ["ring", "std", "tls12"] }
+webpki-roots = "1"
+encoding_rs = "0.8"
+
+[profile.release]
+lto = "thin"
+codegen-units = 1
+
+[profile.dev]
+debug = 1
+[profile.dev.package."*"]
+opt-level = 2

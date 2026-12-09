@@ -1,0 +1,154 @@
+{
+ "path": "/wp-login.php",
+ "runs": {
+  "php": [
+   {
+    "rep": 0,
+    "first_200_ms": 424.4,
+    "listening_ms": 137.0,
+    "first_response": {
+     "status": 200,
+     "ms": 287.4
+    },
+    "second_request_ms": 19.74,
+    "idle_rss_mib": 239.3,
+    "idle_pss_mib": 60.1,
+    "processes": 18
+   },
+   {
+    "rep": 1,
+    "first_200_ms": 423.2,
+    "listening_ms": 136.7,
+    "first_response": {
+     "status": 200,
+     "ms": 286.5
+    },
+    "second_request_ms": 19.2,
+    "idle_rss_mib": 238.8,
+    "idle_pss_mib": 60.1,
+    "processes": 18
+   },
+   {
+    "rep": 2,
+    "first_200_ms": 429.2,
+    "listening_ms": 139.0,
+    "first_response": {
+     "status": 200,
+     "ms": 290.2
+    },
+    "second_request_ms": 20.49,
+    "idle_rss_mib": 239.8,
+    "idle_pss_mib": 60.2,
+    "processes": 18
+   },
+   {
+    "rep": 3,
+    "first_200_ms": 467.4,
+    "listening_ms": 177.6,
+    "first_response": {
+     "status": 200,
+     "ms": 289.9
+    },
+    "second_request_ms": 20.28,
+    "idle_rss_mib": 239.6,
+    "idle_pss_mib": 60.0,
+    "processes": 18
+   },
+   {
+    "rep": 4,
+    "first_200_ms": 419.9,
+    "listening_ms": 136.4,
+    "first_response": {
+     "status": 200,
+     "ms": 283.5
+    },
+    "second_request_ms": 19.55,
+    "idle_rss_mib": 239.9,
+    "idle_pss_mib": 60.0,
+    "processes": 18
+   }
+  ],
+  "rs": [
+   {
+    "rep": 0,
+    "first_200_ms": 74.4,
+    "listening_ms": 63.9,
+    "first_response": {
+     "status": 200,
+     "ms": 10.5
+    },
+    "second_request_ms": 7.24,
+    "idle_rss_mib": 38.4,
+    "idle_pss_mib": 36.1,
+    "processes": 1
+   },
+   {
+    "rep": 1,
+    "first_200_ms": 73.8,
+    "listening_ms": 63.6,
+    "first_response": {
+     "status": 200,
+     "ms": 10.2
+    },
+    "second_request_ms": 7.43,
+    "idle_rss_mib": 38.4,
+    "idle_pss_mib": 36.2,
+    "processes": 1
+   },
+   {
+    "rep": 2,
+    "first_200_ms": 73.4,
+    "listening_ms": 63.1,
+    "first_response": {
+     "status": 200,
+     "ms": 10.3
+    },
+    "second_request_ms": 7.23,
+    "idle_rss_mib": 38.8,
+    "idle_pss_mib": 36.5,
+    "processes": 1
+   },
+   {
+    "rep": 3,
+    "first_200_ms": 77.1,
+    "listening_ms": 66.2,
+    "first_response": {
+     "status": 200,
+     "ms": 10.9
+    },
+    "second_request_ms": 7.4,
+    "idle_rss_mib": 38.0,
+    "idle_pss_mib": 35.7,
+    "processes": 1
+   },
+   {
+    "rep": 4,
+    "first_200_ms": 90.6,
+    "listening_ms": 78.9,
+    "first_response": {
+     "status": 200,
+     "ms": 11.7
+    },
+    "second_request_ms": 8.28,
+    "idle_rss_mib": 38.3,
+    "idle_pss_mib": 36.0,
+    "processes": 1
+   }
+  ]
+ },
+ "median": {
+  "php": {
+   "first_200_ms": 424.4,
+   "second_request_ms": 19.74,
+   "idle_rss_mib": 239.6,
+   "idle_pss_mib": 60.1
+  },
+  "rs": {
+   "first_200_ms": 74.4,
+   "second_request_ms": 7.4,
+   "idle_rss_mib": 38.4,
+   "idle_pss_mib": 36.1
+  }
+ },
+ "note": "re-measured on 2026-12-09T00:07:42+0800 with `bench.py --coldstart-into` (load average 3.22); the values measured during the run are kept in results.json as coldstart_superseded"
+}

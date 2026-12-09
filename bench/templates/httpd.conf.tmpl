@@ -1,0 +1,79 @@
+# httpd.conf — Apache 2.4 (mpm_event) in front of php-fpm, run as the current (non-root) user.
+# Generated from bench/templates/httpd.conf.tmpl by scripts/setup.sh; @VARS@ are substituted.
+ServerRoot "/etc/apache2"
+ServerName 127.0.0.1
+Listen 127.0.0.1:@PORT@
+PidFile "@RUN@/apache/httpd.pid"
+DefaultRuntimeDir "@RUN@/apache"
+Mutex file:@RUN@/apache default
+ErrorLog "@RUN@/apache/error.log"
+LogLevel warn
+
+LoadModule mpm_event_module /usr/lib/apache2/modules/mod_mpm_event.so
+LoadModule authz_core_module /usr/lib/apache2/modules/mod_authz_core.so
+LoadModule dir_module /usr/lib/apache2/modules/mod_dir.so
+LoadModule mime_module /usr/lib/apache2/modules/mod_mime.so
+LoadModule rewrite_module /usr/lib/apache2/modules/mod_rewrite.so
+LoadModule proxy_module /usr/lib/apache2/modules/mod_proxy.so
+LoadModule proxy_fcgi_module /usr/lib/apache2/modules/mod_proxy_fcgi.so
+LoadModule setenvif_module /usr/lib/apache2/modules/mod_setenvif.so
+
+# Ubuntu defaults for mpm_event, sized so Apache is never the limit at 64 concurrent connections.
+StartServers 2
+MinSpareThreads 25
+MaxSpareThreads 75
+ThreadLimit 64
+ThreadsPerChild 25
+MaxRequestWorkers 150
+MaxConnectionsPerChild 0
+
+Timeout 300
+KeepAlive On
+MaxKeepAliveRequests 0
+KeepAliveTimeout 5
+HostnameLookups Off
+ServerTokens Prod
+ServerSignature Off
+TraceEnable Off
+EnableSendfile On
+
+TypesConfig /etc/mime.types
+AddDefaultCharset Off
+
+LogFormat "%h %l %u %t \"%r\" %>s %O \"%{Referer}i\" \"%{User-Agent}i\" %D" bench
+@ACCESS_LOG@
+
+# Authorization header for REST/XML-RPC application passwords (as in Ubuntu's php8.3-fpm.conf).
+SetEnvIf Authorization "(.*)" HTTP_AUTHORIZATION=$1
+
+DocumentRoot "@DOCROOT@"
+<Directory />
+	AllowOverride None
+	Require all denied
+</Directory>
+<Directory "@DOCROOT@">
+	Options FollowSymLinks
+	# WordPress' own .htaccess (permalink rewrite rules) is honoured, as on a typical host.
+	AllowOverride All
+	Require all granted
+</Directory>
+<FilesMatch "^\.ht">
+	Require all denied
+</FilesMatch>
+DirectoryIndex index.php index.html
+
+# php-fpm via mod_proxy_fcgi (as Ubuntu's conf-available/php8.3-fpm.conf), but with an explicitly
+# defined proxy worker. IMPORTANT: Ubuntu's stock form (only `SetHandler "proxy:unix:...|fcgi://localhost"`,
+# no <Proxy> block) uses an implicit worker and measured ~10 ms of extra, serialized latency per PHP
+# request on this machine (a hello-world script capped at ~100 req/s at any concurrency); with the explicit
+# worker below the same script does 2,000 req/s at c=1. Connection reuse (enablereuse=on) is left off: with
+# a fixed php-fpm pool, kept-alive FastCGI connections can pin workers to idle Apache threads.
+<Proxy "unix:@RUN@/php-fpm/php-fpm.sock|fcgi://php-fpm">
+	ProxySet connectiontimeout=5 timeout=300
+</Proxy>
+<FilesMatch ".+\.ph(?:ar|p|tml)$">
+	SetHandler "proxy:unix:@RUN@/php-fpm/php-fpm.sock|fcgi://php-fpm"
+</FilesMatch>
+<FilesMatch ".+\.phps$">
+	Require all denied
+</FilesMatch>

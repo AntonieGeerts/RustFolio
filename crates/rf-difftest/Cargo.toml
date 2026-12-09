@@ -1,0 +1,30 @@
+[package]
+name = "rf-difftest"
+version.workspace = true
+edition.workspace = true
+description = "Differential-testing harness: compares RustFolio with PHP WordPress page by page"
+
+[lib]
+path = "src/lib.rs"
+
+[[bin]]
+name = "rf-difftest"
+path = "src/main.rs"
+
+[dependencies]
+ureq.workspace = true
+regex.workspace = true
+serde.workspace = true
+serde_json.workspace = true
+chrono.workspace = true
+mysql.workspace = true
+similar.workspace = true
+md-5.workspace = true
+once_cell.workspace = true
+percent-encoding.workspace = true
+
+[lints]
+workspace = true
+
+[dev-dependencies]
+tempfile.workspace = true

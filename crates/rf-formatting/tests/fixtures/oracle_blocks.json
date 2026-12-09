@@ -1,0 +1,3912 @@
+[
+    [
+        "wp_kses_post",
+        [
+            "<!-- wp:template-part {\"tagName\":\"div\"} /-->"
+        ],
+        "<!-- wp:template-part {\"tagName\":\"div\"} /-->"
+    ],
+    [
+        "wp_kses_data",
+        [
+            "<!-- wp:template-part {\"tagName\":\"div\"} /-->"
+        ],
+        "<!-- wp:template-part {\"tagName\":\"\"} /-->"
+    ],
+    [
+        "wp_kses",
+        [
+            "<!-- wp:template-part {\"tagName\":\"div\"} /-->",
+            "strip"
+        ],
+        "<!-- wp:template-part {\"tagName\":\"\"} /-->"
+    ],
+    [
+        "wp_kses",
+        [
+            "<!-- wp:template-part {\"tagName\":\"div\"} /-->",
+            "entities"
+        ],
+        "<!-- wp:template-part {\"tagName\":\"\"} /-->"
+    ],
+    [
+        "wp_kses",
+        [
+            "<!-- wp:template-part {\"tagName\":\"div\"} /-->",
+            "user_description"
+        ],
+        "<!-- wp:template-part {\"tagName\":\"\"} /-->"
+    ],
+    [
+        "wp_kses_post",
+        [
+            "<!-- wp:template-part {\"tagName\":\"DIV\"} /-->"
+        ],
+        "<!-- wp:template-part {\"tagName\":\"\"} /-->"
+    ],
+    [
+        "wp_kses_data",
+        [
+            "<!-- wp:template-part {\"tagName\":\"DIV\"} /-->"
+        ],
+        "<!-- wp:template-part {\"tagName\":\"\"} /-->"
+    ],
+    [
+        "wp_kses",
+        [
+            "<!-- wp:template-part {\"tagName\":\"DIV\"} /-->",
+            "strip"
+        ],
+        "<!-- wp:template-part {\"tagName\":\"\"} /-->"
+    ],
+    [
+        "wp_kses",
+        [
+            "<!-- wp:template-part {\"tagName\":\"DIV\"} /-->",
+            "entities"
+        ],
+        "<!-- wp:template-part {\"tagName\":\"\"} /-->"
+    ],
+    [
+        "wp_kses",
+        [
+            "<!-- wp:template-part {\"tagName\":\"DIV\"} /-->",
+            "user_description"
+        ],
+        "<!-- wp:template-part {\"tagName\":\"\"} /-->"
+    ],
+    [
+        "wp_kses_post",
+        [
+            "<!-- wp:template-part {\"tagName\":1} /-->"
+        ],
+        "<!-- wp:template-part {\"tagName\":\"\"} /-->"
+    ],
+    [
+        "wp_kses_data",
+        [
+            "<!-- wp:template-part {\"tagName\":1} /-->"
+        ],
+        "<!-- wp:template-part {\"tagName\":\"\"} /-->"
+    ],
+    [
+        "wp_kses",
+        [
+            "<!-- wp:template-part {\"tagName\":1} /-->",
+            "strip"
+        ],
+        "<!-- wp:template-part {\"tagName\":\"\"} /-->"
+    ],
+    [
+        "wp_kses",
+        [
+            "<!-- wp:template-part {\"tagName\":1} /-->",
+            "entities"
+        ],
+        "<!-- wp:template-part {\"tagName\":1} /-->"
+    ],
+    [
+        "wp_kses",
+        [
+            "<!-- wp:template-part {\"tagName\":1} /-->",
+            "user_description"
+        ],
+        "<!-- wp:template-part {\"tagName\":\"\"} /-->"
+    ],
+    [
+        "wp_kses_post",
+        [
+            "<!-- wp:template-part {\"tagName\":\"0\"} /-->"
+        ],
+        "<!-- wp:template-part {\"tagName\":\"0\"} /-->"
+    ],
+    [
+        "wp_kses_data",
+        [
+            "<!-- wp:template-part {\"tagName\":\"0\"} /-->"
+        ],
+        "<!-- wp:template-part {\"tagName\":\"0\"} /-->"
+    ],
+    [
+        "wp_kses",
+        [
+            "<!-- wp:template-part {\"tagName\":\"0\"} /-->",
+            "strip"
+        ],
+        "<!-- wp:template-part {\"tagName\":\"0\"} /-->"
+    ],
+    [
+        "wp_kses",
+        [
+            "<!-- wp:template-part {\"tagName\":\"0\"} /-->",
+            "entities"
+        ],
+        "<!-- wp:template-part {\"tagName\":\"0\"} /-->"
+    ],
+    [
+        "wp_kses",
+        [
+            "<!-- wp:template-part {\"tagName\":\"0\"} /-->",
+            "user_description"
+        ],
+        "<!-- wp:template-part {\"tagName\":\"0\"} /-->"
+    ],
+    [
+        "wp_kses_post",
+        [
+            "<!-- wp:template-part {\"tagName\":[\"div\"],\"slug\":\"<b>x</b>\"} /-->"
+        ],
+        "&lt;!-- wp:template-part {&quot;tagName&quot;:[&quot;div&quot;],&quot;slug&quot;:&quot;<b>x</b>\"} /--&gt;"
+    ],
+    [
+        "wp_kses_data",
+        [
+            "<!-- wp:template-part {\"tagName\":[\"div\"],\"slug\":\"<b>x</b>\"} /-->"
+        ],
+        "&lt;!-- wp:template-part {&quot;tagName&quot;:[&quot;div&quot;],&quot;slug&quot;:&quot;<b>x</b>\"} /--&gt;"
+    ],
+    [
+        "wp_kses",
+        [
+            "<!-- wp:template-part {\"tagName\":[\"div\"],\"slug\":\"<b>x</b>\"} /-->",
+            "strip"
+        ],
+        "&lt;!-- wp:template-part {&quot;tagName&quot;:[&quot;div&quot;],&quot;slug&quot;:&quot;x\"} /--&gt;"
+    ],
+    [
+        "wp_kses",
+        [
+            "<!-- wp:template-part {\"tagName\":[\"div\"],\"slug\":\"<b>x</b>\"} /-->",
+            "entities"
+        ],
+        "&lt;!-- wp:template-part {&quot;tagName&quot;:[&quot;div&quot;],&quot;slug&quot;:&quot;x\"} /--&gt;"
+    ],
+    [
+        "wp_kses",
+        [
+            "<!-- wp:template-part {\"tagName\":[\"div\"],\"slug\":\"<b>x</b>\"} /-->",
+            "user_description"
+        ],
+        "&lt;!-- wp:template-part {&quot;tagName&quot;:[&quot;div&quot;],&quot;slug&quot;:&quot;<b>x</b>\"} /--&gt;"
+    ],
+    [
+        "wp_kses_post",
+        [
+            "<!-- wp:template-part {\"tagName\":\"a\",\"x\":{\"tagName\":\"zz\"}} /-->"
+        ],
+        "<!-- wp:template-part {\"tagName\":\"a\",\"x\":{\"tagName\":\"\"}} /-->"
+    ],
+    [
+        "wp_kses_data",
+        [
+            "<!-- wp:template-part {\"tagName\":\"a\",\"x\":{\"tagName\":\"zz\"}} /-->"
+        ],
+        "<!-- wp:template-part {\"tagName\":\"a\",\"x\":{\"tagName\":\"\"}} /-->"
+    ],
+    [
+        "wp_kses",
+        [
+            "<!-- wp:template-part {\"tagName\":\"a\",\"x\":{\"tagName\":\"zz\"}} /-->",
+            "strip"
+        ],
+        "<!-- wp:template-part {\"tagName\":\"\",\"x\":{\"tagName\":\"\"}} /-->"
+    ],
+    [
+        "wp_kses",
+        [
+            "<!-- wp:template-part {\"tagName\":\"a\",\"x\":{\"tagName\":\"zz\"}} /-->",
+            "entities"
+        ],
+        "<!-- wp:template-part {\"tagName\":\"\",\"x\":{\"tagName\":\"\"}} /-->"
+    ],
+    [
+        "wp_kses",
+        [
+            "<!-- wp:template-part {\"tagName\":\"a\",\"x\":{\"tagName\":\"zz\"}} /-->",
+            "user_description"
+        ],
+        "<!-- wp:template-part {\"tagName\":\"a\",\"x\":{\"tagName\":\"\"}} /-->"
+    ],
+    [
+        "wp_kses_post",
+        [
+            "<!-- wp:a {\"<i>1</i>\":\"x\",\"1\":\"y\"} /-->"
+        ],
+        "&lt;!-- wp:a {&quot;<i>1</i>\":\"x\",\"1\":\"y\"} /--&gt;"
+    ],
+    [
+        "wp_kses_data",
+        [
+            "<!-- wp:a {\"<i>1</i>\":\"x\",\"1\":\"y\"} /-->"
+        ],
+        "&lt;!-- wp:a {&quot;<i>1</i>\":\"x\",\"1\":\"y\"} /--&gt;"
+    ],
+    [
+        "wp_kses",
+        [
+            "<!-- wp:a {\"<i>1</i>\":\"x\",\"1\":\"y\"} /-->",
+            "strip"
+        ],
+        "&lt;!-- wp:a {&quot;1\":\"x\",\"1\":\"y\"} /--&gt;"
+    ],
+    [
+        "wp_kses",
+        [
+            "<!-- wp:a {\"<i>1</i>\":\"x\",\"1\":\"y\"} /-->",
+            "entities"
+        ],
+        "&lt;!-- wp:a {&quot;1\":\"x\",\"1\":\"y\"} /--&gt;"
+    ],
+    [
+        "wp_kses",
+        [
+            "<!-- wp:a {\"<i>1</i>\":\"x\",\"1\":\"y\"} /-->",
+            "user_description"
+        ],
+        "&lt;!-- wp:a {&quot;<i>1</i>\":\"x\",\"1\":\"y\"} /--&gt;"
+    ],
+    [
+        "wp_kses_post",
+        [
+            "<!-- wp:a {\"<script>2</script>\":\"x\",\"0\":\"y\",\"1\":\"z\"} /-->"
+        ],
+        "&lt;!-- wp:a {&quot;2\":\"x\",\"0\":\"y\",\"1\":\"z\"} /--&gt;"
+    ],
+    [
+        "wp_kses_data",
+        [
+            "<!-- wp:a {\"<script>2</script>\":\"x\",\"0\":\"y\",\"1\":\"z\"} /-->"
+        ],
+        "&lt;!-- wp:a {&quot;2\":\"x\",\"0\":\"y\",\"1\":\"z\"} /--&gt;"
+    ],
+    [
+        "wp_kses",
+        [
+            "<!-- wp:a {\"<script>2</script>\":\"x\",\"0\":\"y\",\"1\":\"z\"} /-->",
+            "strip"
+        ],
+        "&lt;!-- wp:a {&quot;2\":\"x\",\"0\":\"y\",\"1\":\"z\"} /--&gt;"
+    ],
+    [
+        "wp_kses",
+        [
+            "<!-- wp:a {\"<script>2</script>\":\"x\",\"0\":\"y\",\"1\":\"z\"} /-->",
+            "entities"
+        ],
+        "&lt;!-- wp:a {&quot;2\":\"x\",\"0\":\"y\",\"1\":\"z\"} /--&gt;"
+    ],
+    [
+        "wp_kses",
+        [
+            "<!-- wp:a {\"<script>2</script>\":\"x\",\"0\":\"y\",\"1\":\"z\"} /-->",
+            "user_description"
+        ],
+        "&lt;!-- wp:a {&quot;2\":\"x\",\"0\":\"y\",\"1\":\"z\"} /--&gt;"
+    ],
+    [
+        "wp_kses_post",
+        [
+            "<!-- wp:a {\"<b>k</b>\":\"v\",\"k\":\"w\"} /-->"
+        ],
+        "&lt;!-- wp:a {&quot;<b>k</b>\":\"v\",\"k\":\"w\"} /--&gt;"
+    ],
+    [
+        "wp_kses_data",
+        [
+            "<!-- wp:a {\"<b>k</b>\":\"v\",\"k\":\"w\"} /-->"
+        ],
+        "&lt;!-- wp:a {&quot;<b>k</b>\":\"v\",\"k\":\"w\"} /--&gt;"
+    ],
+    [
+        "wp_kses",
+        [
+            "<!-- wp:a {\"<b>k</b>\":\"v\",\"k\":\"w\"} /-->",
+            "strip"
+        ],
+        "&lt;!-- wp:a {&quot;k\":\"v\",\"k\":\"w\"} /--&gt;"
+    ],
+    [
+        "wp_kses",
+        [
+            "<!-- wp:a {\"<b>k</b>\":\"v\",\"k\":\"w\"} /-->",
+            "entities"
+        ],
+        "&lt;!-- wp:a {&quot;k\":\"v\",\"k\":\"w\"} /--&gt;"
+    ],
+    [
+        "wp_kses",
+        [
+            "<!-- wp:a {\"<b>k</b>\":\"v\",\"k\":\"w\"} /-->",
+            "user_description"
+        ],
+        "&lt;!-- wp:a {&quot;<b>k</b>\":\"v\",\"k\":\"w\"} /--&gt;"
+    ],
+    [
+        "wp_kses_post",
+        [
+            "<!-- wp:a {\"k\":\"\\u2028\\u2029\\u0001\"} /-->"
+        ],
+        "<!-- wp:a {\"k\":\"\\u2028\\u2029\"} /-->"
+    ],
+    [
+        "wp_kses_data",
+        [
+            "<!-- wp:a {\"k\":\"\\u2028\\u2029\\u0001\"} /-->"
+        ],
+        "<!-- wp:a {\"k\":\"\\u2028\\u2029\"} /-->"
+    ],
+    [
+        "wp_kses",
+        [
+            "<!-- wp:a {\"k\":\"\\u2028\\u2029\\u0001\"} /-->",
+            "strip"
+        ],
+        "<!-- wp:a {\"k\":\"\\u2028\\u2029\"} /-->"
+    ],
+    [
+        "wp_kses",
+        [
+            "<!-- wp:a {\"k\":\"\\u2028\\u2029\\u0001\"} /-->",
+            "entities"
+        ],
+        "<!-- wp:a {\"k\":\"\\u2028\\u2029\"} /-->"
+    ],
+    [
+        "wp_kses",
+        [
+            "<!-- wp:a {\"k\":\"\\u2028\\u2029\\u0001\"} /-->",
+            "user_description"
+        ],
+        "<!-- wp:a {\"k\":\"\\u2028\\u2029\"} /-->"
+    ],
+    [
+        "wp_kses_post",
+        [
+            "<!-- wp:a {\"f\":0.1,\"g\":1e17,\"h\":1e16,\"i\":-1.5e-5,\"j\":1e400} /-->"
+        ],
+        "<!-- wp:a  /-->"
+    ],
+    [
+        "wp_kses_data",
+        [
+            "<!-- wp:a {\"f\":0.1,\"g\":1e17,\"h\":1e16,\"i\":-1.5e-5,\"j\":1e400} /-->"
+        ],
+        "<!-- wp:a  /-->"
+    ],
+    [
+        "wp_kses",
+        [
+            "<!-- wp:a {\"f\":0.1,\"g\":1e17,\"h\":1e16,\"i\":-1.5e-5,\"j\":1e400} /-->",
+            "strip"
+        ],
+        "<!-- wp:a  /-->"
+    ],
+    [
+        "wp_kses",
+        [
+            "<!-- wp:a {\"f\":0.1,\"g\":1e17,\"h\":1e16,\"i\":-1.5e-5,\"j\":1e400} /-->",
+            "entities"
+        ],
+        "<!-- wp:a  /-->"
+    ],
+    [
+        "wp_kses",
+        [
+            "<!-- wp:a {\"f\":0.1,\"g\":1e17,\"h\":1e16,\"i\":-1.5e-5,\"j\":1e400} /-->",
+            "user_description"
+        ],
+        "<!-- wp:a  /-->"
+    ],
+    [
+        "wp_kses_post",
+        [
+            "<!-- wp:group -->0<!-- /wp:group -->"
+        ],
+        "<!-- wp:group /-->"
+    ],
+    [
+        "wp_kses_data",
+        [
+            "<!-- wp:group -->0<!-- /wp:group -->"
+        ],
+        "<!-- wp:group /-->"
+    ],
+    [
+        "wp_kses",
+        [
+            "<!-- wp:group -->0<!-- /wp:group -->",
+            "strip"
+        ],
+        "<!-- wp:group /-->"
+    ],
+    [
+        "wp_kses",
+        [
+            "<!-- wp:group -->0<!-- /wp:group -->",
+            "entities"
+        ],
+        "<!-- wp:group /-->"
+    ],
+    [
+        "wp_kses",
+        [
+            "<!-- wp:group -->0<!-- /wp:group -->",
+            "user_description"
+        ],
+        "<!-- wp:group /-->"
+    ],
+    [
+        "wp_kses_post",
+        [
+            "<!-- wp:group -->\n<!-- wp:p -->x<!-- /wp:p -->\n<!-- /wp:group -->"
+        ],
+        "<!-- wp:group -->\n<!-- wp:p -->x<!-- /wp:p -->\n<!-- /wp:group -->"
+    ],
+    [
+        "wp_kses_data",
+        [
+            "<!-- wp:group -->\n<!-- wp:p -->x<!-- /wp:p -->\n<!-- /wp:group -->"
+        ],
+        "<!-- wp:group -->\n<!-- wp:p -->x<!-- /wp:p -->\n<!-- /wp:group -->"
+    ],
+    [
+        "wp_kses",
+        [
+            "<!-- wp:group -->\n<!-- wp:p -->x<!-- /wp:p -->\n<!-- /wp:group -->",
+            "strip"
+        ],
+        "<!-- wp:group -->\n<!-- wp:p -->x<!-- /wp:p -->\n<!-- /wp:group -->"
+    ],
+    [
+        "wp_kses",
+        [
+            "<!-- wp:group -->\n<!-- wp:p -->x<!-- /wp:p -->\n<!-- /wp:group -->",
+            "entities"
+        ],
+        "<!-- wp:group -->\n<!-- wp:p -->x<!-- /wp:p -->\n<!-- /wp:group -->"
+    ],
+    [
+        "wp_kses",
+        [
+            "<!-- wp:group -->\n<!-- wp:p -->x<!-- /wp:p -->\n<!-- /wp:group -->",
+            "user_description"
+        ],
+        "<!-- wp:group -->\n<!-- wp:p -->x<!-- /wp:p -->\n<!-- /wp:group -->"
+    ],
+    [
+        "wp_kses_post",
+        [
+            "<!-- wp:group --><!-- wp:p {\"a\":\"<script>x</script>\"} -->x<!-- /wp:p -->"
+        ],
+        "<!-- wp:group -->&lt;!-- wp:p {&quot;a&quot;:&quot;x\"} --&gt;x<!-- /wp:group -->"
+    ],
+    [
+        "wp_kses_data",
+        [
+            "<!-- wp:group --><!-- wp:p {\"a\":\"<script>x</script>\"} -->x<!-- /wp:p -->"
+        ],
+        "<!-- wp:group -->&lt;!-- wp:p {&quot;a&quot;:&quot;x\"} --&gt;x<!-- /wp:group -->"
+    ],
+    [
+        "wp_kses",
+        [
+            "<!-- wp:group --><!-- wp:p {\"a\":\"<script>x</script>\"} -->x<!-- /wp:p -->",
+            "strip"
+        ],
+        "<!-- wp:group -->&lt;!-- wp:p {&quot;a&quot;:&quot;x\"} --&gt;x<!-- /wp:group -->"
+    ],
+    [
+        "wp_kses",
+        [
+            "<!-- wp:group --><!-- wp:p {\"a\":\"<script>x</script>\"} -->x<!-- /wp:p -->",
+            "entities"
+        ],
+        "<!-- wp:group -->&lt;!-- wp:p {&quot;a&quot;:&quot;x\"} --&gt;x<!-- /wp:group -->"
+    ],
+    [
+        "wp_kses",
+        [
+            "<!-- wp:group --><!-- wp:p {\"a\":\"<script>x</script>\"} -->x<!-- /wp:p -->",
+            "user_description"
+        ],
+        "<!-- wp:group -->&lt;!-- wp:p {&quot;a&quot;:&quot;x\"} --&gt;x<!-- /wp:group -->"
+    ],
+    [
+        "wp_kses_post",
+        [
+            "pre <!-- wp:a /--> mid <!-- wp:b -->in<!-- /wp:b --> post"
+        ],
+        "pre <!-- wp:a /--> mid <!-- wp:b -->in<!-- /wp:b --> post"
+    ],
+    [
+        "wp_kses_data",
+        [
+            "pre <!-- wp:a /--> mid <!-- wp:b -->in<!-- /wp:b --> post"
+        ],
+        "pre <!-- wp:a /--> mid <!-- wp:b -->in<!-- /wp:b --> post"
+    ],
+    [
+        "wp_kses",
+        [
+            "pre <!-- wp:a /--> mid <!-- wp:b -->in<!-- /wp:b --> post",
+            "strip"
+        ],
+        "pre <!-- wp:a /--> mid <!-- wp:b -->in<!-- /wp:b --> post"
+    ],
+    [
+        "wp_kses",
+        [
+            "pre <!-- wp:a /--> mid <!-- wp:b -->in<!-- /wp:b --> post",
+            "entities"
+        ],
+        "pre <!-- wp:a /--> mid <!-- wp:b -->in<!-- /wp:b --> post"
+    ],
+    [
+        "wp_kses",
+        [
+            "pre <!-- wp:a /--> mid <!-- wp:b -->in<!-- /wp:b --> post",
+            "user_description"
+        ],
+        "pre <!-- wp:a /--> mid <!-- wp:b -->in<!-- /wp:b --> post"
+    ],
+    [
+        "wp_kses_post",
+        [
+            "<!-- /wp:a --> rest <!-- wp:b /-->"
+        ],
+        "<!-- /wp:a --> rest <!-- wp:b /-->"
+    ],
+    [
+        "wp_kses_data",
+        [
+            "<!-- /wp:a --> rest <!-- wp:b /-->"
+        ],
+        "<!-- /wp:a --> rest <!-- wp:b /-->"
+    ],
+    [
+        "wp_kses",
+        [
+            "<!-- /wp:a --> rest <!-- wp:b /-->",
+            "strip"
+        ],
+        "<!-- /wp:a --> rest <!-- wp:b /-->"
+    ],
+    [
+        "wp_kses",
+        [
+            "<!-- /wp:a --> rest <!-- wp:b /-->",
+            "entities"
+        ],
+        "<!-- /wp:a --> rest <!-- wp:b /-->"
+    ],
+    [
+        "wp_kses",
+        [
+            "<!-- /wp:a --> rest <!-- wp:b /-->",
+            "user_description"
+        ],
+        "<!-- /wp:a --> rest <!-- wp:b /-->"
+    ],
+    [
+        "wp_kses_post",
+        [
+            "<!-- wp:a -->a<!-- wp:b -->b<!-- wp:c /-->c"
+        ],
+        "a<!-- wp:b -->b<!-- wp:c /-->c<!-- /wp:b --><!-- wp:a -->a<!-- wp:b -->b<!-- wp:c /-->c<!-- /wp:a -->"
+    ],
+    [
+        "wp_kses_data",
+        [
+            "<!-- wp:a -->a<!-- wp:b -->b<!-- wp:c /-->c"
+        ],
+        "a<!-- wp:b -->b<!-- wp:c /-->c<!-- /wp:b --><!-- wp:a -->a<!-- wp:b -->b<!-- wp:c /-->c<!-- /wp:a -->"
+    ],
+    [
+        "wp_kses",
+        [
+            "<!-- wp:a -->a<!-- wp:b -->b<!-- wp:c /-->c",
+            "strip"
+        ],
+        "a<!-- wp:b -->b<!-- wp:c /-->c<!-- /wp:b --><!-- wp:a -->a<!-- wp:b -->b<!-- wp:c /-->c<!-- /wp:a -->"
+    ],
+    [
+        "wp_kses",
+        [
+            "<!-- wp:a -->a<!-- wp:b -->b<!-- wp:c /-->c",
+            "entities"
+        ],
+        "a<!-- wp:b -->b<!-- wp:c /-->c<!-- /wp:b --><!-- wp:a -->a<!-- wp:b -->b<!-- wp:c /-->c<!-- /wp:a -->"
+    ],
+    [
+        "wp_kses",
+        [
+            "<!-- wp:a -->a<!-- wp:b -->b<!-- wp:c /-->c",
+            "user_description"
+        ],
+        "a<!-- wp:b -->b<!-- wp:c /-->c<!-- /wp:b --><!-- wp:a -->a<!-- wp:b -->b<!-- wp:c /-->c<!-- /wp:a -->"
+    ],
+    [
+        "wp_kses_post",
+        [
+            "<!-- wp:a {\"x\":\"a\\\\b\\\"c--d\"} /-->"
+        ],
+        "<!-- wp:a {\"x\":\"a\\u005cb\\u0022c\\u002d\\u002dd\"} /-->"
+    ],
+    [
+        "wp_kses_data",
+        [
+            "<!-- wp:a {\"x\":\"a\\\\b\\\"c--d\"} /-->"
+        ],
+        "<!-- wp:a {\"x\":\"a\\u005cb\\u0022c\\u002d\\u002dd\"} /-->"
+    ],
+    [
+        "wp_kses",
+        [
+            "<!-- wp:a {\"x\":\"a\\\\b\\\"c--d\"} /-->",
+            "strip"
+        ],
+        "<!-- wp:a {\"x\":\"a\\u005cb\\u0022c\\u002d\\u002dd\"} /-->"
+    ],
+    [
+        "wp_kses",
+        [
+            "<!-- wp:a {\"x\":\"a\\\\b\\\"c--d\"} /-->",
+            "entities"
+        ],
+        "<!-- wp:a {\"x\":\"a\\u005cb\\u0022c\\u002d\\u002dd\"} /-->"
+    ],
+    [
+        "wp_kses",
+        [
+            "<!-- wp:a {\"x\":\"a\\\\b\\\"c--d\"} /-->",
+            "user_description"
+        ],
+        "<!-- wp:a {\"x\":\"a\\u005cb\\u0022c\\u002d\\u002dd\"} /-->"
+    ],
+    [
+        "wp_kses_post",
+        [
+            "<!--   wp:a\n{\"x\":1}\t/-->"
+        ],
+        "<!-- wp:a {\"x\":1} /-->"
+    ],
+    [
+        "wp_kses_data",
+        [
+            "<!--   wp:a\n{\"x\":1}\t/-->"
+        ],
+        "<!-- wp:a {\"x\":1} /-->"
+    ],
+    [
+        "wp_kses",
+        [
+            "<!--   wp:a\n{\"x\":1}\t/-->",
+            "strip"
+        ],
+        "<!-- wp:a {\"x\":1} /-->"
+    ],
+    [
+        "wp_kses",
+        [
+            "<!--   wp:a\n{\"x\":1}\t/-->",
+            "entities"
+        ],
+        "<!-- wp:a {\"x\":1} /-->"
+    ],
+    [
+        "wp_kses",
+        [
+            "<!--   wp:a\n{\"x\":1}\t/-->",
+            "user_description"
+        ],
+        "<!-- wp:a {\"x\":1} /-->"
+    ],
+    [
+        "wp_kses_post",
+        [
+            "<!-- wp:a {\"x\":\"}\"} /-->"
+        ],
+        "<!-- wp:a {\"x\":\"}\"} /-->"
+    ],
+    [
+        "wp_kses_data",
+        [
+            "<!-- wp:a {\"x\":\"}\"} /-->"
+        ],
+        "<!-- wp:a {\"x\":\"}\"} /-->"
+    ],
+    [
+        "wp_kses",
+        [
+            "<!-- wp:a {\"x\":\"}\"} /-->",
+            "strip"
+        ],
+        "<!-- wp:a {\"x\":\"}\"} /-->"
+    ],
+    [
+        "wp_kses",
+        [
+            "<!-- wp:a {\"x\":\"}\"} /-->",
+            "entities"
+        ],
+        "<!-- wp:a {\"x\":\"}\"} /-->"
+    ],
+    [
+        "wp_kses",
+        [
+            "<!-- wp:a {\"x\":\"}\"} /-->",
+            "user_description"
+        ],
+        "<!-- wp:a {\"x\":\"}\"} /-->"
+    ],
+    [
+        "wp_kses_post",
+        [
+            "<!-- wp:a {\"x\":\"} /-->\"} /-->"
+        ],
+        "<!-- wp:a /-->\"} /--&gt;"
+    ],
+    [
+        "wp_kses_data",
+        [
+            "<!-- wp:a {\"x\":\"} /-->\"} /-->"
+        ],
+        "<!-- wp:a /-->\"} /--&gt;"
+    ],
+    [
+        "wp_kses",
+        [
+            "<!-- wp:a {\"x\":\"} /-->\"} /-->",
+            "strip"
+        ],
+        "<!-- wp:a /-->\"} /--&gt;"
+    ],
+    [
+        "wp_kses",
+        [
+            "<!-- wp:a {\"x\":\"} /-->\"} /-->",
+            "entities"
+        ],
+        "<!-- wp:a /-->\"} /--&gt;"
+    ],
+    [
+        "wp_kses",
+        [
+            "<!-- wp:a {\"x\":\"} /-->\"} /-->",
+            "user_description"
+        ],
+        "<!-- wp:a /-->\"} /--&gt;"
+    ],
+    [
+        "wp_kses_post",
+        [
+            "<!-- wp:a {\"x\":{\"y\":\"}}\"}} -->z<!-- /wp:a -->"
+        ],
+        "<!-- wp:a {\"x\":{\"y\":\"}}\"}} -->z<!-- /wp:a -->"
+    ],
+    [
+        "wp_kses_data",
+        [
+            "<!-- wp:a {\"x\":{\"y\":\"}}\"}} -->z<!-- /wp:a -->"
+        ],
+        "<!-- wp:a {\"x\":{\"y\":\"}}\"}} -->z<!-- /wp:a -->"
+    ],
+    [
+        "wp_kses",
+        [
+            "<!-- wp:a {\"x\":{\"y\":\"}}\"}} -->z<!-- /wp:a -->",
+            "strip"
+        ],
+        "<!-- wp:a {\"x\":{\"y\":\"}}\"}} -->z<!-- /wp:a -->"
+    ],
+    [
+        "wp_kses",
+        [
+            "<!-- wp:a {\"x\":{\"y\":\"}}\"}} -->z<!-- /wp:a -->",
+            "entities"
+        ],
+        "<!-- wp:a {\"x\":{\"y\":\"}}\"}} -->z<!-- /wp:a -->"
+    ],
+    [
+        "wp_kses",
+        [
+            "<!-- wp:a {\"x\":{\"y\":\"}}\"}} -->z<!-- /wp:a -->",
+            "user_description"
+        ],
+        "<!-- wp:a {\"x\":{\"y\":\"}}\"}} -->z<!-- /wp:a -->"
+    ],
+    [
+        "wp_kses_post",
+        [
+            "<!-- c --->"
+        ],
+        "<!-- c -->"
+    ],
+    [
+        "wp_kses_data",
+        [
+            "<!-- c --->"
+        ],
+        "<!-- c -->"
+    ],
+    [
+        "wp_kses",
+        [
+            "<!-- c --->",
+            "strip"
+        ],
+        "<!-- c -->"
+    ],
+    [
+        "wp_kses",
+        [
+            "<!-- c --->",
+            "entities"
+        ],
+        "<!-- c -->"
+    ],
+    [
+        "wp_kses",
+        [
+            "<!-- c --->",
+            "user_description"
+        ],
+        "<!-- c -->"
+    ],
+    [
+        "wp_kses_post",
+        [
+            "<!-- c ----->x<!-- d --->"
+        ],
+        "<!-- c -->x<!-- d -->"
+    ],
+    [
+        "wp_kses_data",
+        [
+            "<!-- c ----->x<!-- d --->"
+        ],
+        "<!-- c -->x<!-- d -->"
+    ],
+    [
+        "wp_kses",
+        [
+            "<!-- c ----->x<!-- d --->",
+            "strip"
+        ],
+        "<!-- c -->x<!-- d -->"
+    ],
+    [
+        "wp_kses",
+        [
+            "<!-- c ----->x<!-- d --->",
+            "entities"
+        ],
+        "<!-- c -->x<!-- d -->"
+    ],
+    [
+        "wp_kses",
+        [
+            "<!-- c ----->x<!-- d --->",
+            "user_description"
+        ],
+        "<!-- c -->x<!-- d -->"
+    ],
+    [
+        "wp_kses_post",
+        [
+            "a<!--b\n--->c<!-- e --->"
+        ],
+        "a<!--b\n-->c<!-- e -->"
+    ],
+    [
+        "wp_kses_data",
+        [
+            "a<!--b\n--->c<!-- e --->"
+        ],
+        "a<!--b\n-->c<!-- e -->"
+    ],
+    [
+        "wp_kses",
+        [
+            "a<!--b\n--->c<!-- e --->",
+            "strip"
+        ],
+        "a<!--b\n-->c<!-- e -->"
+    ],
+    [
+        "wp_kses",
+        [
+            "a<!--b\n--->c<!-- e --->",
+            "entities"
+        ],
+        "a<!--b\n-->c<!-- e -->"
+    ],
+    [
+        "wp_kses",
+        [
+            "a<!--b\n--->c<!-- e --->",
+            "user_description"
+        ],
+        "a<!--b\n-->c<!-- e -->"
+    ],
+    [
+        "wp_kses_post",
+        [
+            "<!-- wp:a {\"x\":\"<a href=\\\"javascript:alert(1)\\\">y</a>\"} /-->"
+        ],
+        "&lt;!-- wp:a {&quot;x&quot;:&quot;<a href=\"alert(1)\">y</a>\"} /--&gt;"
+    ],
+    [
+        "wp_kses_data",
+        [
+            "<!-- wp:a {\"x\":\"<a href=\\\"javascript:alert(1)\\\">y</a>\"} /-->"
+        ],
+        "&lt;!-- wp:a {&quot;x&quot;:&quot;<a href=\"alert(1)\">y</a>\"} /--&gt;"
+    ],
+    [
+        "wp_kses",
+        [
+            "<!-- wp:a {\"x\":\"<a href=\\\"javascript:alert(1)\\\">y</a>\"} /-->",
+            "strip"
+        ],
+        "&lt;!-- wp:a {&quot;x&quot;:&quot;y\"} /--&gt;"
+    ],
+    [
+        "wp_kses",
+        [
+            "<!-- wp:a {\"x\":\"<a href=\\\"javascript:alert(1)\\\">y</a>\"} /-->",
+            "entities"
+        ],
+        "&lt;!-- wp:a {&quot;x&quot;:&quot;y\"} /--&gt;"
+    ],
+    [
+        "wp_kses",
+        [
+            "<!-- wp:a {\"x\":\"<a href=\\\"javascript:alert(1)\\\">y</a>\"} /-->",
+            "user_description"
+        ],
+        "&lt;!-- wp:a {&quot;x&quot;:&quot;<a href=\"alert(1)\">y</a>\"} /--&gt;"
+    ],
+    [
+        "wp_kses_post",
+        [
+            "<!-- wp:a {\"x\":\"<a href=\\\"http://x\\\" onclick=\\\"z\\\">y</a>\"} /-->"
+        ],
+        "&lt;!-- wp:a {&quot;x&quot;:&quot;<a href=\"http://x\">y</a>\"} /--&gt;"
+    ],
+    [
+        "wp_kses_data",
+        [
+            "<!-- wp:a {\"x\":\"<a href=\\\"http://x\\\" onclick=\\\"z\\\">y</a>\"} /-->"
+        ],
+        "&lt;!-- wp:a {&quot;x&quot;:&quot;<a href=\"http://x\">y</a>\"} /--&gt;"
+    ],
+    [
+        "wp_kses",
+        [
+            "<!-- wp:a {\"x\":\"<a href=\\\"http://x\\\" onclick=\\\"z\\\">y</a>\"} /-->",
+            "strip"
+        ],
+        "&lt;!-- wp:a {&quot;x&quot;:&quot;y\"} /--&gt;"
+    ],
+    [
+        "wp_kses",
+        [
+            "<!-- wp:a {\"x\":\"<a href=\\\"http://x\\\" onclick=\\\"z\\\">y</a>\"} /-->",
+            "entities"
+        ],
+        "&lt;!-- wp:a {&quot;x&quot;:&quot;y\"} /--&gt;"
+    ],
+    [
+        "wp_kses",
+        [
+            "<!-- wp:a {\"x\":\"<a href=\\\"http://x\\\" onclick=\\\"z\\\">y</a>\"} /-->",
+            "user_description"
+        ],
+        "&lt;!-- wp:a {&quot;x&quot;:&quot;<a href=\"http://x\">y</a>\"} /--&gt;"
+    ],
+    [
+        "wp_kses_post",
+        [
+            "<!-- wp:a {\"html\":\"<img src=x onerror=y>\"} -->body<!-- /wp:a -->"
+        ],
+        "&lt;!-- wp:a {&quot;html&quot;:&quot;<img src=\"x\">\"} --&gt;body<!-- /wp:a -->"
+    ],
+    [
+        "wp_kses_data",
+        [
+            "<!-- wp:a {\"html\":\"<img src=x onerror=y>\"} -->body<!-- /wp:a -->"
+        ],
+        "&lt;!-- wp:a {&quot;html&quot;:&quot;\"} --&gt;body<!-- /wp:a -->"
+    ],
+    [
+        "wp_kses",
+        [
+            "<!-- wp:a {\"html\":\"<img src=x onerror=y>\"} -->body<!-- /wp:a -->",
+            "strip"
+        ],
+        "&lt;!-- wp:a {&quot;html&quot;:&quot;\"} --&gt;body<!-- /wp:a -->"
+    ],
+    [
+        "wp_kses",
+        [
+            "<!-- wp:a {\"html\":\"<img src=x onerror=y>\"} -->body<!-- /wp:a -->",
+            "entities"
+        ],
+        "&lt;!-- wp:a {&quot;html&quot;:&quot;\"} --&gt;body<!-- /wp:a -->"
+    ],
+    [
+        "wp_kses",
+        [
+            "<!-- wp:a {\"html\":\"<img src=x onerror=y>\"} -->body<!-- /wp:a -->",
+            "user_description"
+        ],
+        "&lt;!-- wp:a {&quot;html&quot;:&quot;\"} --&gt;body<!-- /wp:a -->"
+    ],
+    [
+        "wp_kses_post",
+        [
+            "<!-- wp:core/template-part {\"tagName\":\"script\"} --><p>x</p><!-- /wp:core/template-part -->"
+        ],
+        "<!-- wp:template-part {\"tagName\":\"\"} --><p>x</p><!-- /wp:template-part -->"
+    ],
+    [
+        "wp_kses_data",
+        [
+            "<!-- wp:core/template-part {\"tagName\":\"script\"} --><p>x</p><!-- /wp:core/template-part -->"
+        ],
+        "<!-- wp:template-part {\"tagName\":\"\"} -->x<!-- /wp:template-part -->"
+    ],
+    [
+        "wp_kses",
+        [
+            "<!-- wp:core/template-part {\"tagName\":\"script\"} --><p>x</p><!-- /wp:core/template-part -->",
+            "strip"
+        ],
+        "<!-- wp:template-part {\"tagName\":\"\"} -->x<!-- /wp:template-part -->"
+    ],
+    [
+        "wp_kses",
+        [
+            "<!-- wp:core/template-part {\"tagName\":\"script\"} --><p>x</p><!-- /wp:core/template-part -->",
+            "entities"
+        ],
+        "<!-- wp:template-part {\"tagName\":\"\"} -->x<!-- /wp:template-part -->"
+    ],
+    [
+        "wp_kses",
+        [
+            "<!-- wp:core/template-part {\"tagName\":\"script\"} --><p>x</p><!-- /wp:core/template-part -->",
+            "user_description"
+        ],
+        "<!-- wp:template-part {\"tagName\":\"\"} -->x<!-- /wp:template-part -->"
+    ],
+    [
+        "wp_kses_post",
+        [
+            "<!-- wp:a {\"x\":\"&amp; &bogus; &#0;\"} /-->"
+        ],
+        "<!-- wp:a {\"x\":\"\\u0026amp; \\u0026amp;bogus; \\u0026amp;#0;\"} /-->"
+    ],
+    [
+        "wp_kses_data",
+        [
+            "<!-- wp:a {\"x\":\"&amp; &bogus; &#0;\"} /-->"
+        ],
+        "<!-- wp:a {\"x\":\"\\u0026amp; \\u0026amp;bogus; \\u0026amp;#0;\"} /-->"
+    ],
+    [
+        "wp_kses",
+        [
+            "<!-- wp:a {\"x\":\"&amp; &bogus; &#0;\"} /-->",
+            "strip"
+        ],
+        "<!-- wp:a {\"x\":\"\\u0026amp; \\u0026amp;bogus; \\u0026amp;#0;\"} /-->"
+    ],
+    [
+        "wp_kses",
+        [
+            "<!-- wp:a {\"x\":\"&amp; &bogus; &#0;\"} /-->",
+            "entities"
+        ],
+        "<!-- wp:a {\"x\":\"\\u0026amp; \\u0026amp;bogus; \\u0026amp;#0;\"} /-->"
+    ],
+    [
+        "wp_kses",
+        [
+            "<!-- wp:a {\"x\":\"&amp; &bogus; &#0;\"} /-->",
+            "user_description"
+        ],
+        "<!-- wp:a {\"x\":\"\\u0026amp; \\u0026amp;bogus; \\u0026amp;#0;\"} /-->"
+    ],
+    [
+        "wp_kses_post",
+        [
+            "<!-- wp:a {\"x\":[{\"y\":\"<b>\"},{\"z\":[1,2,{\"0\":\"q\"}]}]} /-->"
+        ],
+        "&lt;!-- wp:a {&quot;x&quot;:[{&quot;y&quot;:&quot;<b>\"},{\"z\":[1,2,{\"0\":\"q\"}]}]} /--&gt;"
+    ],
+    [
+        "wp_kses_data",
+        [
+            "<!-- wp:a {\"x\":[{\"y\":\"<b>\"},{\"z\":[1,2,{\"0\":\"q\"}]}]} /-->"
+        ],
+        "&lt;!-- wp:a {&quot;x&quot;:[{&quot;y&quot;:&quot;<b>\"},{\"z\":[1,2,{\"0\":\"q\"}]}]} /--&gt;"
+    ],
+    [
+        "wp_kses",
+        [
+            "<!-- wp:a {\"x\":[{\"y\":\"<b>\"},{\"z\":[1,2,{\"0\":\"q\"}]}]} /-->",
+            "strip"
+        ],
+        "&lt;!-- wp:a {&quot;x&quot;:[{&quot;y&quot;:&quot;\"},{\"z\":[1,2,{\"0\":\"q\"}]}]} /--&gt;"
+    ],
+    [
+        "wp_kses",
+        [
+            "<!-- wp:a {\"x\":[{\"y\":\"<b>\"},{\"z\":[1,2,{\"0\":\"q\"}]}]} /-->",
+            "entities"
+        ],
+        "&lt;!-- wp:a {&quot;x&quot;:[{&quot;y&quot;:&quot;\"},{\"z\":[1,2,{\"0\":\"q\"}]}]} /--&gt;"
+    ],
+    [
+        "wp_kses",
+        [
+            "<!-- wp:a {\"x\":[{\"y\":\"<b>\"},{\"z\":[1,2,{\"0\":\"q\"}]}]} /-->",
+            "user_description"
+        ],
+        "&lt;!-- wp:a {&quot;x&quot;:[{&quot;y&quot;:&quot;<b>\"},{\"z\":[1,2,{\"0\":\"q\"}]}]} /--&gt;"
+    ],
+    [
+        "wp_kses_post",
+        [
+            "<!-- wp:a {\"a\":true,\"b\":false,\"c\":null,\"d\":\"\"} /-->"
+        ],
+        "<!-- wp:a {\"a\":true,\"b\":false,\"c\":null,\"d\":\"\"} /-->"
+    ],
+    [
+        "wp_kses_data",
+        [
+            "<!-- wp:a {\"a\":true,\"b\":false,\"c\":null,\"d\":\"\"} /-->"
+        ],
+        "<!-- wp:a {\"a\":true,\"b\":false,\"c\":null,\"d\":\"\"} /-->"
+    ],
+    [
+        "wp_kses",
+        [
+            "<!-- wp:a {\"a\":true,\"b\":false,\"c\":null,\"d\":\"\"} /-->",
+            "strip"
+        ],
+        "<!-- wp:a {\"a\":true,\"b\":false,\"c\":null,\"d\":\"\"} /-->"
+    ],
+    [
+        "wp_kses",
+        [
+            "<!-- wp:a {\"a\":true,\"b\":false,\"c\":null,\"d\":\"\"} /-->",
+            "entities"
+        ],
+        "<!-- wp:a {\"a\":true,\"b\":false,\"c\":null,\"d\":\"\"} /-->"
+    ],
+    [
+        "wp_kses",
+        [
+            "<!-- wp:a {\"a\":true,\"b\":false,\"c\":null,\"d\":\"\"} /-->",
+            "user_description"
+        ],
+        "<!-- wp:a {\"a\":true,\"b\":false,\"c\":null,\"d\":\"\"} /-->"
+    ],
+    [
+        "wp_kses_post",
+        [
+            "<!-- wp:a {\"\":\"empty\"} /-->"
+        ],
+        "<!-- wp:a {\"\":\"empty\"} /-->"
+    ],
+    [
+        "wp_kses_data",
+        [
+            "<!-- wp:a {\"\":\"empty\"} /-->"
+        ],
+        "<!-- wp:a {\"\":\"empty\"} /-->"
+    ],
+    [
+        "wp_kses",
+        [
+            "<!-- wp:a {\"\":\"empty\"} /-->",
+            "strip"
+        ],
+        "<!-- wp:a {\"\":\"empty\"} /-->"
+    ],
+    [
+        "wp_kses",
+        [
+            "<!-- wp:a {\"\":\"empty\"} /-->",
+            "entities"
+        ],
+        "<!-- wp:a {\"\":\"empty\"} /-->"
+    ],
+    [
+        "wp_kses",
+        [
+            "<!-- wp:a {\"\":\"empty\"} /-->",
+            "user_description"
+        ],
+        "<!-- wp:a {\"\":\"empty\"} /-->"
+    ],
+    [
+        "wp_kses_post",
+        [
+            "<!-- wp:a {\"x\":\"é\",\"😀\":\"y\"} /-->"
+        ],
+        "<!-- wp:a {\"x\":\"é\",\"😀\":\"y\"} /-->"
+    ],
+    [
+        "wp_kses_data",
+        [
+            "<!-- wp:a {\"x\":\"é\",\"😀\":\"y\"} /-->"
+        ],
+        "<!-- wp:a {\"x\":\"é\",\"😀\":\"y\"} /-->"
+    ],
+    [
+        "wp_kses",
+        [
+            "<!-- wp:a {\"x\":\"é\",\"😀\":\"y\"} /-->",
+            "strip"
+        ],
+        "<!-- wp:a {\"x\":\"é\",\"😀\":\"y\"} /-->"
+    ],
+    [
+        "wp_kses",
+        [
+            "<!-- wp:a {\"x\":\"é\",\"😀\":\"y\"} /-->",
+            "entities"
+        ],
+        "<!-- wp:a {\"x\":\"é\",\"😀\":\"y\"} /-->"
+    ],
+    [
+        "wp_kses",
+        [
+            "<!-- wp:a {\"x\":\"é\",\"😀\":\"y\"} /-->",
+            "user_description"
+        ],
+        "<!-- wp:a {\"x\":\"é\",\"😀\":\"y\"} /-->"
+    ],
+    [
+        "wp_kses_post",
+        [
+            "<!-- wp:a {\"9223372036854775807\":1,\"9223372036854775808\":2} /-->"
+        ],
+        "<!-- wp:a {\"9223372036854775807\":1,\"9223372036854775808\":2} /-->"
+    ],
+    [
+        "wp_kses_data",
+        [
+            "<!-- wp:a {\"9223372036854775807\":1,\"9223372036854775808\":2} /-->"
+        ],
+        "<!-- wp:a {\"9223372036854775807\":1,\"9223372036854775808\":2} /-->"
+    ],
+    [
+        "wp_kses",
+        [
+            "<!-- wp:a {\"9223372036854775807\":1,\"9223372036854775808\":2} /-->",
+            "strip"
+        ],
+        "<!-- wp:a {\"9223372036854775807\":1,\"9223372036854775808\":2} /-->"
+    ],
+    [
+        "wp_kses",
+        [
+            "<!-- wp:a {\"9223372036854775807\":1,\"9223372036854775808\":2} /-->",
+            "entities"
+        ],
+        "<!-- wp:a {\"9223372036854775807\":1,\"9223372036854775808\":2} /-->"
+    ],
+    [
+        "wp_kses",
+        [
+            "<!-- wp:a {\"9223372036854775807\":1,\"9223372036854775808\":2} /-->",
+            "user_description"
+        ],
+        "<!-- wp:a {\"9223372036854775807\":1,\"9223372036854775808\":2} /-->"
+    ],
+    [
+        "wp_kses_data",
+        [
+            "</a>\n\n\n<script><!-- /wp:list --><!-- wp:a {\"0\":\"x\",\"1\":\"y\"} /--><!-- wp:core/template-part {\"tagName\":\"evil\"} /--><script>"
+        ],
+        "</a>\n\n\n<!-- /wp:list --><!-- wp:a {\"0\":\"x\",\"1\":\"y\"} /--><!-- wp:core/template-part {\"tagName\":\"evil\"} /-->"
+    ],
+    [
+        "wp_kses",
+        [
+            "</a>\n\n\n<script><!-- /wp:list --><!-- wp:a {\"0\":\"x\",\"1\":\"y\"} /--><!-- wp:core/template-part {\"tagName\":\"evil\"} /--><script>",
+            "entities"
+        ],
+        "\n\n\n<!-- /wp:list --><!-- wp:a {\"0\":\"x\",\"1\":\"y\"} /--><!-- wp:core/template-part {\"tagName\":\"evil\"} /-->"
+    ],
+    [
+        "wp_kses_post",
+        [
+            "\n<!--"
+        ],
+        "\n&lt;!--"
+    ],
+    [
+        "wp_kses_post",
+        [
+            "<a href=\"javascript:x\"><!-- wp:a {\"k\":[]} /-->"
+        ],
+        "<a href=\"x\"><!-- wp:a {\"k\":[]} /-->"
+    ],
+    [
+        "wp_kses_data",
+        [
+            "<!-- wp:list-item /-->"
+        ],
+        "<!-- wp:list-item /-->"
+    ],
+    [
+        "wp_kses_post",
+        [
+            "<!-- wp:paragraph  {\"x\":1}  --><!-- wp:a [1,2] /--><!-- wp:A --><!-- wp:paragraph  {\"x\":1}  --><!-- wp:template-part {\"tagName\":\"header\"} /--><!-- wp:A --><!-- wp:paragraph --></script>"
+        ],
+        "<!-- wp:A --><!-- wp:paragraph --><!-- /wp:paragraph --><!-- wp:a [1,2] /--><!-- wp:A --><!-- wp:paragraph {\"x\":1} --><!-- wp:template-part {\"tagName\":\"header\"} /--><!-- wp:A --><!-- wp:paragraph --><!-- /wp:paragraph --><!-- wp:paragraph {\"x\":1} --><!-- wp:a [1,2] /--><!-- wp:A --><!-- wp:paragraph  {\"x\":1}  --><!-- wp:template-part {\"tagName\":\"header\"} /--><!-- wp:A --><!-- wp:paragraph --><!-- /wp:paragraph -->"
+    ],
+    [
+        "wp_kses_post",
+        [
+            "<!-- wp:core/paragraph -->"
+        ],
+        "<!-- wp:paragraph /-->"
+    ],
+    [
+        "wp_kses",
+        [
+            "<!-- wp:core/paragraph -->",
+            "entities"
+        ],
+        "<!-- wp:paragraph /-->"
+    ],
+    [
+        "wp_kses_data",
+        [
+            "<!-- /wp:paragraph -->\n\n-->\n<!-- /wp:list --><!-- wp:a {\"0\":\"x\",\"1\":\"y\"} /--></script><!-- wp:a {\"<b>k</b>\":\"v\"} /--><!--wp:paragraph--><!-- wp:a {\"s\":\"x\\/y\"} /-->"
+        ],
+        "<!-- /wp:paragraph -->\n\n--&gt;\n<!-- /wp:list --><!-- wp:a {\"0\":\"x\",\"1\":\"y\"} /-->&lt;!-- wp:a {&quot;<b>k</b>\":\"v\"} /--&gt;<!--wp:paragraph--><!-- wp:a {\"s\":\"x\\/y\"} /-->"
+    ],
+    [
+        "wp_kses_post",
+        [
+            "<!-- /wp:x -->"
+        ],
+        "<!-- /wp:x -->"
+    ],
+    [
+        "wp_kses_post",
+        [
+            "<!-- wp:paragraph  {\"x\":1}  --><!-- wp:a {\"u\":\"\\u00e9 é 😀\"} /-->text</a><!-- wp:image {\"id\":1,\"url\":\"javascript:alert(1)\"} --><!-- wp:a {\"k\":{}} /--><!-- wp:a {bad json} /-->-->"
+        ],
+        "text</a><!-- wp:image {\"id\":1,\"url\":\"javascript:alert(1)\"} --><!-- wp:a {\"k\":[]} /--><!-- wp:a /-->--&gt;<!-- /wp:image --><!-- wp:paragraph {\"x\":1} --><!-- wp:a {\"u\":\"é é 😀\"} /-->text</a><!-- wp:image {\"id\":1,\"url\":\"javascript:alert(1)\"} --><!-- wp:a {\"k\":{}} /--><!-- wp:a {bad json} /-->--&gt;<!-- /wp:paragraph -->"
+    ],
+    [
+        "wp_kses_post",
+        [
+            "<!-- wp:a {\"s\":\"x\\/y\"} /--><!-- /wp:paragraph --><!-- wp:x/y {\"a\":\"<b>z</b><script>s</script>\"} /--><!-- wp:list --><!-- /wp:image --></p><!-- /wp:image --><!-- wp:a {\"s\":\"x\\/y\"} /--><p>"
+        ],
+        "<!-- wp:a {\"s\":\"x/y\"} /--><!-- /wp:paragraph -->&lt;!-- wp:x/y {&quot;a&quot;:&quot;<b>z</b>s\"} /--&gt;<!-- wp:list --><!-- /wp:image --></p><!-- /wp:image --><!-- wp:a {\"s\":\"x\\/y\"} /--><p>"
+    ],
+    [
+        "wp_kses_post",
+        [
+            "<!-- wp:a {\"k\":{\"0\":1,\"2\":3}} /-->"
+        ],
+        "<!-- wp:a {\"k\":{\"0\":1,\"2\":3}} /-->"
+    ],
+    [
+        "wp_kses",
+        [
+            "<!-- wp:a {\"k\":{\"0\":1,\"2\":3}} /-->",
+            "entities"
+        ],
+        "<!-- wp:a {\"k\":{\"0\":1,\"2\":3}} /-->"
+    ],
+    [
+        "wp_kses_data",
+        [
+            "<!-- /wp:core/paragraph --><b><p><!-- wp:a {\"k\":{}} /-->"
+        ],
+        "<!-- /wp:core/paragraph --><b><!-- wp:a {\"k\":{}} /-->"
+    ],
+    [
+        "wp_kses_post",
+        [
+            "<!-- wp:x/y {\"a\":\"<b>z</b><script>s</script>\"} /--><!-- wp:list --><!--wp:paragraph--><!-- wp:a {\"0\":\"x\",\"1\":\"y\"} /--><!-- wp:a {\"k\":{\"0\":1,\"2\":3}} /--><!-- wp:a {\"u\":\"\\u00e9 é 😀\"} /-->--->"
+        ],
+        "&lt;!-- wp:x/y {&quot;a&quot;:&quot;<b>z</b>s\"} /--&gt;<!-- wp:list --><!--wp:paragraph--><!-- wp:a [\"x\",\"y\"] /--><!-- wp:a {\"k\":{\"0\":1,\"2\":3}} /--><!-- wp:a {\"u\":\"é é 😀\"} /-->--&gt;<!-- /wp:list -->"
+    ],
+    [
+        "wp_kses_post",
+        [
+            "---><!-- wp:paragraph -->text<!-- wp:group {\"tagName\":\"div\",\"layout\":{\"type\":\"flex\"}} --><!-- /wp:group -->"
+        ],
+        "---&gt;<!-- wp:paragraph -->text<!-- wp:group {\"tagName\":\"div\",\"layout\":{\"type\":\"flex\"}} /--><!-- /wp:paragraph -->"
+    ],
+    [
+        "wp_kses_data",
+        [
+            "<!-- wp:paragraph --><!-- /wp:core/paragraph -->"
+        ],
+        "<!-- wp:paragraph /-->"
+    ],
+    [
+        "wp_kses_post",
+        [
+            "<!-- wp:core/template-part {\"tagName\":\"evil\"} /--><!-- wp:a {\"k\":{\"0\":1,\"2\":3}} /--></a><!-- wp:a {\"0\":\"x\",\"1\":\"y\"} /-->\n<script><!-- wp:a {\"0\":\"x\",\"1\":\"y\"} /--><!-- wp:a {} /-->"
+        ],
+        "<!-- wp:template-part {\"tagName\":\"\"} /--><!-- wp:a {\"k\":{\"0\":1,\"2\":3}} /--></a><!-- wp:a [\"x\",\"y\"] /-->\n<!-- wp:a [\"x\",\"y\"] /--><!-- wp:a /-->"
+    ],
+    [
+        "wp_kses",
+        [
+            "<!-- wp:core/template-part {\"tagName\":\"evil\"} /--><!-- wp:a {\"k\":{\"0\":1,\"2\":3}} /--></a><!-- wp:a {\"0\":\"x\",\"1\":\"y\"} /-->\n<script><!-- wp:a {\"0\":\"x\",\"1\":\"y\"} /--><!-- wp:a {} /-->",
+            "data"
+        ],
+        "<!-- wp:template-part {\"tagName\":\"\"} /--><!-- wp:a {\"k\":{\"0\":1,\"2\":3}} /--></a><!-- wp:a [\"x\",\"y\"] /-->\n<!-- wp:a [\"x\",\"y\"] /--><!-- wp:a /-->"
+    ],
+    [
+        "wp_kses_data",
+        [
+            "<!-- wp:group {\"tagName\":\"div\",\"layout\":{\"type\":\"flex\"}} --></p>text<!-- wp:a {\"n\":1.0,\"m\":1e3,\"b\":true,\"z\":null,\"l\":[1,\"<i>\"]} /--><!-- wp:paragraph --><!-- wp:a {\"u\":\"\\u00e9 é 😀\"} /--><!-- /wp:list -->"
+        ],
+        "<!-- wp:group {\"tagName\":\"div\",\"layout\":{\"type\":\"flex\"}} -->text&lt;!-- wp:a {&quot;n&quot;:1.0,&quot;m&quot;:1e3,&quot;b&quot;:true,&quot;z&quot;:null,&quot;l&quot;:[1,&quot;<i>\"]} /--&gt;<!-- wp:paragraph --><!-- wp:a {\"u\":\"é é 😀\"} /--><!-- /wp:paragraph --><!-- /wp:group -->"
+    ],
+    [
+        "wp_kses_post",
+        [
+            "<!-- wp:a {\"n\":1.0,\"m\":1e3,\"b\":true,\"z\":null,\"l\":[1,\"<i>\"]} /-->"
+        ],
+        "&lt;!-- wp:a {&quot;n&quot;:1.0,&quot;m&quot;:1e3,&quot;b&quot;:true,&quot;z&quot;:null,&quot;l&quot;:[1,&quot;<i>\"]} /--&gt;"
+    ],
+    [
+        "wp_kses_data",
+        [
+            "<!-- wp:list-item /--><!-- wp:paragraph  {\"x\":1}  --><!-- wp:list --><!-- /wp:image --><!-- wp:core/paragraph --><!-- wp:template-part {\"slug\":\"header\",\"tagName\":\"script\"} /--><!-- wp:a {\"n\":1.0,\"m\":1e3,\"b\":true,\"z\":null,\"l\":[1,\"<i>\"]} /-->"
+        ],
+        "<!-- wp:list-item /--><!-- wp:paragraph --><!-- wp:template-part {\"slug\":\"header\",\"tagName\":\"\"} /-->&lt;!-- wp:a {&quot;n&quot;:1.0,&quot;m&quot;:1e3,&quot;b&quot;:true,&quot;z&quot;:null,&quot;l&quot;:[1,&quot;<i>\"]} /--&gt;<!-- /wp:paragraph --><!-- wp:paragraph {\"x\":1} --><!-- wp:list /--><!-- wp:core/paragraph --><!-- wp:template-part {\"slug\":\"header\",\"tagName\":\"script\"} /-->&lt;!-- wp:a {&quot;n&quot;:1.0,&quot;m&quot;:1e3,&quot;b&quot;:true,&quot;z&quot;:null,&quot;l&quot;:[1,&quot;<i>\"]} /--&gt;<!-- /wp:paragraph -->"
+    ],
+    [
+        "wp_kses_post",
+        [
+            "<!-- wp:paragraph --><!-- wp:A -->---><!-- wp:a {\"s\":\"x\\/y\"} /--><p>"
+        ],
+        "<!-- wp:paragraph --><!-- wp:A -->--&gt;<!-- wp:a {\"s\":\"x/y\"} /--><p><!-- /wp:paragraph -->"
+    ],
+    [
+        "wp_kses_post",
+        [
+            "<!-- wp:image {\"id\":1,\"url\":\"javascript:alert(1)\"} --><!-- wp:a {\"n\":1.0,\"m\":1e3,\"b\":true,\"z\":null,\"l\":[1,\"<i>\"]} /-->"
+        ],
+        "<!-- wp:image {\"id\":1,\"url\":\"javascript:alert(1)\"} -->&lt;!-- wp:a {&quot;n&quot;:1.0,&quot;m&quot;:1e3,&quot;b&quot;:true,&quot;z&quot;:null,&quot;l&quot;:[1,&quot;<i>\"]} /--&gt;<!-- /wp:image -->"
+    ],
+    [
+        "wp_kses",
+        [
+            "<!-- wp:image {\"id\":1,\"url\":\"javascript:alert(1)\"} --><!-- wp:a {\"n\":1.0,\"m\":1e3,\"b\":true,\"z\":null,\"l\":[1,\"<i>\"]} /-->",
+            "entities"
+        ],
+        "<!-- wp:image {\"id\":1,\"url\":\"javascript:alert(1)\"} -->&lt;!-- wp:a {&quot;n&quot;:1.0,&quot;m&quot;:1e3,&quot;b&quot;:true,&quot;z&quot;:null,&quot;l&quot;:[1,&quot;\"]} /--&gt;<!-- /wp:image -->"
+    ],
+    [
+        "wp_kses_data",
+        [
+            "<!-- wp:list-item /-->"
+        ],
+        "<!-- wp:list-item /-->"
+    ],
+    [
+        "wp_kses_post",
+        [
+            "<!-- wp:A -->\n\n<!-- /wp:group --><!-- /wp:list --><b><!-- wp:list -->"
+        ],
+        "<!-- wp:A -->\n\n<!-- /wp:group --><!-- /wp:list --><b><!-- wp:list -->"
+    ],
+    [
+        "wp_kses_post",
+        [
+            "<!-- wp:core/template-part {\"tagName\":\"evil\"} /--><!--wp:paragraph--><!-- wp:template-part {\"slug\":\"header\",\"tagName\":\"script\"} /--><!--<!-- wp:a {\"<b>k</b>\":\"v\"} /--><!-- wp:A --><!-- wp:a {\"k\":\"a--b\\\\c\\\"d&e<f>\"} /-->"
+        ],
+        "<!-- wp:template-part {\"tagName\":\"\"} /--><!--wp:paragraph--><!-- wp:template-part {\"slug\":\"header\",\"tagName\":\"\"} /-->&lt;!--&lt;!-- wp:a {&quot;<b>k</b>\":\"v\"} /--&gt;<!-- wp:A -->&lt;!-- wp:a {&quot;k&quot;:&quot;a--b\\\\c\\&quot;d&amp;e\"} /--&gt;"
+    ],
+    [
+        "wp_kses_post",
+        [
+            "<!-- wp:template-part {\"tagName\":\"header\"} /--><!-- wp:a [1,2] /--><!--wp:paragraph--></a>"
+        ],
+        "<!-- wp:template-part {\"tagName\":\"header\"} /--><!-- wp:a [1,2] /--><!--wp:paragraph--></a>"
+    ],
+    [
+        "wp_kses_post",
+        [
+            "<b><!-- wp:list-item /--><!-- wp:image {\"id\":1,\"url\":\"javascript:alert(1)\"} -->text<!-- /wp:core/paragraph --><!-- /wp:image --><!-- /wp:image -->"
+        ],
+        "<b><!-- wp:list-item /--><!-- wp:image {\"id\":1,\"url\":\"javascript:alert(1)\"} -->text<!-- /wp:image --><!-- /wp:image --><!-- /wp:image -->"
+    ],
+    [
+        "wp_kses",
+        [
+            "<b><!-- wp:list-item /--><!-- wp:image {\"id\":1,\"url\":\"javascript:alert(1)\"} -->text<!-- /wp:core/paragraph --><!-- /wp:image --><!-- /wp:image -->",
+            "post"
+        ],
+        "<b><!-- wp:list-item /--><!-- wp:image {\"id\":1,\"url\":\"javascript:alert(1)\"} -->text<!-- /wp:image --><!-- /wp:image --><!-- /wp:image -->"
+    ],
+    [
+        "wp_kses_data",
+        [
+            "<!-- wp:a [1,2] /--><!-- wp:a {\"k\":{}} /--></p><!-- wp:a {bad json} /-->"
+        ],
+        "<!-- wp:a [1,2] /--><!-- wp:a {\"k\":[]} /--><!-- wp:a /-->"
+    ],
+    [
+        "wp_kses_post",
+        [
+            "</b><!-- wp:a {\"s\":\"x\\/y\"} /--></script><!-- wp:core/template-part {\"tagName\":\"evil\"} /--><!-- wp:a {} /--><!-- wp:x/y {\"a\":\"<b>z</b><script>s</script>\"} /--><!-- /wp:group --><!-- wp:a {\"<b>k</b>\":\"v\"} /--><b></a>"
+        ],
+        "</b><!-- wp:a {\"s\":\"x/y\"} /--><!-- wp:template-part {\"tagName\":\"\"} /--><!-- wp:a /-->&lt;!-- wp:x/y {&quot;a&quot;:&quot;<b>z</b>s\"} /--&gt;<!-- /wp:group -->&lt;!-- wp:a {&quot;<b>k</b>\":\"v\"} /--&gt;<b></a>"
+    ],
+    [
+        "wp_kses_data",
+        [
+            "<!-- wp:A --><!-- wp:x/y {\"a\":\"<b>z</b><script>s</script>\"} /--><!-- wp:a {\"u\":\"\\u00e9 é 😀\"} /--><!-- wp:a {\"n\":1.0,\"m\":1e3,\"b\":true,\"z\":null,\"l\":[1,\"<i>\"]} /--><!-- wp:a {\"n\":1.0,\"m\":1e3,\"b\":true,\"z\":null,\"l\":[1,\"<i>\"]} /--><!-- wp:a [1,2] /--><!-- /wp:paragraph --><!-- wp:x/y {\"a\":\"<b>z</b><script>s</script>\"} /--><!-- wp:a {\"u\":\"\\u00e9 é 😀\"} /-->text"
+        ],
+        "<!-- wp:A -->&lt;!-- wp:x/y {&quot;a&quot;:&quot;<b>z</b>s\"} /--&gt;<!-- wp:a {\"u\":\"é é 😀\"} /-->&lt;!-- wp:a {&quot;n&quot;:1.0,&quot;m&quot;:1e3,&quot;b&quot;:true,&quot;z&quot;:null,&quot;l&quot;:[1,&quot;<i>\"]} /--&gt;&lt;!-- wp:a {&quot;n&quot;:1.0,&quot;m&quot;:1e3,&quot;b&quot;:true,&quot;z&quot;:null,&quot;l&quot;:[1,&quot;<i>\"]} /--&gt;<!-- wp:a [1,2] /--><!-- /wp:paragraph -->&lt;!-- wp:x/y {&quot;a&quot;:&quot;<b>z</b>s\"} /--&gt;<!-- wp:a {\"u\":\"\\u00e9 é 😀\"} /-->text"
+    ],
+    [
+        "wp_kses_data",
+        [
+            "<!-- /wp:core/paragraph --><!-- wp:core/paragraph --><!-- wp:core/template-part {\"tagName\":\"evil\"} /--><!-- wp:a {\"s\":\"x\\/y\"} /-->"
+        ],
+        "<!-- /wp:core/paragraph --><!-- wp:core/paragraph --><!-- wp:core/template-part {\"tagName\":\"evil\"} /--><!-- wp:a {\"s\":\"x\\/y\"} /-->"
+    ],
+    [
+        "wp_kses_post",
+        [
+            "<!-- wp:list --><!-- /wp:group --><!-- wp:image {\"id\":1,\"url\":\"javascript:alert(1)\"} --><!-- x ----><!-- /wp:group -->\n---><!-- /wp:x --><!-- wp:a {} /-->"
+        ],
+        "<!-- wp:list /--><!-- wp:image {\"id\":1,\"url\":\"javascript:alert(1)\"} --><!-- x --><!-- /wp:image -->\n---&gt;<!-- /wp:x --><!-- wp:a {} /-->"
+    ],
+    [
+        "wp_kses",
+        [
+            "<!-- wp:list --><!-- /wp:group --><!-- wp:image {\"id\":1,\"url\":\"javascript:alert(1)\"} --><!-- x ----><!-- /wp:group -->\n---><!-- /wp:x --><!-- wp:a {} /-->",
+            "entities"
+        ],
+        "<!-- wp:list /--><!-- wp:image {\"id\":1,\"url\":\"javascript:alert(1)\"} --><!-- x --><!-- /wp:image -->\n---&gt;<!-- /wp:x --><!-- wp:a {} /-->"
+    ],
+    [
+        "wp_kses_post",
+        [
+            "<!-- wp:core/paragraph --><!-- /wp:paragraph --><b><!-- c ---><!-- wp:a {\"k\":[]} /--><!--<!-- wp:core/paragraph --><!-- /wp:paragraph --><!-- wp:list-item /--><!--wp:paragraph-->"
+        ],
+        "<!-- wp:paragraph /--><b><!-- c --><!-- wp:a {\"k\":[]} /-->&lt;!--<!-- wp:paragraph /--><!-- wp:list-item /--><!--wp:paragraph-->"
+    ],
+    [
+        "wp_kses_post",
+        [
+            "<!-- wp:x/y {\"a\":\"<b>z</b><script>s</script>\"} /--><!-- wp:a {} /--><!----><!-- /wp:group --><!-- wp:x/y {\"a\":\"<b>z</b><script>s</script>\"} /--><!-- wp:x/y {\"a\":\"<b>z</b><script>s</script>\"} /-->\n"
+        ],
+        "&lt;!-- wp:x/y {&quot;a&quot;:&quot;<b>z</b>s\"} /--&gt;<!-- wp:a /--><!--&gt; /wp:group -->&lt;!-- wp:x/y {&quot;a&quot;:&quot;<b>z</b>s\"} /--&gt;&lt;!-- wp:x/y {&quot;a&quot;:&quot;<b>z</b>s\"} /--&gt;\n"
+    ],
+    [
+        "wp_kses_data",
+        [
+            "<!-- wp:a [1,2] /--><!-- wp:core/paragraph --><!-- wp:a [1,2] /--><!-- wp:a [1,2] /--><!-- wp:a {\"k\":{}} /--><!-- /wp:group -->"
+        ],
+        "<!-- wp:a [1,2] /--><!-- wp:paragraph --><!-- wp:a [1,2] /--><!-- wp:a [1,2] /--><!-- wp:a {\"k\":[]} /--><!-- /wp:paragraph -->"
+    ],
+    [
+        "wp_kses_data",
+        [
+            "<!-- wp:image {\"id\":1,\"url\":\"javascript:alert(1)\"} --><!-- wp:a {\"k\":{\"0\":1,\"2\":3}} /--><b><!-- wp:x/y {\"a\":\"<b>z</b><script>s</script>\"} /-->text<!-- /wp:paragraph -->"
+        ],
+        "<!-- wp:image {\"id\":1,\"url\":\"javascript:alert(1)\"} --><!-- wp:a {\"k\":{\"0\":1,\"2\":3}} /--><b>&lt;!-- wp:x/y {&quot;a&quot;:&quot;<b>z</b>s\"} /--&gt;text<!-- /wp:image -->"
+    ],
+    [
+        "wp_kses_post",
+        [
+            "<!-- wp:paragraph --><!-- wp:A --><!-- /wp:x --><p><p><!-- /wp:list --><!-- wp:paragraph --><!-- wp:list-item /--><!-- wp:x/y {\"a\":\"<b>z</b><script>s</script>\"} /--><!-- wp:image {\"id\":1,\"url\":\"javascript:alert(1)\"} -->"
+        ],
+        "<!-- wp:paragraph --><!-- wp:A --><!-- /wp:paragraph --><p><p><!-- /wp:list --><!-- wp:paragraph --><!-- wp:list-item /-->&lt;!-- wp:x/y {&quot;a&quot;:&quot;<b>z</b>s\"} /--&gt;<!-- wp:image {\"id\":1,\"url\":\"javascript:alert(1)\"} -->"
+    ],
+    [
+        "wp_kses",
+        [
+            "<!-- wp:paragraph --><!-- wp:A --><!-- /wp:x --><p><p><!-- /wp:list --><!-- wp:paragraph --><!-- wp:list-item /--><!-- wp:x/y {\"a\":\"<b>z</b><script>s</script>\"} /--><!-- wp:image {\"id\":1,\"url\":\"javascript:alert(1)\"} -->",
+            "strip"
+        ],
+        "<!-- wp:paragraph --><!-- wp:A --><!-- /wp:paragraph --><!-- /wp:list --><!-- wp:paragraph --><!-- wp:list-item /-->&lt;!-- wp:x/y {&quot;a&quot;:&quot;zs\"} /--&gt;<!-- wp:image {\"id\":1,\"url\":\"javascript:alert(1)\"} -->"
+    ],
+    [
+        "wp_kses_post",
+        [
+            "text<!-- wp:a {} /-->---><p><!-- wp:a [1,2] /-->"
+        ],
+        "text<!-- wp:a /-->--&gt;<p><!-- wp:a [1,2] /-->"
+    ],
+    [
+        "wp_kses_post",
+        [
+            "\n\n\n\n\n<a href=\"javascript:x\"><!-- wp:image {\"id\":1,\"url\":\"javascript:alert(1)\"} --></script><script><!-- /wp:paragraph --><!--<!-- wp:list-item /-->"
+        ],
+        "\n\n\n\n\n<a href=\"x\"><!-- wp:image {\"id\":1,\"url\":\"javascript:alert(1)\"} --><!-- /wp:image -->&lt;!--<!-- wp:list-item /-->"
+    ],
+    [
+        "wp_kses_data",
+        [
+            "<!-- /wp:paragraph --><!-- wp:a {\"<b>k</b>\":\"v\"} /--><!-- wp:a {\"k\":[]} /--><!-- wp:group {\"tagName\":\"div\",\"layout\":{\"type\":\"flex\"}} --></b><!-- wp:A --><!-- /wp:x --></b>"
+        ],
+        "<!-- /wp:paragraph -->&lt;!-- wp:a {&quot;<b>k</b>\":\"v\"} /--&gt;<!-- wp:a {\"k\":[]} /--><!-- wp:group {\"tagName\":\"div\",\"layout\":{\"type\":\"flex\"}} --></b><!-- wp:A --><!-- /wp:x --></b>"
+    ],
+    [
+        "wp_kses_data",
+        [
+            "<!-- x ---->"
+        ],
+        "<!-- x -->"
+    ],
+    [
+        "wp_kses_post",
+        [
+            "<!-- wp:a {\"k\":{\"0\":1,\"2\":3}} /--><!-- wp:A --><!-- wp:a {\"0\":\"x\",\"1\":\"y\"} /-->"
+        ],
+        "<!-- wp:a {\"k\":{\"0\":1,\"2\":3}} /--><!-- wp:A --><!-- wp:a [\"x\",\"y\"] /-->"
+    ],
+    [
+        "wp_kses",
+        [
+            "<!-- wp:a {\"k\":{\"0\":1,\"2\":3}} /--><!-- wp:A --><!-- wp:a {\"0\":\"x\",\"1\":\"y\"} /-->",
+            "entities"
+        ],
+        "<!-- wp:a {\"k\":{\"0\":1,\"2\":3}} /--><!-- wp:A --><!-- wp:a [\"x\",\"y\"] /-->"
+    ],
+    [
+        "wp_kses_post",
+        [
+            "<!-- /wp:x -->\n</b><!-- wp:a {\"k\":\"a--b\\\\c\\\"d&e<f>\"} /-->--></p>"
+        ],
+        "<!-- /wp:x -->\n</b>&lt;!-- wp:a {&quot;k&quot;:&quot;a--b\\\\c\\&quot;d&amp;e\"} /--&gt;--&gt;</p>"
+    ],
+    [
+        "wp_kses_data",
+        [
+            "<!-- wp:a {\"0\":\"x\",\"1\":\"y\"} /--><!--wp:paragraph--> <!-- wp:a {\"0\":\"x\",\"1\":\"y\"} /--><!-- wp:a {\"n\":1.0,\"m\":1e3,\"b\":true,\"z\":null,\"l\":[1,\"<i>\"]} /-->"
+        ],
+        "<!-- wp:a [\"x\",\"y\"] /--><!--wp:paragraph--> <!-- wp:a [\"x\",\"y\"] /-->&lt;!-- wp:a {&quot;n&quot;:1.0,&quot;m&quot;:1e3,&quot;b&quot;:true,&quot;z&quot;:null,&quot;l&quot;:[1,&quot;<i>\"]} /--&gt;"
+    ],
+    [
+        "wp_kses_post",
+        [
+            "<!-- /wp:list -->--><!-- wp:a {\"n\":1.0,\"m\":1e3,\"b\":true,\"z\":null,\"l\":[1,\"<i>\"]} /--><!-- /wp:group -->"
+        ],
+        "<!-- /wp:list -->--&gt;&lt;!-- wp:a {&quot;n&quot;:1.0,&quot;m&quot;:1e3,&quot;b&quot;:true,&quot;z&quot;:null,&quot;l&quot;:[1,&quot;<i>\"]} /--&gt;<!-- /wp:group -->"
+    ],
+    [
+        "wp_kses_data",
+        [
+            "<!-- c ---><!-- wp:core/paragraph --><!-- wp:a {\"k\":{}} /--><!-- wp:x/y {\"a\":\"<b>z</b><script>s</script>\"} /--><!-- wp:a {\"u\":\"\\u00e9 é 😀\"} /--><!-- wp:template-part {\"tagName\":\"header\"} /--><!-- wp:group {\"tagName\":\"div\",\"layout\":{\"type\":\"flex\"}} -->\n"
+        ],
+        "<!-- wp:group {\"tagName\":\"div\",\"layout\":{\"type\":\"flex\"}} -->\n<!-- /wp:group --><!-- c --><!-- wp:paragraph --><!-- wp:a {\"k\":[]} /-->&lt;!-- wp:x/y {&quot;a&quot;:&quot;<b>z</b>s\"} /--&gt;<!-- wp:a {\"u\":\"é é 😀\"} /--><!-- wp:template-part {\"tagName\":\"\"} /--><!-- wp:group {\"tagName\":\"div\",\"layout\":{\"type\":\"flex\"}} -->\n<!-- /wp:paragraph -->"
+    ],
+    [
+        "wp_kses_data",
+        [
+            "<!-- wp:a {\"n\":1.0,\"m\":1e3,\"b\":true,\"z\":null,\"l\":[1,\"<i>\"]} /-->text<p><!--wp:paragraph--></script>"
+        ],
+        "&lt;!-- wp:a {&quot;n&quot;:1.0,&quot;m&quot;:1e3,&quot;b&quot;:true,&quot;z&quot;:null,&quot;l&quot;:[1,&quot;<i>\"]} /--&gt;text<!--wp:paragraph-->"
+    ],
+    [
+        "wp_kses",
+        [
+            "<!-- wp:a {\"n\":1.0,\"m\":1e3,\"b\":true,\"z\":null,\"l\":[1,\"<i>\"]} /-->text<p><!--wp:paragraph--></script>",
+            "post"
+        ],
+        "&lt;!-- wp:a {&quot;n&quot;:1.0,&quot;m&quot;:1e3,&quot;b&quot;:true,&quot;z&quot;:null,&quot;l&quot;:[1,&quot;<i>\"]} /--&gt;text<p><!--wp:paragraph-->"
+    ],
+    [
+        "wp_kses_post",
+        [
+            "\n--><!-- wp:x/y {\"a\":\"<b>z</b><script>s</script>\"} /--><!-- wp:core/paragraph --><!-- wp:a {\"u\":\"\\u00e9 é 😀\"} /--><!-- wp:list-item /--><!-- wp:core/paragraph --><!-- wp:a {\"k\":{\"0\":1,\"2\":3}} /--><!-- wp:a {\"k\":{}} /--><!-- wp:a {\"u\":\"\\u00e9 é 😀\"} /-->"
+        ],
+        "<!-- wp:paragraph --><!-- wp:a {\"k\":{\"0\":1,\"2\":3}} /--><!-- wp:a {\"k\":[]} /--><!-- wp:a {\"u\":\"é é 😀\"} /--><!-- /wp:paragraph -->\n--&gt;&lt;!-- wp:x/y {&quot;a&quot;:&quot;<b>z</b>s\"} /--&gt;<!-- wp:paragraph --><!-- wp:a {\"u\":\"é é 😀\"} /--><!-- wp:list-item /--><!-- wp:core/paragraph --><!-- wp:a {\"k\":{\"0\":1,\"2\":3}} /--><!-- wp:a {\"k\":{}} /--><!-- wp:a {\"u\":\"\\u00e9 é 😀\"} /--><!-- /wp:paragraph -->"
+    ],
+    [
+        "wp_kses_data",
+        [
+            "<!--<!-- wp:paragraph  {\"x\":1}  --><!-- wp:list --><!-- /wp:paragraph --><!-- wp:paragraph  {\"x\":1}  --><!-- /wp:group -->"
+        ],
+        "&lt;!--<!-- wp:paragraph {\"x\":1} --><!-- wp:list /--><!-- wp:paragraph {\"x\":1} /--><!-- /wp:paragraph -->"
+    ],
+    [
+        "wp_kses_data",
+        [
+            "<!-- wp:a {\"0\":\"x\",\"1\":\"y\"} /--><!-- /wp:paragraph --><!-- wp:a {\"u\":\"\\u00e9 é 😀\"} /--><!-- wp:a {\"k\":\"a--b\\\\c\\\"d&e<f>\"} /--><!-- wp:template-part {\"slug\":\"header\",\"tagName\":\"script\"} /--><!-- /wp:core/paragraph --><!--wp:paragraph--><!-- wp:group {\"tagName\":\"div\",\"layout\":{\"type\":\"flex\"}} -->"
+        ],
+        "<!-- wp:a [\"x\",\"y\"] /--><!-- /wp:paragraph --><!-- wp:a {\"u\":\"\\u00e9 é 😀\"} /-->&lt;!-- wp:a {&quot;k&quot;:&quot;a--b\\\\c\\&quot;d&amp;e\"} /--&gt;<!-- wp:template-part {\"slug\":\"header\",\"tagName\":\"script\"} /--><!-- /wp:core/paragraph --><!--wp:paragraph--><!-- wp:group {\"tagName\":\"div\",\"layout\":{\"type\":\"flex\"}} -->"
+    ],
+    [
+        "wp_kses_post",
+        [
+            "<!--wp:paragraph--><a href=\"javascript:x\">"
+        ],
+        "<!--wp:paragraph--><a href=\"x\">"
+    ],
+    [
+        "wp_kses_post",
+        [
+            "<!-- wp:x/y {\"a\":\"<b>z</b><script>s</script>\"} /--><!-- wp:a {\"k\":{\"0\":1,\"2\":3}} /--><!-- wp:a {\"0\":\"x\",\"1\":\"y\"} /--><!-- wp:a {\"0\":\"x\",\"1\":\"y\"} /--><b><!-- wp:a {bad json} /-->"
+        ],
+        "&lt;!-- wp:x/y {&quot;a&quot;:&quot;<b>z</b>s\"} /--&gt;<!-- wp:a {\"k\":{\"0\":1,\"2\":3}} /--><!-- wp:a [\"x\",\"y\"] /--><!-- wp:a [\"x\",\"y\"] /--><b><!-- wp:a /-->"
+    ],
+    [
+        "wp_kses",
+        [
+            "<!-- wp:x/y {\"a\":\"<b>z</b><script>s</script>\"} /--><!-- wp:a {\"k\":{\"0\":1,\"2\":3}} /--><!-- wp:a {\"0\":\"x\",\"1\":\"y\"} /--><!-- wp:a {\"0\":\"x\",\"1\":\"y\"} /--><b><!-- wp:a {bad json} /-->",
+            "strip"
+        ],
+        "&lt;!-- wp:x/y {&quot;a&quot;:&quot;zs\"} /--&gt;<!-- wp:a {\"k\":{\"0\":1,\"2\":3}} /--><!-- wp:a [\"x\",\"y\"] /--><!-- wp:a [\"x\",\"y\"] /--><!-- wp:a /-->"
+    ],
+    [
+        "wp_kses_post",
+        [
+            "<a href=\"javascript:x\"><!-- wp:a {\"k\":{}} /--><!-- wp:core/paragraph --><!-- wp:core/template-part {\"tagName\":\"evil\"} /--><!-- wp:a {\"<b>k</b>\":\"v\"} /--><!-- wp:a {\"u\":\"\\u00e9 é 😀\"} /--><!-- c ---><a href=\"javascript:x\">"
+        ],
+        "<a href=\"x\"><!-- wp:a {\"k\":[]} /--><!-- wp:paragraph --><!-- wp:template-part {\"tagName\":\"\"} /-->&lt;!-- wp:a {&quot;<b>k</b>\":\"v\"} /--&gt;<!-- wp:a {\"u\":\"é é 😀\"} /--><!-- c --><a href=\"x\"><!-- /wp:paragraph -->"
+    ],
+    [
+        "wp_kses_data",
+        [
+            "<script><!-- wp:A --><!-- wp:template-part {\"tagName\":\"header\"} /--></p><!-- wp:a {\"k\":[]} /--><!-- wp:a {\"<b>k</b>\":\"v\"} /--><!-- wp:image {\"id\":1,\"url\":\"javascript:alert(1)\"} -->text<!-- wp:a {} /-->"
+        ],
+        "<!-- wp:A --><!-- wp:template-part {\"tagName\":\"\"} /--><!-- wp:a {\"k\":[]} /-->&lt;!-- wp:a {&quot;<b>k</b>\":\"v\"} /--&gt;<!-- wp:image {\"id\":1,\"url\":\"javascript:alert(1)\"} -->text<!-- wp:a /--><!-- /wp:image -->"
+    ],
+    [
+        "wp_kses_post",
+        [
+            "\n\n\n<!-- wp:a {\"0\":\"x\",\"1\":\"y\"} /-->"
+        ],
+        "\n\n\n<!-- wp:a [\"x\",\"y\"] /-->"
+    ],
+    [
+        "wp_kses_post",
+        [
+            "<p>"
+        ],
+        "<p>"
+    ],
+    [
+        "wp_kses_post",
+        [
+            "<!-- wp:paragraph  {\"x\":1}  --><script>--->\n\n--><!-- wp:paragraph  {\"x\":1}  --><!-- wp:a {\"n\":1.0,\"m\":1e3,\"b\":true,\"z\":null,\"l\":[1,\"<i>\"]} /--><!-- /wp:image --><!-- wp:a {} /--><!-- wp:paragraph  {\"x\":1}  -->"
+        ],
+        "<!-- wp:paragraph {\"x\":1} /--><!-- wp:paragraph {\"x\":1} -->--&gt;\n\n--&gt;<!-- wp:paragraph {\"x\":1} -->&lt;!-- wp:a {&quot;n&quot;:1.0,&quot;m&quot;:1e3,&quot;b&quot;:true,&quot;z&quot;:null,&quot;l&quot;:[1,&quot;<i>\"]} /--&gt;<!-- /wp:paragraph --><!-- wp:a /--><!-- wp:paragraph  {\"x\":1}  --><!-- /wp:paragraph -->"
+    ],
+    [
+        "wp_kses",
+        [
+            "<!-- wp:paragraph  {\"x\":1}  --><script>--->\n\n--><!-- wp:paragraph  {\"x\":1}  --><!-- wp:a {\"n\":1.0,\"m\":1e3,\"b\":true,\"z\":null,\"l\":[1,\"<i>\"]} /--><!-- /wp:image --><!-- wp:a {} /--><!-- wp:paragraph  {\"x\":1}  -->",
+            "strip"
+        ],
+        "<!-- wp:paragraph {\"x\":1} /--><!-- wp:paragraph {\"x\":1} -->--&gt;\n\n--&gt;<!-- wp:paragraph {\"x\":1} -->&lt;!-- wp:a {&quot;n&quot;:1.0,&quot;m&quot;:1e3,&quot;b&quot;:true,&quot;z&quot;:null,&quot;l&quot;:[1,&quot;\"]} /--&gt;<!-- /wp:paragraph --><!-- wp:a /--><!-- wp:paragraph  {\"x\":1}  --><!-- /wp:paragraph -->"
+    ],
+    [
+        "wp_kses_post",
+        [
+            "<!-- wp:a {\"k\":\"a--b\\\\c\\\"d&e<f>\"} /--><p><!-- wp:image {\"id\":1,\"url\":\"javascript:alert(1)\"} --><!--"
+        ],
+        "&lt;!-- wp:a {&quot;k&quot;:&quot;a--b\\\\c\\&quot;d&amp;e\"} /--&gt;<p><!-- wp:image {\"id\":1,\"url\":\"javascript:alert(1)\"} -->&lt;!--<!-- /wp:image -->"
+    ],
+    [
+        "wp_kses_post",
+        [
+            "<!-- wp:a {bad json} /--><!-- wp:a {\"k\":{}} /--><!-- /wp:paragraph --><!-- c ---><script><!-- wp:image {\"id\":1,\"url\":\"javascript:alert(1)\"} -->"
+        ],
+        "<!-- wp:a /--><!-- wp:a {\"k\":[]} /--><!-- /wp:paragraph --><!-- c --><!-- wp:image {\"id\":1,\"url\":\"javascript:alert(1)\"} -->"
+    ],
+    [
+        "wp_kses_data",
+        [
+            "---></a>text<!-- wp:a {\"u\":\"\\u00e9 é 😀\"} /--></b><!-- /wp:paragraph --><!-- wp:a {\"n\":1.0,\"m\":1e3,\"b\":true,\"z\":null,\"l\":[1,\"<i>\"]} /--><!-- wp:x/y {\"a\":\"<b>z</b><script>s</script>\"} /-->"
+        ],
+        "---&gt;</a>text<!-- wp:a {\"u\":\"é é 😀\"} /--></b><!-- /wp:paragraph -->&lt;!-- wp:a {&quot;n&quot;:1.0,&quot;m&quot;:1e3,&quot;b&quot;:true,&quot;z&quot;:null,&quot;l&quot;:[1,&quot;<i>\"]} /--&gt;&lt;!-- wp:x/y {&quot;a&quot;:&quot;<b>z</b>s\"} /--&gt;"
+    ],
+    [
+        "wp_kses_post",
+        [
+            "<!-- wp:core/template-part {\"tagName\":\"evil\"} /-->"
+        ],
+        "<!-- wp:template-part {\"tagName\":\"\"} /-->"
+    ],
+    [
+        "wp_kses_post",
+        [
+            "<!-- wp:a {\"k\":{\"0\":1,\"2\":3}} /--><!-- /wp:group --><b><!-- wp:template-part {\"slug\":\"header\",\"tagName\":\"script\"} /--></script><!-- wp:a {} /-->"
+        ],
+        "<!-- wp:a {\"k\":{\"0\":1,\"2\":3}} /--><!-- /wp:group --><b><!-- wp:template-part {\"slug\":\"header\",\"tagName\":\"script\"} /--><!-- wp:a {} /-->"
+    ],
+    [
+        "wp_kses",
+        [
+            "<!-- wp:a {\"k\":{\"0\":1,\"2\":3}} /--><!-- /wp:group --><b><!-- wp:template-part {\"slug\":\"header\",\"tagName\":\"script\"} /--></script><!-- wp:a {} /-->",
+            "data"
+        ],
+        "<!-- wp:a {\"k\":{\"0\":1,\"2\":3}} /--><!-- /wp:group --><b><!-- wp:template-part {\"slug\":\"header\",\"tagName\":\"script\"} /--><!-- wp:a {} /-->"
+    ],
+    [
+        "wp_kses_post",
+        [
+            "<!-- /wp:list --><!-- wp:a {\"k\":[]} /--><!-- wp:image {\"id\":1,\"url\":\"javascript:alert(1)\"} --><!-- wp:a {\"<b>k</b>\":\"v\"} /-->\n</script></a><!-- wp:a {\"s\":\"x\\/y\"} /-->"
+        ],
+        "<!-- /wp:list --><!-- wp:a {\"k\":[]} /--><!-- wp:image {\"id\":1,\"url\":\"javascript:alert(1)\"} -->&lt;!-- wp:a {&quot;<b>k</b>\":\"v\"} /--&gt;\n</a><!-- wp:a {\"s\":\"x\\/y\"} /-->"
+    ],
+    [
+        "wp_kses_post",
+        [
+            "<!--wp:paragraph--><!-- wp:template-part {\"tagName\":\"header\"} /--></script><script></a><!-- wp:a {bad json} /--><!--<!-- /wp:x --><p>"
+        ],
+        "<!--wp:paragraph--><!-- wp:template-part {\"tagName\":\"header\"} /--></a><!-- wp:a /-->&lt;!--<!-- /wp:x --><p>"
+    ],
+    [
+        "wp_kses_data",
+        [
+            "<!--<!-- wp:template-part {\"slug\":\"header\",\"tagName\":\"script\"} /--><a href=\"javascript:x\"></script>"
+        ],
+        "&lt;!--<!-- wp:template-part {\"slug\":\"header\",\"tagName\":\"\"} /--><a href=\"x\">"
+    ],
+    [
+        "wp_kses_post",
+        [
+            "</b><!-- wp:a {\"0\":\"x\",\"1\":\"y\"} /-->text<a href=\"javascript:x\"><!-- wp:group {\"tagName\":\"div\",\"layout\":{\"type\":\"flex\"}} --><script><!-- wp:paragraph --><!-- wp:list-item /--><p><!-- /wp:paragraph -->"
+        ],
+        "</b><!-- wp:a [\"x\",\"y\"] /-->text<a href=\"x\"><!-- wp:group {\"tagName\":\"div\",\"layout\":{\"type\":\"flex\"}} --><!-- wp:paragraph --><!-- wp:list-item /--><p><!-- /wp:paragraph --><!-- /wp:group -->"
+    ],
+    [
+        "wp_kses_data",
+        [
+            "</script>"
+        ],
+        ""
+    ],
+    [
+        "wp_kses",
+        [
+            "</script>",
+            "strip"
+        ],
+        ""
+    ],
+    [
+        "wp_kses_data",
+        [
+            "<!-- wp:image {\"id\":1,\"url\":\"javascript:alert(1)\"} --><!-- wp:a {\"k\":[]} /--><!-- wp:template-part {\"tagName\":\"header\"} /--><!-- wp:x/y {\"a\":\"<b>z</b><script>s</script>\"} /--><a href=\"javascript:x\">\n\ntext</p>"
+        ],
+        "<!-- wp:image {\"id\":1,\"url\":\"javascript:alert(1)\"} --><!-- wp:a {\"k\":[]} /--><!-- wp:template-part {\"tagName\":\"\"} /-->&lt;!-- wp:x/y {&quot;a&quot;:&quot;<b>z</b>s\"} /--&gt;<a href=\"x\">\n\ntext<!-- /wp:image -->"
+    ],
+    [
+        "wp_kses_data",
+        [
+            "<b></b><!-- /wp:group -->--->"
+        ],
+        "<b></b><!-- /wp:group -->--&gt;"
+    ],
+    [
+        "wp_kses_post",
+        [
+            "</script>--><!-- /wp:image --><!-- wp:a {\"0\":\"x\",\"1\":\"y\"} /-->text<!-- wp:A --><!-- /wp:paragraph --><!-- wp:a {bad json} /-->"
+        ],
+        "--&gt;<!-- /wp:image --><!-- wp:a {\"0\":\"x\",\"1\":\"y\"} /-->text<!-- wp:A --><!-- /wp:paragraph --><!-- wp:a {bad json} /-->"
+    ],
+    [
+        "wp_kses_post",
+        [
+            "<!-- wp:core/paragraph -->"
+        ],
+        "<!-- wp:paragraph /-->"
+    ],
+    [
+        "wp_kses_data",
+        [
+            "<!-- wp:a {\"<b>k</b>\":\"v\"} /--><!-- wp:paragraph --><!-- wp:a {\"k\":{\"0\":1,\"2\":3}} /-->"
+        ],
+        "&lt;!-- wp:a {&quot;<b>k</b>\":\"v\"} /--&gt;<!-- wp:paragraph --><!-- wp:a {\"k\":{\"0\":1,\"2\":3}} /--><!-- /wp:paragraph -->"
+    ],
+    [
+        "wp_kses",
+        [
+            "<!-- wp:a {\"<b>k</b>\":\"v\"} /--><!-- wp:paragraph --><!-- wp:a {\"k\":{\"0\":1,\"2\":3}} /-->",
+            "post"
+        ],
+        "&lt;!-- wp:a {&quot;<b>k</b>\":\"v\"} /--&gt;<!-- wp:paragraph --><!-- wp:a {\"k\":{\"0\":1,\"2\":3}} /--><!-- /wp:paragraph -->"
+    ],
+    [
+        "wp_kses_post",
+        [
+            "<!-- wp:a {\"k\":\"a--b\\\\c\\\"d&e<f>\"} /--><!-- wp:A --></b><!-- /wp:image --></b><!-- wp:a {} /-->"
+        ],
+        "&lt;!-- wp:a {&quot;k&quot;:&quot;a--b\\\\c\\&quot;d&amp;e\"} /--&gt;<!-- wp:A --></b><!-- /wp:image --></b><!-- wp:a {} /-->"
+    ],
+    [
+        "wp_kses_data",
+        [
+            "<script><!-- wp:A -->"
+        ],
+        "<!-- wp:A -->"
+    ],
+    [
+        "wp_kses_data",
+        [
+            "<!-- wp:a {\"k\":[]} /--></script> <!-- /wp:paragraph -->"
+        ],
+        "<!-- wp:a {\"k\":[]} /--> <!-- /wp:paragraph -->"
+    ],
+    [
+        "wp_kses_post",
+        [
+            "</script><!-- wp:A --><!-- wp:template-part {\"tagName\":\"header\"} /--><a href=\"javascript:x\"><!-- wp:a {\"n\":1.0,\"m\":1e3,\"b\":true,\"z\":null,\"l\":[1,\"<i>\"]} /--><!--wp:paragraph--><a href=\"javascript:x\">"
+        ],
+        "<!-- wp:A --><!-- wp:template-part {\"tagName\":\"header\"} /--><a href=\"x\">&lt;!-- wp:a {&quot;n&quot;:1.0,&quot;m&quot;:1e3,&quot;b&quot;:true,&quot;z&quot;:null,&quot;l&quot;:[1,&quot;<i>\"]} /--&gt;<!--wp:paragraph--><a href=\"x\">"
+    ],
+    [
+        "wp_kses_post",
+        [
+            "</script><!-- wp:a {\"n\":1.0,\"m\":1e3,\"b\":true,\"z\":null,\"l\":[1,\"<i>\"]} /--><a href=\"javascript:x\"><!-- wp:A -->"
+        ],
+        "&lt;!-- wp:a {&quot;n&quot;:1.0,&quot;m&quot;:1e3,&quot;b&quot;:true,&quot;z&quot;:null,&quot;l&quot;:[1,&quot;<i>\"]} /--&gt;<a href=\"x\"><!-- wp:A -->"
+    ],
+    [
+        "wp_kses",
+        [
+            "</script><!-- wp:a {\"n\":1.0,\"m\":1e3,\"b\":true,\"z\":null,\"l\":[1,\"<i>\"]} /--><a href=\"javascript:x\"><!-- wp:A -->",
+            "entities"
+        ],
+        "&lt;!-- wp:a {&quot;n&quot;:1.0,&quot;m&quot;:1e3,&quot;b&quot;:true,&quot;z&quot;:null,&quot;l&quot;:[1,&quot;\"]} /--&gt;<!-- wp:A -->"
+    ],
+    [
+        "wp_kses_data",
+        [
+            "<!-- wp:a [1,2] /--><!--wp:paragraph--><!-- c ---><!-- wp:core/template-part {\"tagName\":\"evil\"} /-->"
+        ],
+        "<!-- wp:a [1,2] /--><!--wp:paragraph--><!-- c --><!-- wp:template-part {\"tagName\":\"\"} /-->"
+    ],
+    [
+        "wp_kses_data",
+        [
+            "--><!-- wp:a {\"0\":\"x\",\"1\":\"y\"} /--><!-- wp:a {\"n\":1.0,\"m\":1e3,\"b\":true,\"z\":null,\"l\":[1,\"<i>\"]} /--><!-- wp:a {\"0\":\"x\",\"1\":\"y\"} /--><!-- /wp:image --><!-- /wp:group --><!-- wp:a {\"k\":\"a--b\\\\c\\\"d&e<f>\"} /--><!-- /wp:group --><!-- wp:a {} /--><!-- wp:image {\"id\":1,\"url\":\"javascript:alert(1)\"} -->"
+        ],
+        "--&gt;<!-- wp:a [\"x\",\"y\"] /-->&lt;!-- wp:a {&quot;n&quot;:1.0,&quot;m&quot;:1e3,&quot;b&quot;:true,&quot;z&quot;:null,&quot;l&quot;:[1,&quot;<i>\"]} /--&gt;<!-- wp:a [\"x\",\"y\"] /--><!-- /wp:image --><!-- /wp:group -->&lt;!-- wp:a {&quot;k&quot;:&quot;a--b\\\\c\\&quot;d&amp;e\"} /--&gt;<!-- /wp:group --><!-- wp:a {} /--><!-- wp:image {\"id\":1,\"url\":\"javascript:alert(1)\"} -->"
+    ],
+    [
+        "wp_kses_data",
+        [
+            "<!-- /wp:image --> text<a href=\"javascript:x\"><!-- wp:a {\"k\":{}} /--><!-- /wp:group --><!-- wp:a {\"0\":\"x\",\"1\":\"y\"} /-->"
+        ],
+        "<!-- /wp:image --> text<a href=\"x\"><!-- wp:a {\"k\":{}} /--><!-- /wp:group --><!-- wp:a {\"0\":\"x\",\"1\":\"y\"} /-->"
+    ],
+    [
+        "wp_kses_post",
+        [
+            "<!-- /wp:image -->"
+        ],
+        "<!-- /wp:image -->"
+    ],
+    [
+        "wp_kses_post",
+        [
+            "<!-- wp:a {\"k\":{\"0\":1,\"2\":3}} /--><!-- c ---><!-- x ----><!-- wp:group {\"tagName\":\"div\",\"layout\":{\"type\":\"flex\"}} --><!-- wp:a {\"k\":{}} /--><script><!--wp:paragraph-->---><script><!-- wp:a {\"k\":{\"0\":1,\"2\":3}} /-->"
+        ],
+        "<!-- wp:a {\"k\":{\"0\":1,\"2\":3}} /--><!-- c --><!-- x --><!-- wp:group {\"tagName\":\"div\",\"layout\":{\"type\":\"flex\"}} --><!-- wp:a {\"k\":[]} /--><!--wp:paragraph-->--&gt;<!-- wp:a {\"k\":{\"0\":1,\"2\":3}} /--><!-- /wp:group -->"
+    ],
+    [
+        "wp_kses",
+        [
+            "<!-- wp:a {\"k\":{\"0\":1,\"2\":3}} /--><!-- c ---><!-- x ----><!-- wp:group {\"tagName\":\"div\",\"layout\":{\"type\":\"flex\"}} --><!-- wp:a {\"k\":{}} /--><script><!--wp:paragraph-->---><script><!-- wp:a {\"k\":{\"0\":1,\"2\":3}} /-->",
+            "strip"
+        ],
+        "<!-- wp:a {\"k\":{\"0\":1,\"2\":3}} /--><!-- c --><!-- x --><!-- wp:group {\"tagName\":\"div\",\"layout\":{\"type\":\"flex\"}} --><!-- wp:a {\"k\":[]} /--><!--wp:paragraph-->--&gt;<!-- wp:a {\"k\":{\"0\":1,\"2\":3}} /--><!-- /wp:group -->"
+    ],
+    [
+        "wp_kses_post",
+        [
+            "<!-- /wp:image --><!-- /wp:paragraph --><!-- wp:core/paragraph --></a><!-- wp:A --><script><!-- wp:list --><b>"
+        ],
+        "<!-- /wp:image --><!-- /wp:paragraph --><!-- wp:core/paragraph --></a><!-- wp:A --><!-- wp:list --><b>"
+    ],
+    [
+        "wp_kses_post",
+        [
+            "<!-- wp:core/template-part {\"tagName\":\"evil\"} /--><!-- wp:group {\"tagName\":\"div\",\"layout\":{\"type\":\"flex\"}} --><!-- wp:a {\"n\":1.0,\"m\":1e3,\"b\":true,\"z\":null,\"l\":[1,\"<i>\"]} /--><!-- wp:core/template-part {\"tagName\":\"evil\"} /-->"
+        ],
+        "<!-- wp:template-part {\"tagName\":\"\"} /--><!-- wp:group {\"tagName\":\"div\",\"layout\":{\"type\":\"flex\"}} -->&lt;!-- wp:a {&quot;n&quot;:1.0,&quot;m&quot;:1e3,&quot;b&quot;:true,&quot;z&quot;:null,&quot;l&quot;:[1,&quot;<i>\"]} /--&gt;<!-- wp:template-part {\"tagName\":\"\"} /--><!-- /wp:group -->"
+    ],
+    [
+        "wp_kses_post",
+        [
+            "<!-- wp:a {\"k\":{\"0\":1,\"2\":3}} /--><!-- /wp:image --><!-- /wp:list --><!-- /wp:core/paragraph --><!-- /wp:group -->"
+        ],
+        "<!-- wp:a {\"k\":{\"0\":1,\"2\":3}} /--><!-- /wp:image --><!-- /wp:list --><!-- /wp:core/paragraph --><!-- /wp:group -->"
+    ],
+    [
+        "wp_kses_data",
+        [
+            "<!-- wp:x/y {\"a\":\"<b>z</b><script>s</script>\"} /--><!-- /wp:image -->--></p>\n\n <script><!-- c --->"
+        ],
+        "&lt;!-- wp:x/y {&quot;a&quot;:&quot;<b>z</b>s\"} /--&gt;<!-- /wp:image -->--&gt;\n\n <!-- c -->"
+    ],
+    [
+        "wp_kses_post",
+        [
+            "<!-- wp:list-item /--><!-- x ----><!-- wp:paragraph --><!--wp:paragraph-->"
+        ],
+        "<!-- wp:list-item /--><!-- x --><!-- wp:paragraph --><!--wp:paragraph--><!-- /wp:paragraph -->"
+    ],
+    [
+        "wp_kses",
+        [
+            "<!-- wp:list-item /--><!-- x ----><!-- wp:paragraph --><!--wp:paragraph-->",
+            "strip"
+        ],
+        "<!-- wp:list-item /--><!-- x --><!-- wp:paragraph --><!--wp:paragraph--><!-- /wp:paragraph -->"
+    ],
+    [
+        "wp_kses_post",
+        [
+            "<!-- wp:core/template-part {\"tagName\":\"evil\"} /-->text\n\n<!-- x ---->"
+        ],
+        "<!-- wp:template-part {\"tagName\":\"\"} /-->text\n\n<!-- x -->"
+    ],
+    [
+        "wp_kses_post",
+        [
+            "</p><!-- wp:a {\"0\":\"x\",\"1\":\"y\"} /--><!-- wp:list-item /--><!-- wp:template-part {\"tagName\":\"header\"} /--><!-- /wp:image --><script>"
+        ],
+        "</p><!-- wp:a [\"x\",\"y\"] /--><!-- wp:list-item /--><!-- wp:template-part {\"tagName\":\"header\"} /--><!-- /wp:image -->"
+    ],
+    [
+        "wp_kses_post",
+        [
+            "<!-- wp:image {\"id\":1,\"url\":\"javascript:alert(1)\"} --><!-- wp:a {\"k\":{}} /--><!--wp:paragraph--></p><!-- wp:list --><!-- wp:list-item /-->"
+        ],
+        "<!--wp:paragraph--></p><!-- wp:list --><!-- wp:list-item /--><!-- /wp:list --><!-- wp:image {\"id\":1,\"url\":\"javascript:alert(1)\"} --><!-- wp:a {\"k\":[]} /--><!--wp:paragraph--></p><!-- wp:list --><!-- wp:list-item /--><!-- /wp:image -->"
+    ],
+    [
+        "wp_kses_post",
+        [
+            "<!-- /wp:list -->---><!-- wp:a {bad json} /--><!-- wp:a {\"u\":\"\\u00e9 é 😀\"} /--><!-- wp:group {\"tagName\":\"div\",\"layout\":{\"type\":\"flex\"}} --><!-- wp:a [1,2] /--><!-- wp:a [1,2] /--><!-- wp:template-part {\"tagName\":\"header\"} /--></p>"
+        ],
+        "<!-- /wp:list -->--&gt;<!-- wp:a {bad json} /--><!-- wp:a {\"u\":\"\\u00e9 é 😀\"} /--><!-- wp:group {\"tagName\":\"div\",\"layout\":{\"type\":\"flex\"}} --><!-- wp:a [1,2] /--><!-- wp:a [1,2] /--><!-- wp:template-part {\"tagName\":\"header\"} /--></p>"
+    ],
+    [
+        "wp_kses_post",
+        [
+            "<a href=\"javascript:x\"><!-- wp:a {\"k\":[]} /--><!-- x ----> <!-- wp:core/template-part {\"tagName\":\"evil\"} /--></p>"
+        ],
+        "<a href=\"x\"><!-- wp:a {\"k\":[]} /--><!-- x --> <!-- wp:template-part {\"tagName\":\"\"} /--></p>"
+    ],
+    [
+        "wp_kses",
+        [
+            "<a href=\"javascript:x\"><!-- wp:a {\"k\":[]} /--><!-- x ----> <!-- wp:core/template-part {\"tagName\":\"evil\"} /--></p>",
+            "entities"
+        ],
+        "<!-- wp:a {\"k\":[]} /--><!-- x --> <!-- wp:template-part {\"tagName\":\"\"} /-->"
+    ],
+    [
+        "wp_kses_data",
+        [
+            "---><!--"
+        ],
+        "---&gt;&lt;!--"
+    ],
+    [
+        "wp_kses_post",
+        [
+            "<!-- wp:paragraph --><!-- c --->"
+        ],
+        "<!-- wp:paragraph --><!-- c --><!-- /wp:paragraph -->"
+    ],
+    [
+        "wp_kses_post",
+        [
+            "<!-- /wp:core/paragraph --><!-- wp:a {\"<b>k</b>\":\"v\"} /--><!-- wp:a {\"u\":\"\\u00e9 é 😀\"} /--><!-- /wp:x --><!-----><!-- wp:a {\"n\":1.0,\"m\":1e3,\"b\":true,\"z\":null,\"l\":[1,\"<i>\"]} /--><!-- /wp:x --></p><!-- wp:list -->"
+        ],
+        "<!-- /wp:core/paragraph -->&lt;!-- wp:a {&quot;<b>k</b>\":\"v\"} /--&gt;<!-- wp:a {\"u\":\"\\u00e9 é 😀\"} /--><!-- /wp:x --><!--&gt;&lt;!- wp:a {&quot;n&quot;:1.0,&quot;m&quot;:1e3,&quot;b&quot;:true,&quot;z&quot;:null,&quot;l&quot;:[1,&quot;<i>\"]} /--><!-- /wp:x --></p><!-- wp:list -->"
+    ],
+    [
+        "wp_kses_post",
+        [
+            "<!-- wp:x/y {\"a\":\"<b>z</b><script>s</script>\"} /--><p><script></b><!-- wp:paragraph  {\"x\":1}  --><!-- wp:a {\"n\":1.0,\"m\":1e3,\"b\":true,\"z\":null,\"l\":[1,\"<i>\"]} /--><!-- wp:a {\"k\":[]} /--><!-- wp:group {\"tagName\":\"div\",\"layout\":{\"type\":\"flex\"}} --></p>"
+        ],
+        "<!-- wp:group {\"tagName\":\"div\",\"layout\":{\"type\":\"flex\"}} --></p><!-- /wp:group -->&lt;!-- wp:x/y {&quot;a&quot;:&quot;<b>z</b>s\"} /--&gt;<p></b><!-- wp:paragraph {\"x\":1} -->&lt;!-- wp:a {&quot;n&quot;:1.0,&quot;m&quot;:1e3,&quot;b&quot;:true,&quot;z&quot;:null,&quot;l&quot;:[1,&quot;<i>\"]} /--&gt;<!-- wp:a {\"k\":[]} /--><!-- wp:group {\"tagName\":\"div\",\"layout\":{\"type\":\"flex\"}} --></p><!-- /wp:paragraph -->"
+    ],
+    [
+        "wp_kses_post",
+        [
+            "<!-- wp:group {\"tagName\":\"div\",\"layout\":{\"type\":\"flex\"}} -->"
+        ],
+        "<!-- wp:group {\"tagName\":\"div\",\"layout\":{\"type\":\"flex\"}} /-->"
+    ],
+    [
+        "wp_kses",
+        [
+            "<!-- wp:group {\"tagName\":\"div\",\"layout\":{\"type\":\"flex\"}} -->",
+            "strip"
+        ],
+        "<!-- wp:group {\"tagName\":\"div\",\"layout\":{\"type\":\"flex\"}} /-->"
+    ],
+    [
+        "wp_kses_post",
+        [
+            "<!-- wp:a {bad json} /-->\n</p><script>"
+        ],
+        "<!-- wp:a /-->\n</p>"
+    ],
+    [
+        "wp_kses_data",
+        [
+            "<!-- wp:paragraph  {\"x\":1}  --><p><!-- wp:paragraph --><!-- /wp:image -->"
+        ],
+        "<!-- wp:paragraph {\"x\":1} --><!-- wp:paragraph /--><!-- /wp:paragraph -->"
+    ],
+    [
+        "wp_kses_data",
+        [
+            "<!-- wp:a {\"u\":\"\\u00e9 é 😀\"} /-->---></a><a href=\"javascript:x\"><script>"
+        ],
+        "<!-- wp:a {\"u\":\"é é 😀\"} /-->--&gt;</a><a href=\"x\">"
+    ],
+    [
+        "wp_kses_post",
+        [
+            "<!-- wp:list --><!-- /wp:image --><!--wp:paragraph-->\n<!-- wp:paragraph  {\"x\":1}  --><!-- wp:x/y {\"a\":\"<b>z</b><script>s</script>\"} /--></a><!-- wp:list-item /--><!-- /wp:x -->"
+        ],
+        "<!-- wp:list /--><!--wp:paragraph-->\n<!-- wp:paragraph {\"x\":1} -->&lt;!-- wp:x/y {&quot;a&quot;:&quot;<b>z</b>s\"} /--&gt;</a><!-- wp:list-item /--><!-- /wp:paragraph -->"
+    ],
+    [
+        "wp_kses_post",
+        [
+            "<!-- wp:template-part {\"tagName\":\"header\"} /--><p><b><!-- wp:template-part {\"tagName\":\"header\"} /--></b><a href=\"javascript:x\"><!-- wp:A -->"
+        ],
+        "<!-- wp:template-part {\"tagName\":\"header\"} /--><p><b><!-- wp:template-part {\"tagName\":\"header\"} /--></b><a href=\"x\"><!-- wp:A -->"
+    ],
+    [
+        "wp_kses",
+        [
+            "<!-- wp:template-part {\"tagName\":\"header\"} /--><p><b><!-- wp:template-part {\"tagName\":\"header\"} /--></b><a href=\"javascript:x\"><!-- wp:A -->",
+            "strip"
+        ],
+        "<!-- wp:template-part {\"tagName\":\"\"} /--><!-- wp:template-part {\"tagName\":\"\"} /--><!-- wp:A -->"
+    ],
+    [
+        "wp_kses_data",
+        [
+            "</b>text<!-- wp:a {\"s\":\"x\\/y\"} /--></script></p><!-- wp:list-item /--><!--"
+        ],
+        "</b>text<!-- wp:a {\"s\":\"x/y\"} /--><!-- wp:list-item /-->&lt;!--"
+    ],
+    [
+        "wp_kses_data",
+        [
+            "<!-- wp:a {\"s\":\"x\\/y\"} /--><b><!-- wp:paragraph  {\"x\":1}  --><!-- wp:a {\"u\":\"\\u00e9 é 😀\"} /--></a><!-- wp:a {\"s\":\"x\\/y\"} /--><!-- /wp:x --><!-- wp:a {\"k\":{}} /--><!-- wp:a [1,2] /-->"
+        ],
+        "<!-- wp:a {\"s\":\"x/y\"} /--><b><!-- wp:paragraph {\"x\":1} --><!-- wp:a {\"u\":\"é é 😀\"} /--></a><!-- wp:a {\"s\":\"x/y\"} /--><!-- /wp:paragraph --><!-- wp:a {\"k\":[]} /--><!-- wp:a [1,2] /-->"
+    ],
+    [
+        "wp_kses_post",
+        [
+            "<!-- wp:paragraph -->"
+        ],
+        "<!-- wp:paragraph /-->"
+    ],
+    [
+        "wp_kses_post",
+        [
+            "<!-- wp:core/paragraph --><!--wp:paragraph--><!-- wp:template-part {\"tagName\":\"header\"} /-->text<!-- wp:a {\"k\":{\"0\":1,\"2\":3}} /--><p><!-- /wp:core/paragraph -->--><!-- wp:a [1,2] /--></p>"
+        ],
+        "<!-- wp:paragraph --><!--wp:paragraph--><!-- wp:template-part {\"tagName\":\"header\"} /-->text<!-- wp:a {\"k\":{\"0\":1,\"2\":3}} /--><p><!-- /wp:paragraph -->--&gt;<!-- wp:a [1,2] /--></p>"
+    ],
+    [
+        "wp_kses_post",
+        [
+            "<!-- wp:a {} /-->--><!-- wp:x/y {\"a\":\"<b>z</b><script>s</script>\"} /--><!-- wp:a {\"<b>k</b>\":\"v\"} /--> <!-- wp:a {} /--><b><!-- wp:a {bad json} /--><!-- wp:a {\"k\":\"a--b\\\\c\\\"d&e<f>\"} /--><!-- wp:core/paragraph -->"
+        ],
+        "<!-- wp:a /-->--&gt;&lt;!-- wp:x/y {&quot;a&quot;:&quot;<b>z</b>s\"} /--&gt;&lt;!-- wp:a {&quot;<b>k</b>\":\"v\"} /--&gt; <!-- wp:a /--><b><!-- wp:a /-->&lt;!-- wp:a {&quot;k&quot;:&quot;a--b\\\\c\\&quot;d&amp;e\"} /--&gt;<!-- wp:paragraph /-->"
+    ],
+    [
+        "wp_kses",
+        [
+            "<!-- wp:a {} /-->--><!-- wp:x/y {\"a\":\"<b>z</b><script>s</script>\"} /--><!-- wp:a {\"<b>k</b>\":\"v\"} /--> <!-- wp:a {} /--><b><!-- wp:a {bad json} /--><!-- wp:a {\"k\":\"a--b\\\\c\\\"d&e<f>\"} /--><!-- wp:core/paragraph -->",
+            "strip"
+        ],
+        "<!-- wp:a /-->--&gt;&lt;!-- wp:x/y {&quot;a&quot;:&quot;zs\"} /--&gt;&lt;!-- wp:a {&quot;k\":\"v\"} /--&gt; <!-- wp:a /--><!-- wp:a /-->&lt;!-- wp:a {&quot;k&quot;:&quot;a--b\\\\c\\&quot;d&amp;e\"} /--&gt;<!-- wp:paragraph /-->"
+    ],
+    [
+        "wp_kses_data",
+        [
+            "<!-- wp:template-part {\"slug\":\"header\",\"tagName\":\"script\"} /--><!-- wp:a {\"k\":\"a--b\\\\c\\\"d&e<f>\"} /--><!-- wp:list-item /--><!-- wp:a {\"k\":{}} /--><!-- wp:group {\"tagName\":\"div\",\"layout\":{\"type\":\"flex\"}} --><!-- /wp:core/paragraph --><!-- wp:A -->text"
+        ],
+        "<!-- wp:template-part {\"slug\":\"header\",\"tagName\":\"\"} /-->&lt;!-- wp:a {&quot;k&quot;:&quot;a--b\\\\c\\&quot;d&amp;e\"} /--&gt;<!-- wp:list-item /--><!-- wp:a {\"k\":[]} /--><!-- wp:group {\"tagName\":\"div\",\"layout\":{\"type\":\"flex\"}} /--><!-- wp:A -->text"
+    ],
+    [
+        "wp_kses_data",
+        [
+            "<!-- wp:a {\"n\":1.0,\"m\":1e3,\"b\":true,\"z\":null,\"l\":[1,\"<i>\"]} /--><!-- /wp:core/paragraph -->"
+        ],
+        "&lt;!-- wp:a {&quot;n&quot;:1.0,&quot;m&quot;:1e3,&quot;b&quot;:true,&quot;z&quot;:null,&quot;l&quot;:[1,&quot;<i>\"]} /--&gt;<!-- /wp:core/paragraph -->"
+    ],
+    [
+        "wp_kses_data",
+        [
+            "<!-- wp:template-part {\"slug\":\"header\",\"tagName\":\"script\"} /--><!-- wp:group {\"tagName\":\"div\",\"layout\":{\"type\":\"flex\"}} --><!-- x ---->\n<!-- /wp:group --><!-- /wp:x -->text\n\n<!-- wp:list-item /-->"
+        ],
+        "<!-- wp:template-part {\"slug\":\"header\",\"tagName\":\"\"} /--><!-- wp:group {\"tagName\":\"div\",\"layout\":{\"type\":\"flex\"}} --><!-- x -->\n<!-- /wp:group --><!-- /wp:x -->text\n\n<!-- wp:list-item /-->"
+    ],
+    [
+        "wp_kses_data",
+        [
+            "<!-- wp:a {\"k\":{\"0\":1,\"2\":3}} /-->text<!-- x ----><!-- wp:a [1,2] /--></script><!-- /wp:group --><!-- wp:a {\"s\":\"x\\/y\"} /--><!-- wp:a {} /--><!-- /wp:group --><!-- wp:a {\"k\":\"a--b\\\\c\\\"d&e<f>\"} /-->"
+        ],
+        "<!-- wp:a {\"k\":{\"0\":1,\"2\":3}} /-->text<!-- x --><!-- wp:a [1,2] /--><!-- /wp:group --><!-- wp:a {\"s\":\"x\\/y\"} /--><!-- wp:a {} /--><!-- /wp:group -->&lt;!-- wp:a {&quot;k&quot;:&quot;a--b\\\\c\\&quot;d&amp;e\"} /--&gt;"
+    ],
+    [
+        "wp_kses_post",
+        [
+            "<script><!--"
+        ],
+        "&lt;!--"
+    ],
+    [
+        "wp_kses",
+        [
+            "<script><!--",
+            "post"
+        ],
+        "&lt;!--"
+    ],
+    [
+        "wp_kses_post",
+        [
+            "<!-- wp:a {\"u\":\"\\u00e9 é 😀\"} /--><!-- wp:A --><!-- wp:a {\"k\":{\"0\":1,\"2\":3}} /--><!-- wp:a {} /--><!-- wp:list -->"
+        ],
+        "<!-- wp:a {\"u\":\"é é 😀\"} /--><!-- wp:A --><!-- wp:a {\"k\":{\"0\":1,\"2\":3}} /--><!-- wp:a /--><!-- wp:list /-->"
+    ],
+    [
+        "wp_kses_post",
+        [
+            "<!-- wp:a {\"0\":\"x\",\"1\":\"y\"} /--><!--wp:paragraph--><!-- wp:a {\"u\":\"\\u00e9 é 😀\"} /--><!-- wp:a {\"k\":\"a--b\\\\c\\\"d&e<f>\"} /--><!-- wp:a {\"0\":\"x\",\"1\":\"y\"} /--><!-- wp:a {\"k\":\"a--b\\\\c\\\"d&e<f>\"} /--><script><!-- wp:paragraph  {\"x\":1}  --><!-- wp:a {\"0\":\"x\",\"1\":\"y\"} /--><!-- wp:a {\"k\":{\"0\":1,\"2\":3}} /-->"
+        ],
+        "<!-- wp:a [\"x\",\"y\"] /--><!--wp:paragraph--><!-- wp:a {\"u\":\"é é 😀\"} /-->&lt;!-- wp:a {&quot;k&quot;:&quot;a--b\\\\c\\&quot;d&amp;e\"} /--&gt;<!-- wp:a [\"x\",\"y\"] /-->&lt;!-- wp:a {&quot;k&quot;:&quot;a--b\\\\c\\&quot;d&amp;e\"} /--&gt;<!-- wp:paragraph {\"x\":1} --><!-- wp:a [\"x\",\"y\"] /--><!-- wp:a {\"k\":{\"0\":1,\"2\":3}} /--><!-- /wp:paragraph -->"
+    ],
+    [
+        "wp_kses_data",
+        [
+            "<!-- wp:paragraph -->"
+        ],
+        "<!-- wp:paragraph /-->"
+    ],
+    [
+        "wp_kses_post",
+        [
+            " <!-- /wp:paragraph --><!-- wp:A --><!-- wp:core/paragraph --><!-- /wp:image -->"
+        ],
+        " <!-- /wp:paragraph --><!-- wp:A --><!-- wp:core/paragraph --><!-- /wp:image -->"
+    ],
+    [
+        "wp_kses_data",
+        [
+            "<!-- wp:a {\"u\":\"\\u00e9 é 😀\"} /--><!-- wp:x/y {\"a\":\"<b>z</b><script>s</script>\"} /--><!-- wp:image {\"id\":1,\"url\":\"javascript:alert(1)\"} --><!-- wp:a {\"k\":{\"0\":1,\"2\":3}} /--><!-- wp:template-part {\"tagName\":\"header\"} /--></a><!-- wp:a {\"k\":\"a--b\\\\c\\\"d&e<f>\"} /--><!--wp:paragraph--><!-- x ---->"
+        ],
+        "<!-- wp:a {\"u\":\"é é 😀\"} /-->&lt;!-- wp:x/y {&quot;a&quot;:&quot;<b>z</b>s\"} /--&gt;<!-- wp:image {\"id\":1,\"url\":\"javascript:alert(1)\"} --><!-- wp:a {\"k\":{\"0\":1,\"2\":3}} /--><!-- wp:template-part {\"tagName\":\"\"} /--></a>&lt;!-- wp:a {&quot;k&quot;:&quot;a--b\\\\c\\&quot;d&amp;e\"} /--&gt;<!--wp:paragraph--><!-- x --><!-- /wp:image -->"
+    ],
+    [
+        "wp_kses",
+        [
+            "<!-- wp:a {\"u\":\"\\u00e9 é 😀\"} /--><!-- wp:x/y {\"a\":\"<b>z</b><script>s</script>\"} /--><!-- wp:image {\"id\":1,\"url\":\"javascript:alert(1)\"} --><!-- wp:a {\"k\":{\"0\":1,\"2\":3}} /--><!-- wp:template-part {\"tagName\":\"header\"} /--></a><!-- wp:a {\"k\":\"a--b\\\\c\\\"d&e<f>\"} /--><!--wp:paragraph--><!-- x ---->",
+            "data"
+        ],
+        "<!-- wp:a {\"u\":\"é é 😀\"} /-->&lt;!-- wp:x/y {&quot;a&quot;:&quot;<b>z</b>s\"} /--&gt;<!-- wp:image {\"id\":1,\"url\":\"javascript:alert(1)\"} --><!-- wp:a {\"k\":{\"0\":1,\"2\":3}} /--><!-- wp:template-part {\"tagName\":\"\"} /--></a>&lt;!-- wp:a {&quot;k&quot;:&quot;a--b\\\\c\\&quot;d&amp;e\"} /--&gt;<!--wp:paragraph--><!-- x --><!-- /wp:image -->"
+    ],
+    [
+        "wp_kses_post",
+        [
+            "<!-- wp:a {\"n\":1.0,\"m\":1e3,\"b\":true,\"z\":null,\"l\":[1,\"<i>\"]} /-->--->---></b><!-- wp:a [1,2] /--><!-- /wp:group -->"
+        ],
+        "&lt;!-- wp:a {&quot;n&quot;:1.0,&quot;m&quot;:1e3,&quot;b&quot;:true,&quot;z&quot;:null,&quot;l&quot;:[1,&quot;<i>\"]} /--&gt;---&gt;---&gt;</b><!-- wp:a [1,2] /--><!-- /wp:group -->"
+    ],
+    [
+        "wp_kses_post",
+        [
+            "\n<!-- wp:A -->"
+        ],
+        "\n<!-- wp:A -->"
+    ],
+    [
+        "wp_kses_post",
+        [
+            " <!-- wp:a [1,2] /--><!-- wp:a {bad json} /--><p><!-- wp:template-part {\"slug\":\"header\",\"tagName\":\"script\"} /--><!-- x ----><!-- wp:template-part {\"slug\":\"header\",\"tagName\":\"script\"} /--><!-- wp:paragraph  {\"x\":1}  -->"
+        ],
+        " <!-- wp:a [1,2] /--><!-- wp:a /--><p><!-- wp:template-part {\"slug\":\"header\",\"tagName\":\"\"} /--><!-- x --><!-- wp:template-part {\"slug\":\"header\",\"tagName\":\"\"} /--><!-- wp:paragraph {\"x\":1} /-->"
+    ],
+    [
+        "wp_kses_data",
+        [
+            "<!-- wp:a {\"s\":\"x\\/y\"} /--></a><!-- wp:a [1,2] /--><!-- wp:core/template-part {\"tagName\":\"evil\"} /--> <!-- wp:paragraph  {\"x\":1}  -->"
+        ],
+        "<!-- wp:a {\"s\":\"x/y\"} /--></a><!-- wp:a [1,2] /--><!-- wp:template-part {\"tagName\":\"\"} /--> <!-- wp:paragraph {\"x\":1} /-->"
+    ],
+    [
+        "wp_kses_post",
+        [
+            "<!-- /wp:image -->\n\n--><!-- wp:image {\"id\":1,\"url\":\"javascript:alert(1)\"} --><a href=\"javascript:x\"><!-- wp:image {\"id\":1,\"url\":\"javascript:alert(1)\"} --> <!-- wp:list --><!-- wp:list --></b>"
+        ],
+        "<!-- /wp:image -->\n\n--&gt;<!-- wp:image {\"id\":1,\"url\":\"javascript:alert(1)\"} --><a href=\"x\"><!-- wp:image {\"id\":1,\"url\":\"javascript:alert(1)\"} --> <!-- wp:list --><!-- wp:list --></b>"
+    ],
+    [
+        "wp_kses",
+        [
+            "<!-- /wp:image -->\n\n--><!-- wp:image {\"id\":1,\"url\":\"javascript:alert(1)\"} --><a href=\"javascript:x\"><!-- wp:image {\"id\":1,\"url\":\"javascript:alert(1)\"} --> <!-- wp:list --><!-- wp:list --></b>",
+            "data"
+        ],
+        "<!-- /wp:image -->\n\n--&gt;<!-- wp:image {\"id\":1,\"url\":\"javascript:alert(1)\"} --><a href=\"x\"><!-- wp:image {\"id\":1,\"url\":\"javascript:alert(1)\"} --> <!-- wp:list --><!-- wp:list --></b>"
+    ],
+    [
+        "wp_kses_post",
+        [
+            "<!-- wp:paragraph --><!-- wp:x/y {\"a\":\"<b>z</b><script>s</script>\"} /--><!--<!-- wp:a {\"n\":1.0,\"m\":1e3,\"b\":true,\"z\":null,\"l\":[1,\"<i>\"]} /--><!-- /wp:x -->"
+        ],
+        "<!-- wp:paragraph -->&lt;!-- wp:x/y {&quot;a&quot;:&quot;<b>z</b>s\"} /--&gt;&lt;!--&lt;!-- wp:a {&quot;n&quot;:1.0,&quot;m&quot;:1e3,&quot;b&quot;:true,&quot;z&quot;:null,&quot;l&quot;:[1,&quot;<i>\"]} /--&gt;<!-- /wp:paragraph -->"
+    ],
+    [
+        "wp_kses_data",
+        [
+            "<!-- wp:a {\"k\":[]} /--><!--"
+        ],
+        "<!-- wp:a {\"k\":[]} /-->&lt;!--"
+    ],
+    [
+        "wp_kses_data",
+        [
+            "<!-- wp:a {\"s\":\"x\\/y\"} /--><!-- wp:template-part {\"slug\":\"header\",\"tagName\":\"script\"} /--><!-- wp:a {\"<b>k</b>\":\"v\"} /--><!-- c ---><!-- /wp:x --><!-- wp:a {} /-->"
+        ],
+        "<!-- wp:a {\"s\":\"x/y\"} /--><!-- wp:template-part {\"slug\":\"header\",\"tagName\":\"\"} /-->&lt;!-- wp:a {&quot;<b>k</b>\":\"v\"} /--&gt;<!-- c --><!-- /wp:x --><!-- wp:a {} /-->"
+    ],
+    [
+        "wp_kses_post",
+        [
+            "<!-- wp:group {\"tagName\":\"div\",\"layout\":{\"type\":\"flex\"}} -->--><!-- wp:a {\"k\":{}} /-->\n<!-- wp:list --><!-- wp:list-item /-->"
+        ],
+        "\n<!-- wp:list --><!-- wp:list-item /--><!-- /wp:list --><!-- wp:group {\"tagName\":\"div\",\"layout\":{\"type\":\"flex\"}} -->--&gt;<!-- wp:a {\"k\":[]} /-->\n<!-- wp:list --><!-- wp:list-item /--><!-- /wp:group -->"
+    ],
+    [
+        "wp_kses_post",
+        [
+            "\n</script><!--\n\n-->"
+        ],
+        "\n<!--\n\n-->"
+    ],
+    [
+        "wp_kses",
+        [
+            "\n</script><!--\n\n-->",
+            "data"
+        ],
+        "\n<!--\n\n-->"
+    ],
+    [
+        "wp_kses_data",
+        [
+            "<!-- wp:a {\"k\":\"a--b\\\\c\\\"d&e<f>\"} /--><!-- wp:image {\"id\":1,\"url\":\"javascript:alert(1)\"} --><!-- x ----><!-- x ----><!-- /wp:paragraph --><!-- x ----><!-- wp:a {\"k\":{\"0\":1,\"2\":3}} /--></p><!-- /wp:list -->"
+        ],
+        "&lt;!-- wp:a {&quot;k&quot;:&quot;a--b\\\\c\\&quot;d&amp;e\"} /--&gt;<!-- wp:image {\"id\":1,\"url\":\"javascript:alert(1)\"} --><!-- x --><!-- x --><!-- /wp:image --><!-- x --><!-- wp:a {\"k\":{\"0\":1,\"2\":3}} /--><!-- /wp:list -->"
+    ],
+    [
+        "wp_kses_post",
+        [
+            "<!-- wp:a [1,2] /--><!-- wp:list --><!-- x ----><p>"
+        ],
+        "<!-- wp:a [1,2] /--><!-- wp:list --><!-- x --><p><!-- /wp:list -->"
+    ],
+    [
+        "wp_kses_post",
+        [
+            "<!-- /wp:list --><!-- wp:list --><!-- wp:core/template-part {\"tagName\":\"evil\"} /-->"
+        ],
+        "<!-- /wp:list --><!-- wp:list --><!-- wp:core/template-part {\"tagName\":\"evil\"} /-->"
+    ],
+    [
+        "wp_kses_post",
+        [
+            "\n\n<!-- wp:a {\"s\":\"x\\/y\"} /-->"
+        ],
+        "\n\n<!-- wp:a {\"s\":\"x/y\"} /-->"
+    ],
+    [
+        "wp_kses_post",
+        [
+            "</script><!-- /wp:core/paragraph --><a href=\"javascript:x\"><!-- wp:template-part {\"tagName\":\"header\"} /-->"
+        ],
+        "<!-- /wp:core/paragraph --><a href=\"x\"><!-- wp:template-part {\"tagName\":\"header\"} /-->"
+    ],
+    [
+        "wp_kses",
+        [
+            "</script><!-- /wp:core/paragraph --><a href=\"javascript:x\"><!-- wp:template-part {\"tagName\":\"header\"} /-->",
+            "post"
+        ],
+        "<!-- /wp:core/paragraph --><a href=\"x\"><!-- wp:template-part {\"tagName\":\"header\"} /-->"
+    ],
+    [
+        "wp_kses_data",
+        [
+            "<!-- wp:paragraph  {\"x\":1}  -->"
+        ],
+        "<!-- wp:paragraph {\"x\":1} /-->"
+    ],
+    [
+        "wp_kses_data",
+        [
+            "<!-- /wp:list --><a href=\"javascript:x\">"
+        ],
+        "<!-- /wp:list --><a href=\"x\">"
+    ],
+    [
+        "wp_kses_post",
+        [
+            "<!-- wp:image {\"id\":1,\"url\":\"javascript:alert(1)\"} -->---><!-- wp:image {\"id\":1,\"url\":\"javascript:alert(1)\"} --><!-- wp:a {\"u\":\"\\u00e9 é 😀\"} /--><!-- wp:a [1,2] /--><!-- /wp:image -->--><!-- wp:image {\"id\":1,\"url\":\"javascript:alert(1)\"} --><!-- /wp:paragraph -->"
+        ],
+        "<!-- wp:image {\"id\":1,\"url\":\"javascript:alert(1)\"} -->--&gt;<!-- wp:image {\"id\":1,\"url\":\"javascript:alert(1)\"} --><!-- wp:a {\"u\":\"é é 😀\"} /--><!-- wp:a [1,2] /--><!-- /wp:image -->--&gt;<!-- wp:image {\"id\":1,\"url\":\"javascript:alert(1)\"} /--><!-- /wp:image -->"
+    ],
+    [
+        "wp_kses_data",
+        [
+            "<!-- /wp:image --><!-- wp:a [1,2] /--><!-- wp:paragraph  {\"x\":1}  -->"
+        ],
+        "<!-- /wp:image --><!-- wp:a [1,2] /--><!-- wp:paragraph  {\"x\":1}  -->"
+    ],
+    [
+        "wp_kses_data",
+        [
+            "<!-- wp:a {\"k\":{}} /--><!-- wp:a {\"<b>k</b>\":\"v\"} /--></b></script>"
+        ],
+        "<!-- wp:a {\"k\":[]} /-->&lt;!-- wp:a {&quot;<b>k</b>\":\"v\"} /--&gt;</b>"
+    ],
+    [
+        "wp_kses",
+        [
+            "<!-- wp:a {\"k\":{}} /--><!-- wp:a {\"<b>k</b>\":\"v\"} /--></b></script>",
+            "data"
+        ],
+        "<!-- wp:a {\"k\":[]} /-->&lt;!-- wp:a {&quot;<b>k</b>\":\"v\"} /--&gt;</b>"
+    ],
+    [
+        "wp_kses_post",
+        [
+            "<!-- c --->--->---><!-- wp:a {\"k\":{\"0\":1,\"2\":3}} /--><!-- /wp:group --></b></b>"
+        ],
+        "<!-- c -->---&gt;---&gt;<!-- wp:a {\"k\":{\"0\":1,\"2\":3}} /--><!-- /wp:group --></b></b>"
+    ],
+    [
+        "wp_kses_post",
+        [
+            "<!-- wp:a {\"k\":{}} /--><!-- wp:A -->"
+        ],
+        "<!-- wp:a {\"k\":[]} /--><!-- wp:A -->"
+    ],
+    [
+        "wp_kses_post",
+        [
+            "<!-- /wp:x --><!-- c ---><!-- wp:paragraph --><p><!-- wp:image {\"id\":1,\"url\":\"javascript:alert(1)\"} -->\n\n<a href=\"javascript:x\">"
+        ],
+        "<!-- /wp:x --><!-- c --><!-- wp:paragraph --><p><!-- wp:image {\"id\":1,\"url\":\"javascript:alert(1)\"} -->\n\n<a href=\"x\">"
+    ],
+    [
+        "wp_kses_data",
+        [
+            "</script>"
+        ],
+        ""
+    ],
+    [
+        "wp_kses_data",
+        [
+            "<!-- wp:group {\"tagName\":\"div\",\"layout\":{\"type\":\"flex\"}} -->"
+        ],
+        "<!-- wp:group {\"tagName\":\"div\",\"layout\":{\"type\":\"flex\"}} /-->"
+    ],
+    [
+        "wp_kses",
+        [
+            "<!-- wp:group {\"tagName\":\"div\",\"layout\":{\"type\":\"flex\"}} -->",
+            "data"
+        ],
+        "<!-- wp:group {\"tagName\":\"div\",\"layout\":{\"type\":\"flex\"}} /-->"
+    ],
+    [
+        "wp_kses_post",
+        [
+            "<!-- wp:a {\"k\":\"a--b\\\\c\\\"d&e<f>\"} /--><!-- wp:a [1,2] /--><!-- wp:template-part {\"tagName\":\"header\"} /-->"
+        ],
+        "&lt;!-- wp:a {&quot;k&quot;:&quot;a--b\\\\c\\&quot;d&amp;e\"} /--&gt;<!-- wp:a [1,2] /--><!-- wp:template-part {\"tagName\":\"header\"} /-->"
+    ],
+    [
+        "wp_kses_data",
+        [
+            "<!-- wp:a {\"k\":{\"0\":1,\"2\":3}} /--><!-- wp:template-part {\"tagName\":\"header\"} /-->--><!-- wp:a {\"n\":1.0,\"m\":1e3,\"b\":true,\"z\":null,\"l\":[1,\"<i>\"]} /--><p> </script>"
+        ],
+        "<!-- wp:a {\"k\":{\"0\":1,\"2\":3}} /--><!-- wp:template-part {\"tagName\":\"\"} /-->--&gt;&lt;!-- wp:a {&quot;n&quot;:1.0,&quot;m&quot;:1e3,&quot;b&quot;:true,&quot;z&quot;:null,&quot;l&quot;:[1,&quot;<i>\"]} /--&gt; "
+    ],
+    [
+        "wp_kses_data",
+        [
+            "<!-- /wp:core/paragraph --><b><!--<!-- wp:a {} /--><!-- wp:group {\"tagName\":\"div\",\"layout\":{\"type\":\"flex\"}} -->"
+        ],
+        "<!-- /wp:core/paragraph --><b>&lt;!--<!-- wp:a {} /--><!-- wp:group {\"tagName\":\"div\",\"layout\":{\"type\":\"flex\"}} -->"
+    ],
+    [
+        "wp_kses_post",
+        [
+            "<!-- wp:core/template-part {\"tagName\":\"evil\"} /--><!-- /wp:core/paragraph -->\n\n"
+        ],
+        "<!-- wp:template-part {\"tagName\":\"\"} /--><!-- /wp:core/paragraph -->\n\n"
+    ],
+    [
+        "wp_kses_post",
+        [
+            "<b><!-- wp:core/paragraph -->--><!-- /wp:image --><!-- wp:a {\"0\":\"x\",\"1\":\"y\"} /--><!-- wp:core/template-part {\"tagName\":\"evil\"} /--><!-- c ---><!-- wp:a {\"n\":1.0,\"m\":1e3,\"b\":true,\"z\":null,\"l\":[1,\"<i>\"]} /--><!-- /wp:list --><!-- wp:a {\"k\":\"a--b\\\\c\\\"d&e<f>\"} /-->"
+        ],
+        "<b><!-- wp:paragraph -->--&gt;<!-- /wp:paragraph --><!-- wp:a [\"x\",\"y\"] /--><!-- wp:template-part {\"tagName\":\"\"} /--><!-- c -->&lt;!-- wp:a {&quot;n&quot;:1.0,&quot;m&quot;:1e3,&quot;b&quot;:true,&quot;z&quot;:null,&quot;l&quot;:[1,&quot;<i>\"]} /--&gt;<!-- /wp:list -->&lt;!-- wp:a {&quot;k&quot;:&quot;a--b\\\\c\\&quot;d&amp;e\"} /--&gt;"
+    ],
+    [
+        "wp_kses",
+        [
+            "<b><!-- wp:core/paragraph -->--><!-- /wp:image --><!-- wp:a {\"0\":\"x\",\"1\":\"y\"} /--><!-- wp:core/template-part {\"tagName\":\"evil\"} /--><!-- c ---><!-- wp:a {\"n\":1.0,\"m\":1e3,\"b\":true,\"z\":null,\"l\":[1,\"<i>\"]} /--><!-- /wp:list --><!-- wp:a {\"k\":\"a--b\\\\c\\\"d&e<f>\"} /-->",
+            "data"
+        ],
+        "<b><!-- wp:paragraph -->--&gt;<!-- /wp:paragraph --><!-- wp:a [\"x\",\"y\"] /--><!-- wp:template-part {\"tagName\":\"\"} /--><!-- c -->&lt;!-- wp:a {&quot;n&quot;:1.0,&quot;m&quot;:1e3,&quot;b&quot;:true,&quot;z&quot;:null,&quot;l&quot;:[1,&quot;<i>\"]} /--&gt;<!-- /wp:list -->&lt;!-- wp:a {&quot;k&quot;:&quot;a--b\\\\c\\&quot;d&amp;e\"} /--&gt;"
+    ],
+    [
+        "wp_kses_post",
+        [
+            "<script><!-- wp:a {\"<b>k</b>\":\"v\"} /-->\n<!-- wp:core/template-part {\"tagName\":\"evil\"} /--><!-- wp:a {\"u\":\"\\u00e9 é 😀\"} /--></p><!-- wp:core/template-part {\"tagName\":\"evil\"} /--><!--<!--wp:paragraph--></a>"
+        ],
+        "&lt;!-- wp:a {&quot;<b>k</b>\":\"v\"} /--&gt;\n<!-- wp:template-part {\"tagName\":\"\"} /--><!-- wp:a {\"u\":\"é é 😀\"} /--></p><!-- wp:template-part {\"tagName\":\"\"} /-->&lt;!--<!--wp:paragraph--></a>"
+    ],
+    [
+        "wp_kses_post",
+        [
+            "<!-- wp:a {bad json} /--></b></p>---><!-- /wp:x --></a><!-- wp:image {\"id\":1,\"url\":\"javascript:alert(1)\"} --><b>"
+        ],
+        "<!-- wp:a /--></b></p>--&gt;<!-- /wp:x --></a><!-- wp:image {\"id\":1,\"url\":\"javascript:alert(1)\"} --><b>"
+    ],
+    [
+        "wp_kses_post",
+        [
+            "<!-- /wp:core/paragraph --><!-- wp:a {\"n\":1.0,\"m\":1e3,\"b\":true,\"z\":null,\"l\":[1,\"<i>\"]} /--><!-- /wp:group --><p></script></script><!-- wp:a {\"u\":\"\\u00e9 é 😀\"} /-->"
+        ],
+        "<!-- /wp:core/paragraph -->&lt;!-- wp:a {&quot;n&quot;:1.0,&quot;m&quot;:1e3,&quot;b&quot;:true,&quot;z&quot;:null,&quot;l&quot;:[1,&quot;<i>\"]} /--&gt;<!-- /wp:group --><p><!-- wp:a {\"u\":\"\\u00e9 é 😀\"} /-->"
+    ],
+    [
+        "wp_kses_post",
+        [
+            "<!-- wp:paragraph --><b><!-- x ---->\n"
+        ],
+        "<!-- wp:paragraph --><b><!-- x -->\n<!-- /wp:paragraph -->"
+    ],
+    [
+        "wp_kses_post",
+        [
+            "<!-- wp:list-item /--><!-- wp:template-part {\"tagName\":\"header\"} /-->text<!-- wp:template-part {\"tagName\":\"header\"} /-->--><!-- wp:template-part {\"slug\":\"header\",\"tagName\":\"script\"} /--><!-- wp:a {bad json} /-->"
+        ],
+        "<!-- wp:list-item /--><!-- wp:template-part {\"tagName\":\"header\"} /-->text<!-- wp:template-part {\"tagName\":\"header\"} /-->--&gt;<!-- wp:template-part {\"slug\":\"header\",\"tagName\":\"\"} /--><!-- wp:a /-->"
+    ],
+    [
+        "wp_kses",
+        [
+            "<!-- wp:list-item /--><!-- wp:template-part {\"tagName\":\"header\"} /-->text<!-- wp:template-part {\"tagName\":\"header\"} /-->--><!-- wp:template-part {\"slug\":\"header\",\"tagName\":\"script\"} /--><!-- wp:a {bad json} /-->",
+            "entities"
+        ],
+        "<!-- wp:list-item /--><!-- wp:template-part {\"tagName\":\"\"} /-->text<!-- wp:template-part {\"tagName\":\"\"} /-->--&gt;<!-- wp:template-part {\"slug\":\"header\",\"tagName\":\"\"} /--><!-- wp:a /-->"
+    ],
+    [
+        "wp_kses_post",
+        [
+            "<!-- wp:a {\"u\":\"\\u00e9 é 😀\"} /--></script><a href=\"javascript:x\"><!-- /wp:core/paragraph --><!-- wp:template-part {\"slug\":\"header\",\"tagName\":\"script\"} /--><!-- wp:list --><!-- wp:core/template-part {\"tagName\":\"evil\"} /--><!-- wp:paragraph --><!-- wp:a {\"n\":1.0,\"m\":1e3,\"b\":true,\"z\":null,\"l\":[1,\"<i>\"]} /--><!-- wp:template-part {\"slug\":\"header\",\"tagName\":\"script\"} /-->"
+        ],
+        "<!-- wp:a {\"u\":\"é é 😀\"} /--><a href=\"x\"><!-- /wp:core/paragraph --><!-- wp:template-part {\"slug\":\"header\",\"tagName\":\"script\"} /--><!-- wp:list --><!-- wp:core/template-part {\"tagName\":\"evil\"} /--><!-- wp:paragraph -->&lt;!-- wp:a {&quot;n&quot;:1.0,&quot;m&quot;:1e3,&quot;b&quot;:true,&quot;z&quot;:null,&quot;l&quot;:[1,&quot;<i>\"]} /--&gt;<!-- wp:template-part {\"slug\":\"header\",\"tagName\":\"script\"} /-->"
+    ],
+    [
+        "wp_kses_post",
+        [
+            "<!-- c ---><!-- wp:a {\"u\":\"\\u00e9 é 😀\"} /-->"
+        ],
+        "<!-- c --><!-- wp:a {\"u\":\"é é 😀\"} /-->"
+    ],
+    [
+        "wp_kses_data",
+        [
+            "<!-- /wp:image --><b><!-- wp:a {\"k\":[]} /-->\n\n<!-- wp:image {\"id\":1,\"url\":\"javascript:alert(1)\"} --><!-- wp:a [1,2] /--><!-- /wp:list --><a href=\"javascript:x\"><script>"
+        ],
+        "<!-- /wp:image --><b><!-- wp:a {\"k\":[]} /-->\n\n<!-- wp:image {\"id\":1,\"url\":\"javascript:alert(1)\"} --><!-- wp:a [1,2] /--><!-- /wp:list --><a href=\"x\">"
+    ],
+    [
+        "wp_kses_data",
+        [
+            "<!-- wp:a {\"0\":\"x\",\"1\":\"y\"} /-->"
+        ],
+        "<!-- wp:a [\"x\",\"y\"] /-->"
+    ],
+    [
+        "wp_kses_post",
+        [
+            "<!-- wp:a {\"k\":{\"0\":1,\"2\":3}} /--><!-- wp:image {\"id\":1,\"url\":\"javascript:alert(1)\"} -->\n<!-- wp:a {\"n\":1.0,\"m\":1e3,\"b\":true,\"z\":null,\"l\":[1,\"<i>\"]} /-->"
+        ],
+        "<!-- wp:a {\"k\":{\"0\":1,\"2\":3}} /--><!-- wp:image {\"id\":1,\"url\":\"javascript:alert(1)\"} -->\n&lt;!-- wp:a {&quot;n&quot;:1.0,&quot;m&quot;:1e3,&quot;b&quot;:true,&quot;z&quot;:null,&quot;l&quot;:[1,&quot;<i>\"]} /--&gt;<!-- /wp:image -->"
+    ],
+    [
+        "wp_kses",
+        [
+            "<!-- wp:a {\"k\":{\"0\":1,\"2\":3}} /--><!-- wp:image {\"id\":1,\"url\":\"javascript:alert(1)\"} -->\n<!-- wp:a {\"n\":1.0,\"m\":1e3,\"b\":true,\"z\":null,\"l\":[1,\"<i>\"]} /-->",
+            "data"
+        ],
+        "<!-- wp:a {\"k\":{\"0\":1,\"2\":3}} /--><!-- wp:image {\"id\":1,\"url\":\"javascript:alert(1)\"} -->\n&lt;!-- wp:a {&quot;n&quot;:1.0,&quot;m&quot;:1e3,&quot;b&quot;:true,&quot;z&quot;:null,&quot;l&quot;:[1,&quot;<i>\"]} /--&gt;<!-- /wp:image -->"
+    ],
+    [
+        "wp_kses_data",
+        [
+            "</b><!-- wp:template-part {\"tagName\":\"header\"} /--><!----><!--</p><!-- wp:x/y {\"a\":\"<b>z</b><script>s</script>\"} /--></a><!--"
+        ],
+        "</b><!-- wp:template-part {\"tagName\":\"\"} /--><!--&gt;&lt;!-&lt;!- wp:x/y {&quot;a&quot;:&quot;<b>z</b>s\"} /--></a>&lt;!--"
+    ],
+    [
+        "wp_kses_post",
+        [
+            "<!-- x ----><!-- wp:x/y {\"a\":\"<b>z</b><script>s</script>\"} /-->"
+        ],
+        "<!-- x -->&lt;!-- wp:x/y {&quot;a&quot;:&quot;<b>z</b>s\"} /--&gt;"
+    ],
+    [
+        "wp_kses_post",
+        [
+            "<!-- /wp:image --><!-- /wp:x --></p>"
+        ],
+        "<!-- /wp:image --><!-- /wp:x --></p>"
+    ],
+    [
+        "wp_kses_data",
+        [
+            "<!-- wp:a [1,2] /--><!-- wp:group {\"tagName\":\"div\",\"layout\":{\"type\":\"flex\"}} --><!-- wp:paragraph  {\"x\":1}  -->\n<!-- wp:paragraph --><p><!-- wp:a {\"k\":{}} /--><!-- wp:a {\"k\":{}} /-->"
+        ],
+        "\n<!-- wp:paragraph --><!-- wp:a {\"k\":[]} /--><!-- wp:a {\"k\":[]} /--><!-- /wp:paragraph --><!-- wp:paragraph {\"x\":1} -->\n<!-- wp:paragraph --><!-- wp:a {\"k\":{}} /--><!-- wp:a {\"k\":{}} /--><!-- /wp:paragraph --><!-- wp:a [1,2] /--><!-- wp:group {\"tagName\":\"div\",\"layout\":{\"type\":\"flex\"}} --><!-- wp:paragraph  {\"x\":1}  -->\n<!-- wp:paragraph --><!-- wp:a {\"k\":{}} /--><!-- wp:a {\"k\":{}} /--><!-- /wp:group -->"
+    ],
+    [
+        "wp_kses_post",
+        [
+            "<!-- wp:a {\"s\":\"x\\/y\"} /--><!-- wp:list --><!-- wp:group {\"tagName\":\"div\",\"layout\":{\"type\":\"flex\"}} -->\n\n"
+        ],
+        "<!-- wp:a {\"s\":\"x/y\"} /--><!-- wp:group {\"tagName\":\"div\",\"layout\":{\"type\":\"flex\"}} -->\n\n<!-- /wp:group --><!-- wp:list --><!-- wp:group {\"tagName\":\"div\",\"layout\":{\"type\":\"flex\"}} -->\n\n<!-- /wp:list -->"
+    ],
+    [
+        "wp_kses",
+        [
+            "<!-- wp:a {\"s\":\"x\\/y\"} /--><!-- wp:list --><!-- wp:group {\"tagName\":\"div\",\"layout\":{\"type\":\"flex\"}} -->\n\n",
+            "entities"
+        ],
+        "<!-- wp:a {\"s\":\"x/y\"} /--><!-- wp:group {\"tagName\":\"div\",\"layout\":{\"type\":\"flex\"}} -->\n\n<!-- /wp:group --><!-- wp:list --><!-- wp:group {\"tagName\":\"div\",\"layout\":{\"type\":\"flex\"}} -->\n\n<!-- /wp:list -->"
+    ],
+    [
+        "wp_kses_post",
+        [
+            "<!-- wp:template-part {\"slug\":\"header\",\"tagName\":\"script\"} /--><!-- wp:a {\"s\":\"x\\/y\"} /--><!--wp:paragraph--><p><a href=\"javascript:x\"><!-- wp:a [1,2] /--><!-----></p></a>"
+        ],
+        "<!-- wp:template-part {\"slug\":\"header\",\"tagName\":\"\"} /--><!-- wp:a {\"s\":\"x/y\"} /--><!--wp:paragraph--><p><a href=\"x\"><!-- wp:a [1,2] /--><!--&gt;</p></a>-->"
+    ],
+    [
+        "wp_kses_post",
+        [
+            "<!-- wp:a {bad json} /--><!-- wp:a {\"0\":\"x\",\"1\":\"y\"} /-->"
+        ],
+        "<!-- wp:a /--><!-- wp:a [\"x\",\"y\"] /-->"
+    ],
+    [
+        "wp_kses_post",
+        [
+            "<!-- wp:a {} /--><!-- wp:group {\"tagName\":\"div\",\"layout\":{\"type\":\"flex\"}} -->---><!--<!-- wp:a {\"u\":\"\\u00e9 é 😀\"} /--><!-- wp:list --><b>"
+        ],
+        "<!-- wp:a /--><!-- wp:list --><b><!-- /wp:list --><!-- wp:group {\"tagName\":\"div\",\"layout\":{\"type\":\"flex\"}} -->--&gt;&lt;!--<!-- wp:a {\"u\":\"é é 😀\"} /--><!-- wp:list --><b><!-- /wp:group -->"
+    ],
+    [
+        "wp_kses_post",
+        [
+            "\n<p><!-- wp:image {\"id\":1,\"url\":\"javascript:alert(1)\"} --><!-- /wp:image --><!-- wp:template-part {\"slug\":\"header\",\"tagName\":\"script\"} /--><!-- wp:A -->"
+        ],
+        "\n<p><!-- wp:image {\"id\":1,\"url\":\"javascript:alert(1)\"} /--><!-- wp:template-part {\"slug\":\"header\",\"tagName\":\"\"} /--><!-- wp:A -->"
+    ],
+    [
+        "wp_kses_post",
+        [
+            "<!-- wp:a {\"k\":{\"0\":1,\"2\":3}} /--><!--wp:paragraph--><!-- wp:a {\"k\":{}} /-->"
+        ],
+        "<!-- wp:a {\"k\":{\"0\":1,\"2\":3}} /--><!--wp:paragraph--><!-- wp:a {\"k\":[]} /-->"
+    ],
+    [
+        "wp_kses",
+        [
+            "<!-- wp:a {\"k\":{\"0\":1,\"2\":3}} /--><!--wp:paragraph--><!-- wp:a {\"k\":{}} /-->",
+            "entities"
+        ],
+        "<!-- wp:a {\"k\":{\"0\":1,\"2\":3}} /--><!--wp:paragraph--><!-- wp:a {\"k\":[]} /-->"
+    ],
+    [
+        "wp_kses_post",
+        [
+            "</p><!-- wp:core/paragraph -->\n\n<!-- /wp:list -->"
+        ],
+        "</p><!-- wp:paragraph -->\n\n<!-- /wp:paragraph -->"
+    ],
+    [
+        "wp_kses_post",
+        [
+            "<!-- /wp:image --><!-- wp:a {\"<b>k</b>\":\"v\"} /-->"
+        ],
+        "<!-- /wp:image -->&lt;!-- wp:a {&quot;<b>k</b>\":\"v\"} /--&gt;"
+    ],
+    [
+        "wp_kses_post",
+        [
+            "<!-- wp:group {\"tagName\":\"div\",\"layout\":{\"type\":\"flex\"}} --> text"
+        ],
+        "<!-- wp:group {\"tagName\":\"div\",\"layout\":{\"type\":\"flex\"}} --> text<!-- /wp:group -->"
+    ],
+    [
+        "wp_kses_post",
+        [
+            " <script><!-- /wp:group --><!-- wp:paragraph  {\"x\":1}  --><!-- wp:a {\"n\":1.0,\"m\":1e3,\"b\":true,\"z\":null,\"l\":[1,\"<i>\"]} /--><!-- wp:template-part {\"slug\":\"header\",\"tagName\":\"script\"} /-->"
+        ],
+        " <!-- /wp:group --><!-- wp:paragraph  {\"x\":1}  -->&lt;!-- wp:a {&quot;n&quot;:1.0,&quot;m&quot;:1e3,&quot;b&quot;:true,&quot;z&quot;:null,&quot;l&quot;:[1,&quot;<i>\"]} /--&gt;<!-- wp:template-part {\"slug\":\"header\",\"tagName\":\"script\"} /-->"
+    ],
+    [
+        "wp_kses_post",
+        [
+            "<b>--->text<!-- wp:A --><!-- wp:paragraph --><!-- wp:a {} /--></p>"
+        ],
+        "<b>---&gt;text<!-- wp:A --><!-- wp:paragraph --><!-- wp:a /--></p><!-- /wp:paragraph -->"
+    ],
+    [
+        "wp_kses",
+        [
+            "<b>--->text<!-- wp:A --><!-- wp:paragraph --><!-- wp:a {} /--></p>",
+            "post"
+        ],
+        "<b>---&gt;text<!-- wp:A --><!-- wp:paragraph --><!-- wp:a /--></p><!-- /wp:paragraph -->"
+    ],
+    [
+        "wp_kses_data",
+        [
+            "<!-- /wp:x --><!-- wp:list-item /--></script><!-- /wp:paragraph -->"
+        ],
+        "<!-- /wp:x --><!-- wp:list-item /--><!-- /wp:paragraph -->"
+    ],
+    [
+        "wp_kses_post",
+        [
+            "<!-- wp:a {\"0\":\"x\",\"1\":\"y\"} /-->---><!--<!-- wp:paragraph  {\"x\":1}  -->\n<!-- /wp:image -->"
+        ],
+        "<!-- wp:a [\"x\",\"y\"] /-->--&gt;&lt;!--<!-- wp:paragraph {\"x\":1} -->\n<!-- /wp:paragraph -->"
+    ],
+    [
+        "wp_kses_post",
+        [
+            "<!-- wp:a {\"n\":1.0,\"m\":1e3,\"b\":true,\"z\":null,\"l\":[1,\"<i>\"]} /--><script>---><!-- wp:a {\"s\":\"x\\/y\"} /--><!-- /wp:image --><!-- wp:A --><!-- wp:a {\"k\":{}} /-->"
+        ],
+        "&lt;!-- wp:a {&quot;n&quot;:1.0,&quot;m&quot;:1e3,&quot;b&quot;:true,&quot;z&quot;:null,&quot;l&quot;:[1,&quot;<i>\"]} /--&gt;---&gt;<!-- wp:a {\"s\":\"x/y\"} /--><!-- /wp:image --><!-- wp:A --><!-- wp:a {\"k\":{}} /-->"
+    ],
+    [
+        "wp_kses_post",
+        [
+            "<a href=\"javascript:x\"><!--</a><!-- wp:a {\"<b>k</b>\":\"v\"} /--><!-- c --->"
+        ],
+        "<a href=\"x\">&lt;!--</a>&lt;!-- wp:a {&quot;<b>k</b>\":\"v\"} /--&gt;<!-- c -->"
+    ],
+    [
+        "wp_kses_post",
+        [
+            "<script><!-- wp:template-part {\"slug\":\"header\",\"tagName\":\"script\"} /--><!-- wp:list --><!-- wp:a {\"k\":{}} /--><!-- wp:a {\"0\":\"x\",\"1\":\"y\"} /--></script><!-- wp:a {\"k\":{}} /--><!-- wp:a {\"k\":{}} /--><!-- wp:a {\"0\":\"x\",\"1\":\"y\"} /-->"
+        ],
+        "<!-- wp:template-part {\"slug\":\"header\",\"tagName\":\"\"} /--><!-- wp:list --><!-- wp:a {\"k\":[]} /--><!-- wp:a [\"x\",\"y\"] /--><!-- wp:a {\"k\":[]} /--><!-- wp:a {\"k\":[]} /--><!-- wp:a [\"x\",\"y\"] /--><!-- /wp:list -->"
+    ],
+    [
+        "wp_kses",
+        [
+            "<script><!-- wp:template-part {\"slug\":\"header\",\"tagName\":\"script\"} /--><!-- wp:list --><!-- wp:a {\"k\":{}} /--><!-- wp:a {\"0\":\"x\",\"1\":\"y\"} /--></script><!-- wp:a {\"k\":{}} /--><!-- wp:a {\"k\":{}} /--><!-- wp:a {\"0\":\"x\",\"1\":\"y\"} /-->",
+            "strip"
+        ],
+        "<!-- wp:template-part {\"slug\":\"header\",\"tagName\":\"\"} /--><!-- wp:list --><!-- wp:a {\"k\":[]} /--><!-- wp:a [\"x\",\"y\"] /--><!-- wp:a {\"k\":[]} /--><!-- wp:a {\"k\":[]} /--><!-- wp:a [\"x\",\"y\"] /--><!-- /wp:list -->"
+    ],
+    [
+        "wp_kses_post",
+        [
+            "<!-- wp:image {\"id\":1,\"url\":\"javascript:alert(1)\"} --><!-- /wp:group --><!-- wp:a {\"k\":\"a--b\\\\c\\\"d&e<f>\"} /--><b>"
+        ],
+        "<!-- wp:image {\"id\":1,\"url\":\"javascript:alert(1)\"} /-->&lt;!-- wp:a {&quot;k&quot;:&quot;a--b\\\\c\\&quot;d&amp;e\"} /--&gt;<b>"
+    ],
+    [
+        "wp_kses_post",
+        [
+            "<!-- wp:a {\"k\":[]} /-->--->---><!-- wp:image {\"id\":1,\"url\":\"javascript:alert(1)\"} --><!-- x ----><!-- wp:a {\"u\":\"\\u00e9 é 😀\"} /-->\n\n"
+        ],
+        "<!-- wp:a {\"k\":[]} /-->--&gt;---&gt;<!-- wp:image {\"id\":1,\"url\":\"javascript:alert(1)\"} --><!-- x --><!-- wp:a {\"u\":\"é é 😀\"} /-->\n\n<!-- /wp:image -->"
+    ],
+    [
+        "wp_kses_post",
+        [
+            "<!-- wp:a {} /--><!-- /wp:group --><!-- wp:a {\"k\":\"a--b\\\\c\\\"d&e<f>\"} /--><!-- wp:list --><a href=\"javascript:x\"><a href=\"javascript:x\"></a><!-- wp:x/y {\"a\":\"<b>z</b><script>s</script>\"} /-->"
+        ],
+        "<!-- wp:a /--><!-- /wp:group -->&lt;!-- wp:a {&quot;k&quot;:&quot;a--b\\\\c\\&quot;d&amp;e\"} /--&gt;<!-- wp:list --><a href=\"x\"><a href=\"x\"></a>&lt;!-- wp:x/y {&quot;a&quot;:&quot;<b>z</b>s\"} /--&gt;"
+    ],
+    [
+        "wp_kses_post",
+        [
+            "<!-- wp:template-part {\"tagName\":\"header\"} /--><!-- wp:a [1,2] /-->---><!-- wp:list-item /--><!-- wp:template-part {\"slug\":\"header\",\"tagName\":\"script\"} /-->"
+        ],
+        "<!-- wp:template-part {\"tagName\":\"header\"} /--><!-- wp:a [1,2] /-->--&gt;<!-- wp:list-item /--><!-- wp:template-part {\"slug\":\"header\",\"tagName\":\"\"} /-->"
+    ],
+    [
+        "wp_kses_post",
+        [
+            "<!-- wp:a {\"s\":\"x\\/y\"} /-->"
+        ],
+        "<!-- wp:a {\"s\":\"x/y\"} /-->"
+    ],
+    [
+        "wp_kses",
+        [
+            "<!-- wp:a {\"s\":\"x\\/y\"} /-->",
+            "post"
+        ],
+        "<!-- wp:a {\"s\":\"x/y\"} /-->"
+    ],
+    [
+        "wp_kses_post",
+        [
+            "<!-- wp:list --><!-- x ----><!-- wp:template-part {\"tagName\":\"header\"} /--><!-- wp:core/template-part {\"tagName\":\"evil\"} /-->"
+        ],
+        "<!-- wp:list --><!-- x --><!-- wp:template-part {\"tagName\":\"header\"} /--><!-- wp:template-part {\"tagName\":\"\"} /--><!-- /wp:list -->"
+    ],
+    [
+        "wp_kses_post",
+        [
+            "<!-- wp:x/y {\"a\":\"<b>z</b><script>s</script>\"} /-->\n\n<!-- wp:core/paragraph --></p><!-- wp:core/template-part {\"tagName\":\"evil\"} /--><!-- /wp:x --><!-- /wp:group --><!--<!-- /wp:x -->"
+        ],
+        "&lt;!-- wp:x/y {&quot;a&quot;:&quot;<b>z</b>s\"} /--&gt;\n\n<!-- wp:paragraph --></p><!-- wp:template-part {\"tagName\":\"\"} /--><!-- /wp:paragraph --><!-- /wp:group -->&lt;!--<!-- /wp:x -->"
+    ],
+    [
+        "wp_kses_data",
+        [
+            "<!-- wp:A --><!-- /wp:list --><!--wp:paragraph--><!-- /wp:paragraph --><!-- wp:template-part {\"tagName\":\"header\"} /--><!-- wp:a {\"0\":\"x\",\"1\":\"y\"} /-->text"
+        ],
+        "<!-- wp:A --><!-- /wp:list --><!--wp:paragraph--><!-- /wp:paragraph --><!-- wp:template-part {\"tagName\":\"header\"} /--><!-- wp:a {\"0\":\"x\",\"1\":\"y\"} /-->text"
+    ],
+    [
+        "wp_kses_post",
+        [
+            "<!-- wp:template-part {\"slug\":\"header\",\"tagName\":\"script\"} /-->"
+        ],
+        "<!-- wp:template-part {\"slug\":\"header\",\"tagName\":\"\"} /-->"
+    ],
+    [
+        "wp_kses_data",
+        [
+            "<!-- wp:group {\"tagName\":\"div\",\"layout\":{\"type\":\"flex\"}} --><!-- wp:list --></p><!-- wp:core/template-part {\"tagName\":\"evil\"} /-->---></script><!-- /wp:group -->"
+        ],
+        "<!-- wp:group {\"tagName\":\"div\",\"layout\":{\"type\":\"flex\"}} --><!-- wp:list --><!-- wp:template-part {\"tagName\":\"\"} /-->--&gt;<!-- /wp:list --><!-- /wp:group -->"
+    ],
+    [
+        "wp_kses",
+        [
+            "<!-- wp:group {\"tagName\":\"div\",\"layout\":{\"type\":\"flex\"}} --><!-- wp:list --></p><!-- wp:core/template-part {\"tagName\":\"evil\"} /-->---></script><!-- /wp:group -->",
+            "entities"
+        ],
+        "<!-- wp:group {\"tagName\":\"div\",\"layout\":{\"type\":\"flex\"}} --><!-- wp:list --><!-- wp:template-part {\"tagName\":\"\"} /-->--&gt;<!-- /wp:list --><!-- /wp:group -->"
+    ],
+    [
+        "wp_kses_post",
+        [
+            "---><!-- /wp:core/paragraph --><!-- wp:paragraph  {\"x\":1}  --><!-- wp:core/paragraph --><!-- wp:a {} /--><!-- /wp:x --><!-- wp:template-part {\"slug\":\"header\",\"tagName\":\"script\"} /--></p></b><!-- wp:list-item /-->"
+        ],
+        "---&gt;<!-- /wp:core/paragraph --><!-- wp:paragraph  {\"x\":1}  --><!-- wp:core/paragraph --><!-- wp:a {} /--><!-- /wp:x --><!-- wp:template-part {\"slug\":\"header\",\"tagName\":\"script\"} /--></p></b><!-- wp:list-item /-->"
+    ],
+    [
+        "wp_kses_data",
+        [
+            "<!-- c --->text<!-- wp:A --><!-- wp:a {\"k\":[]} /--><!-- wp:list -->text<!-- wp:a {\"s\":\"x\\/y\"} /--></b>"
+        ],
+        "<!-- c -->text<!-- wp:A --><!-- wp:a {\"k\":[]} /--><!-- wp:list -->text<!-- wp:a {\"s\":\"x/y\"} /--></b><!-- /wp:list -->"
+    ],
+    [
+        "wp_kses_post",
+        [
+            " <!-- wp:group {\"tagName\":\"div\",\"layout\":{\"type\":\"flex\"}} --><!-- wp:list --><!-- wp:group {\"tagName\":\"div\",\"layout\":{\"type\":\"flex\"}} --></script>---></script>"
+        ],
+        "<!-- wp:group {\"tagName\":\"div\",\"layout\":{\"type\":\"flex\"}} -->--&gt;<!-- /wp:group --><!-- wp:list --><!-- wp:group {\"tagName\":\"div\",\"layout\":{\"type\":\"flex\"}} -->--&gt;<!-- /wp:list --> <!-- wp:group {\"tagName\":\"div\",\"layout\":{\"type\":\"flex\"}} --><!-- wp:list --><!-- wp:group {\"tagName\":\"div\",\"layout\":{\"type\":\"flex\"}} -->--&gt;<!-- /wp:group -->"
+    ],
+    [
+        "wp_kses_data",
+        [
+            "text<!-- /wp:paragraph -->--><!-- /wp:core/paragraph --><!-- wp:a {\"s\":\"x\\/y\"} /--><!-- wp:a {} /--><!-- wp:A -->"
+        ],
+        "text<!-- /wp:paragraph -->--&gt;<!-- /wp:core/paragraph --><!-- wp:a {\"s\":\"x\\/y\"} /--><!-- wp:a {} /--><!-- wp:A -->"
+    ],
+    [
+        "wp_kses_data",
+        [
+            "<!-- wp:list-item /-->--><!--<!-- /wp:list --><!-- wp:x/y {\"a\":\"<b>z</b><script>s</script>\"} /--><!-- wp:a {\"k\":\"a--b\\\\c\\\"d&e<f>\"} /--><!-- wp:group {\"tagName\":\"div\",\"layout\":{\"type\":\"flex\"}} -->"
+        ],
+        "<!-- wp:list-item /-->--&gt;&lt;!--<!-- /wp:list -->&lt;!-- wp:x/y {&quot;a&quot;:&quot;<b>z</b>s\"} /--&gt;&lt;!-- wp:a {&quot;k&quot;:&quot;a--b\\\\c\\&quot;d&amp;e\"} /--&gt;<!-- wp:group {\"tagName\":\"div\",\"layout\":{\"type\":\"flex\"}} -->"
+    ],
+    [
+        "wp_kses",
+        [
+            "<!-- wp:list-item /-->--><!--<!-- /wp:list --><!-- wp:x/y {\"a\":\"<b>z</b><script>s</script>\"} /--><!-- wp:a {\"k\":\"a--b\\\\c\\\"d&e<f>\"} /--><!-- wp:group {\"tagName\":\"div\",\"layout\":{\"type\":\"flex\"}} -->",
+            "entities"
+        ],
+        "<!-- wp:list-item /-->--&gt;&lt;!--<!-- /wp:list -->&lt;!-- wp:x/y {&quot;a&quot;:&quot;zs\"} /--&gt;&lt;!-- wp:a {&quot;k&quot;:&quot;a--b\\\\c\\&quot;d&amp;e\"} /--&gt;<!-- wp:group {\"tagName\":\"div\",\"layout\":{\"type\":\"flex\"}} -->"
+    ],
+    [
+        "wp_kses_post",
+        [
+            "</p><!-- /wp:core/paragraph --><b><!-- wp:a {\"k\":[]} /--><!-- /wp:image --></script><!-- wp:a {\"k\":\"a--b\\\\c\\\"d&e<f>\"} /--><a href=\"javascript:x\"><!--"
+        ],
+        "</p><!-- /wp:core/paragraph --><b><!-- wp:a {\"k\":[]} /--><!-- /wp:image -->&lt;!-- wp:a {&quot;k&quot;:&quot;a--b\\\\c\\&quot;d&amp;e\"} /--&gt;<a href=\"x\">&lt;!--"
+    ],
+    [
+        "wp_kses_post",
+        [
+            "<!-- wp:a {\"k\":\"a--b\\\\c\\\"d&e<f>\"} /--><!-- wp:x/y {\"a\":\"<b>z</b><script>s</script>\"} /--><!-- wp:a {} /--><!-- /wp:x --><!-- x ----><a href=\"javascript:x\">text"
+        ],
+        "&lt;!-- wp:a {&quot;k&quot;:&quot;a--b\\\\c\\&quot;d&amp;e\"} /--&gt;&lt;!-- wp:x/y {&quot;a&quot;:&quot;<b>z</b>s\"} /--&gt;<!-- wp:a /--><!-- /wp:x --><!-- x --><a href=\"x\">text"
+    ],
+    [
+        "wp_kses_data",
+        [
+            "<!-- wp:a {\"<b>k</b>\":\"v\"} /--><!-- wp:paragraph  {\"x\":1}  --><!-- wp:a [1,2] /-->"
+        ],
+        "&lt;!-- wp:a {&quot;<b>k</b>\":\"v\"} /--&gt;<!-- wp:paragraph {\"x\":1} --><!-- wp:a [1,2] /--><!-- /wp:paragraph -->"
+    ],
+    [
+        "wp_kses_data",
+        [
+            "<!-- wp:group {\"tagName\":\"div\",\"layout\":{\"type\":\"flex\"}} --><!-- wp:x/y {\"a\":\"<b>z</b><script>s</script>\"} /--><!-- /wp:image --></script><!-- /wp:group --><!-- wp:group {\"tagName\":\"div\",\"layout\":{\"type\":\"flex\"}} --><a href=\"javascript:x\"><!-- wp:list -->\n\n<!-- wp:paragraph -->"
+        ],
+        "<!-- wp:group {\"tagName\":\"div\",\"layout\":{\"type\":\"flex\"}} -->&lt;!-- wp:x/y {&quot;a&quot;:&quot;<b>z</b>s\"} /--&gt;<!-- /wp:group --><!-- /wp:group --><!-- wp:group {\"tagName\":\"div\",\"layout\":{\"type\":\"flex\"}} --><a href=\"x\"><!-- wp:list -->\n\n<!-- wp:paragraph -->"
+    ],
+    [
+        "wp_kses_post",
+        [
+            "<!-- wp:a {} /--><!--<!-- /wp:paragraph -->-->"
+        ],
+        "<!-- wp:a /-->&lt;!--<!-- /wp:paragraph -->--&gt;"
+    ],
+    [
+        "wp_kses",
+        [
+            "<!-- wp:a {} /--><!--<!-- /wp:paragraph -->-->",
+            "strip"
+        ],
+        "<!-- wp:a /-->&lt;!--<!-- /wp:paragraph -->--&gt;"
+    ],
+    [
+        "wp_kses_post",
+        [
+            "\n</script></p><!-- wp:template-part {\"slug\":\"header\",\"tagName\":\"script\"} /--><!-- c ---><!-- wp:a {\"k\":[]} /--><!-- /wp:list --><!-- wp:a {\"<b>k</b>\":\"v\"} /-->"
+        ],
+        "\n</p><!-- wp:template-part {\"slug\":\"header\",\"tagName\":\"\"} /--><!-- c --><!-- wp:a {\"k\":[]} /--><!-- /wp:list -->&lt;!-- wp:a {&quot;<b>k</b>\":\"v\"} /--&gt;"
+    ],
+    [
+        "wp_kses_data",
+        [
+            "<!-- /wp:paragraph -->\n\n--><!---->"
+        ],
+        "<!-- /wp:paragraph -->\n\n--&gt;"
+    ],
+    [
+        "wp_kses_data",
+        [
+            "<b><!-- wp:a {\"n\":1.0,\"m\":1e3,\"b\":true,\"z\":null,\"l\":[1,\"<i>\"]} /--><!-- wp:a {\"0\":\"x\",\"1\":\"y\"} /-->"
+        ],
+        "<b>&lt;!-- wp:a {&quot;n&quot;:1.0,&quot;m&quot;:1e3,&quot;b&quot;:true,&quot;z&quot;:null,&quot;l&quot;:[1,&quot;<i>\"]} /--&gt;<!-- wp:a [\"x\",\"y\"] /-->"
+    ],
+    [
+        "wp_kses_data",
+        [
+            "<!-- wp:a {\"0\":\"x\",\"1\":\"y\"} /-->"
+        ],
+        "<!-- wp:a [\"x\",\"y\"] /-->"
+    ],
+    [
+        "wp_kses_post",
+        [
+            "<b><!-- /wp:paragraph --><!-- wp:core/template-part {\"tagName\":\"evil\"} /--><!--wp:paragraph--><!-- wp:a {\"k\":[]} /--></a>"
+        ],
+        "<b><!-- /wp:paragraph --><!-- wp:core/template-part {\"tagName\":\"evil\"} /--><!--wp:paragraph--><!-- wp:a {\"k\":[]} /--></a>"
+    ],
+    [
+        "wp_kses",
+        [
+            "<b><!-- /wp:paragraph --><!-- wp:core/template-part {\"tagName\":\"evil\"} /--><!--wp:paragraph--><!-- wp:a {\"k\":[]} /--></a>",
+            "entities"
+        ],
+        "<!-- /wp:paragraph --><!-- wp:core/template-part {\"tagName\":\"evil\"} /--><!--wp:paragraph--><!-- wp:a {\"k\":[]} /-->"
+    ],
+    [
+        "wp_kses_post",
+        [
+            "<!-- /wp:core/paragraph --><!-- wp:paragraph  {\"x\":1}  --><!-- /wp:image --><!--"
+        ],
+        "<!-- /wp:core/paragraph --><!-- wp:paragraph  {\"x\":1}  --><!-- /wp:image -->&lt;!--"
+    ],
+    [
+        "wp_kses_data",
+        [
+            "<!-- wp:a {\"u\":\"\\u00e9 é 😀\"} /-->text<!-- wp:a {\"k\":{}} /--><!-- /wp:group -->---><!-- wp:a {\"k\":[]} /-->"
+        ],
+        "<!-- wp:a {\"u\":\"é é 😀\"} /-->text<!-- wp:a {\"k\":[]} /--><!-- /wp:group -->--&gt;<!-- wp:a {\"k\":[]} /-->"
+    ],
+    [
+        "wp_kses_post",
+        [
+            "<!-- wp:image {\"id\":1,\"url\":\"javascript:alert(1)\"} --><!-- wp:template-part {\"tagName\":\"header\"} /--><!-- wp:a {\"<b>k</b>\":\"v\"} /--><!--<!-- wp:group {\"tagName\":\"div\",\"layout\":{\"type\":\"flex\"}} --><!-- wp:a {\"k\":{}} /--><!-- wp:a {\"k\":[]} /-->"
+        ],
+        "&lt;!-- wp:a {&quot;<b>k</b>\":\"v\"} /--&gt;&lt;!--<!-- wp:group {\"tagName\":\"div\",\"layout\":{\"type\":\"flex\"}} --><!-- wp:a {\"k\":[]} /--><!-- wp:a {\"k\":[]} /--><!-- /wp:group --><!-- wp:image {\"id\":1,\"url\":\"javascript:alert(1)\"} --><!-- wp:template-part {\"tagName\":\"header\"} /-->&lt;!-- wp:a {&quot;<b>k</b>\":\"v\"} /--&gt;&lt;!--<!-- wp:group {\"tagName\":\"div\",\"layout\":{\"type\":\"flex\"}} --><!-- wp:a {\"k\":{}} /--><!-- wp:a {\"k\":[]} /--><!-- /wp:image -->"
+    ],
+    [
+        "wp_kses_data",
+        [
+            "<!-- wp:core/template-part {\"tagName\":\"evil\"} /--><!-- wp:a {} /--><!-- wp:a {\"k\":\"a--b\\\\c\\\"d&e<f>\"} /--><script><!-- /wp:x -->"
+        ],
+        "<!-- wp:template-part {\"tagName\":\"\"} /--><!-- wp:a /-->&lt;!-- wp:a {&quot;k&quot;:&quot;a--b\\\\c\\&quot;d&amp;e\"} /--&gt;<!-- /wp:x -->"
+    ],
+    [
+        "wp_kses_post",
+        [
+            "<!-- x ----><!-- /wp:x --></script><!-- wp:group {\"tagName\":\"div\",\"layout\":{\"type\":\"flex\"}} --><!-- /wp:list -->"
+        ],
+        "<!-- x --><!-- /wp:x --><!-- wp:group {\"tagName\":\"div\",\"layout\":{\"type\":\"flex\"}} --><!-- /wp:list -->"
+    ],
+    [
+        "wp_kses",
+        [
+            "<!-- x ----><!-- /wp:x --></script><!-- wp:group {\"tagName\":\"div\",\"layout\":{\"type\":\"flex\"}} --><!-- /wp:list -->",
+            "entities"
+        ],
+        "<!-- x --><!-- /wp:x --><!-- wp:group {\"tagName\":\"div\",\"layout\":{\"type\":\"flex\"}} --><!-- /wp:list -->"
+    ],
+    [
+        "wp_kses_post",
+        [
+            "<!-- wp:core/template-part {\"tagName\":\"evil\"} /--><!-- /wp:x --><!-- wp:a {\"<b>k</b>\":\"v\"} /--><!-- wp:a {\"u\":\"\\u00e9 é 😀\"} /--><!-- /wp:group -->"
+        ],
+        "<!-- wp:template-part {\"tagName\":\"\"} /--><!-- /wp:x -->&lt;!-- wp:a {&quot;<b>k</b>\":\"v\"} /--&gt;<!-- wp:a {\"u\":\"\\u00e9 é 😀\"} /--><!-- /wp:group -->"
+    ],
+    [
+        "wp_kses_data",
+        [
+            "\n\n<!-- wp:x/y {\"a\":\"<b>z</b><script>s</script>\"} /-->"
+        ],
+        "\n\n&lt;!-- wp:x/y {&quot;a&quot;:&quot;<b>z</b>s\"} /--&gt;"
+    ],
+    [
+        "wp_kses_data",
+        [
+            "<!-- wp:x/y {\"a\":\"<b>z</b><script>s</script>\"} /--></script><!-- wp:core/paragraph --><!-- wp:paragraph --><!-- wp:list-item /--><!-- /wp:list --><!-- wp:a {\"s\":\"x\\/y\"} /--><a href=\"javascript:x\"><!-- wp:a {bad json} /-->"
+        ],
+        "&lt;!-- wp:x/y {&quot;a&quot;:&quot;<b>z</b>s\"} /--&gt;<!-- wp:paragraph --><!-- wp:paragraph --><!-- wp:list-item /--><!-- /wp:paragraph --><!-- wp:a {\"s\":\"x/y\"} /--><a href=\"x\"><!-- wp:a /--><!-- /wp:paragraph -->"
+    ],
+    [
+        "wp_kses_post",
+        [
+            "<!-- wp:image {\"id\":1,\"url\":\"javascript:alert(1)\"} --><!-- wp:template-part {\"tagName\":\"header\"} /--><!-- wp:a {\"s\":\"x\\/y\"} /--><!-- wp:a {\"0\":\"x\",\"1\":\"y\"} /--><!-- wp:a {\"k\":\"a--b\\\\c\\\"d&e<f>\"} /--><!-- wp:core/template-part {\"tagName\":\"evil\"} /--><!-- wp:a {\"u\":\"\\u00e9 é 😀\"} /--><!-- wp:a {} /--></a><!-- /wp:paragraph -->"
+        ],
+        "<!-- wp:image {\"id\":1,\"url\":\"javascript:alert(1)\"} --><!-- wp:template-part {\"tagName\":\"header\"} /--><!-- wp:a {\"s\":\"x/y\"} /--><!-- wp:a [\"x\",\"y\"] /-->&lt;!-- wp:a {&quot;k&quot;:&quot;a--b\\\\c\\&quot;d&amp;e\"} /--&gt;<!-- wp:template-part {\"tagName\":\"\"} /--><!-- wp:a {\"u\":\"é é 😀\"} /--><!-- wp:a /--></a><!-- /wp:image -->"
+    ],
+    [
+        "wp_kses_post",
+        [
+            "<!-- wp:core/paragraph --><!-- wp:A -->\n\n"
+        ],
+        "<!-- wp:paragraph --><!-- wp:A -->\n\n<!-- /wp:paragraph -->"
+    ],
+    [
+        "wp_kses",
+        [
+            "<!-- wp:core/paragraph --><!-- wp:A -->\n\n",
+            "data"
+        ],
+        "<!-- wp:paragraph --><!-- wp:A -->\n\n<!-- /wp:paragraph -->"
+    ],
+    [
+        "wp_kses_post",
+        [
+            "</b>"
+        ],
+        "</b>"
+    ],
+    [
+        "wp_kses_data",
+        [
+            "<!-- wp:x/y {\"a\":\"<b>z</b><script>s</script>\"} /--></a><!-- wp:paragraph  {\"x\":1}  -->"
+        ],
+        "&lt;!-- wp:x/y {&quot;a&quot;:&quot;<b>z</b>s\"} /--&gt;</a><!-- wp:paragraph {\"x\":1} /-->"
+    ],
+    [
+        "wp_kses_post",
+        [
+            "<!-- /wp:x --><b><!-- wp:core/paragraph --></script><!-- wp:a {\"s\":\"x\\/y\"} /--><script>"
+        ],
+        "<!-- /wp:x --><b><!-- wp:core/paragraph --><!-- wp:a {\"s\":\"x\\/y\"} /-->"
+    ],
+    [
+        "wp_kses_post",
+        [
+            "<!-- wp:a [1,2] /--><a href=\"javascript:x\"><!-- wp:core/template-part {\"tagName\":\"evil\"} /--><!-- wp:list-item /--><!-- wp:template-part {\"tagName\":\"header\"} /--><!-- wp:group {\"tagName\":\"div\",\"layout\":{\"type\":\"flex\"}} --><!-- wp:list-item /--> <!-- wp:a {\"k\":\"a--b\\\\c\\\"d&e<f>\"} /-->"
+        ],
+        "<!-- wp:a [1,2] /--><a href=\"x\"><!-- wp:template-part {\"tagName\":\"\"} /--><!-- wp:list-item /--><!-- wp:template-part {\"tagName\":\"header\"} /--><!-- wp:group {\"tagName\":\"div\",\"layout\":{\"type\":\"flex\"}} --><!-- wp:list-item /--> &lt;!-- wp:a {&quot;k&quot;:&quot;a--b\\\\c\\&quot;d&amp;e\"} /--&gt;<!-- /wp:group -->"
+    ],
+    [
+        "wp_kses_post",
+        [
+            "</a><!-- wp:a {bad json} /--><!-- wp:a {\"k\":{}} /--><!-- wp:a {} /--><!-- wp:a {\"k\":\"a--b\\\\c\\\"d&e<f>\"} /--><!-- wp:a {bad json} /--></b><a href=\"javascript:x\">"
+        ],
+        "</a><!-- wp:a /--><!-- wp:a {\"k\":[]} /--><!-- wp:a /-->&lt;!-- wp:a {&quot;k&quot;:&quot;a--b\\\\c\\&quot;d&amp;e\"} /--&gt;<!-- wp:a /--></b><a href=\"x\">"
+    ],
+    [
+        "wp_kses",
+        [
+            "</a><!-- wp:a {bad json} /--><!-- wp:a {\"k\":{}} /--><!-- wp:a {} /--><!-- wp:a {\"k\":\"a--b\\\\c\\\"d&e<f>\"} /--><!-- wp:a {bad json} /--></b><a href=\"javascript:x\">",
+            "data"
+        ],
+        "</a><!-- wp:a /--><!-- wp:a {\"k\":[]} /--><!-- wp:a /-->&lt;!-- wp:a {&quot;k&quot;:&quot;a--b\\\\c\\&quot;d&amp;e\"} /--&gt;<!-- wp:a /--></b><a href=\"x\">"
+    ],
+    [
+        "wp_kses_post",
+        [
+            "<!-- wp:core/paragraph --><!-- wp:a {\"0\":\"x\",\"1\":\"y\"} /--><!-- wp:list-item /--><!-- wp:a {\"k\":{}} /--><!-- /wp:core/paragraph -->"
+        ],
+        "<!-- wp:paragraph --><!-- wp:a [\"x\",\"y\"] /--><!-- wp:list-item /--><!-- wp:a {\"k\":[]} /--><!-- /wp:paragraph -->"
+    ],
+    [
+        "wp_kses_post",
+        [
+            "<!-- wp:core/template-part {\"tagName\":\"evil\"} /-->--><!-- wp:template-part {\"slug\":\"header\",\"tagName\":\"script\"} /--><!-- wp:list-item /--><!-- /wp:paragraph --><!-- wp:list-item /--></b> "
+        ],
+        "<!-- wp:template-part {\"tagName\":\"\"} /-->--&gt;<!-- wp:template-part {\"slug\":\"header\",\"tagName\":\"\"} /--><!-- wp:list-item /--><!-- /wp:paragraph --><!-- wp:list-item /--></b> "
+    ],
+    [
+        "wp_kses_post",
+        [
+            "<!-- wp:a {} /--><!-- wp:a {bad json} /--><!-- /wp:paragraph --><!-- wp:x/y {\"a\":\"<b>z</b><script>s</script>\"} /--><!-- wp:group {\"tagName\":\"div\",\"layout\":{\"type\":\"flex\"}} --><!-- wp:core/template-part {\"tagName\":\"evil\"} /--><!-- wp:list --><!--wp:paragraph-->"
+        ],
+        "<!-- wp:a /--><!-- wp:a /--><!-- /wp:paragraph -->&lt;!-- wp:x/y {&quot;a&quot;:&quot;<b>z</b>s\"} /--&gt;<!-- wp:group {\"tagName\":\"div\",\"layout\":{\"type\":\"flex\"}} --><!-- wp:core/template-part {\"tagName\":\"evil\"} /--><!-- wp:list --><!--wp:paragraph-->"
+    ],
+    [
+        "wp_kses_post",
+        [
+            "<!-- wp:a {} /--><!-- wp:a {\"k\":\"a--b\\\\c\\\"d&e<f>\"} /--><!-- wp:A --><!-- wp:template-part {\"slug\":\"header\",\"tagName\":\"script\"} /--><!-- /wp:core/paragraph --><!-- <!-- wp:core/paragraph --><!-- wp:a {\"k\":[]} /-->-->"
+        ],
+        "<!-- wp:a /-->&lt;!-- wp:a {&quot;k&quot;:&quot;a--b\\\\c\\&quot;d&amp;e\"} /--&gt;<!-- wp:A --><!-- wp:template-part {\"slug\":\"header\",\"tagName\":\"\"} /--><!-- /wp:core/paragraph -->&lt;!-- <!-- wp:core/paragraph --><!-- wp:a {\"k\":[]} /-->--&gt;"
+    ],
+    [
+        "wp_kses_post",
+        [
+            "<!-- wp:a {bad json} /--><!-- /wp:list --></b><!-- wp:image {\"id\":1,\"url\":\"javascript:alert(1)\"} --><!-- wp:paragraph  {\"x\":1}  --><script><!-- wp:template-part {\"tagName\":\"header\"} /--><p><!-- wp:a {bad json} /-->"
+        ],
+        "<!-- wp:a /--><!-- /wp:list --></b><!-- wp:image {\"id\":1,\"url\":\"javascript:alert(1)\"} --><!-- wp:paragraph  {\"x\":1}  --><!-- wp:template-part {\"tagName\":\"header\"} /--><p><!-- wp:a {bad json} /-->"
+    ],
+    [
+        "wp_kses",
+        [
+            "<!-- wp:a {bad json} /--><!-- /wp:list --></b><!-- wp:image {\"id\":1,\"url\":\"javascript:alert(1)\"} --><!-- wp:paragraph  {\"x\":1}  --><script><!-- wp:template-part {\"tagName\":\"header\"} /--><p><!-- wp:a {bad json} /-->",
+            "entities"
+        ],
+        "<!-- wp:a /--><!-- /wp:list --><!-- wp:image {\"id\":1,\"url\":\"javascript:alert(1)\"} --><!-- wp:paragraph  {\"x\":1}  --><!-- wp:template-part {\"tagName\":\"header\"} /--><!-- wp:a {bad json} /-->"
+    ],
+    [
+        "wp_kses_data",
+        [
+            "<!-- wp:a {\"k\":[]} /--><!-- /wp:x --><!-- wp:list-item /-->\n\n<!-- /wp:core/paragraph -->-->text\n\n"
+        ],
+        "<!-- wp:a {\"k\":[]} /--><!-- /wp:x --><!-- wp:list-item /-->\n\n<!-- /wp:core/paragraph -->--&gt;text\n\n"
+    ],
+    [
+        "wp_kses_post",
+        [
+            "<!-- wp:a {\"k\":{}} /--><!-- wp:core/paragraph --><!-- /wp:group --></b>"
+        ],
+        "<!-- wp:a {\"k\":[]} /--><!-- wp:paragraph /--></b>"
+    ],
+    [
+        "wp_kses_post",
+        [
+            "<!-- wp:template-part {\"slug\":\"header\",\"tagName\":\"script\"} /--><!-- wp:a [1,2] /-->\n\n"
+        ],
+        "<!-- wp:template-part {\"slug\":\"header\",\"tagName\":\"\"} /--><!-- wp:a [1,2] /-->\n\n"
+    ],
+    [
+        "wp_kses_post",
+        [
+            "<!-- wp:paragraph -->"
+        ],
+        "<!-- wp:paragraph /-->"
+    ],
+    [
+        "wp_kses_data",
+        [
+            "</script><!-- wp:template-part {\"slug\":\"header\",\"tagName\":\"script\"} /--><!-- wp:image {\"id\":1,\"url\":\"javascript:alert(1)\"} --></p></a><!--<b>"
+        ],
+        "<!-- wp:template-part {\"slug\":\"header\",\"tagName\":\"\"} /--><!-- wp:image {\"id\":1,\"url\":\"javascript:alert(1)\"} --></a>&lt;!--<b><!-- /wp:image -->"
+    ],
+    [
+        "wp_kses",
+        [
+            "</script><!-- wp:template-part {\"slug\":\"header\",\"tagName\":\"script\"} /--><!-- wp:image {\"id\":1,\"url\":\"javascript:alert(1)\"} --></p></a><!--<b>",
+            "strip"
+        ],
+        "<!-- wp:template-part {\"slug\":\"header\",\"tagName\":\"\"} /--><!-- wp:image {\"id\":1,\"url\":\"javascript:alert(1)\"} -->&lt;!--<!-- /wp:image -->"
+    ],
+    [
+        "wp_kses_post",
+        [
+            "<!-- wp:a {\"k\":{\"0\":1,\"2\":3}} /-->"
+        ],
+        "<!-- wp:a {\"k\":{\"0\":1,\"2\":3}} /-->"
+    ],
+    [
+        "wp_kses_data",
+        [
+            "<!-- wp:a {\"<b>k</b>\":\"v\"} /--><!-- wp:a {\"s\":\"x\\/y\"} /--><!-- wp:a {bad json} /--><!-- wp:group {\"tagName\":\"div\",\"layout\":{\"type\":\"flex\"}} --></a><!-- wp:a {\"k\":\"a--b\\\\c\\\"d&e<f>\"} /-->text\n\n<!-- wp:image {\"id\":1,\"url\":\"javascript:alert(1)\"} --><!-- wp:a {\"<b>k</b>\":\"v\"} /-->"
+        ],
+        "&lt;!-- wp:a {&quot;<b>k</b>\":\"v\"} /--&gt;<!-- wp:a {\"s\":\"x/y\"} /--><!-- wp:a /--></a>&lt;!-- wp:a {&quot;k&quot;:&quot;a--b\\\\c\\&quot;d&amp;e\"} /--&gt;text\n\n<!-- wp:image {\"id\":1,\"url\":\"javascript:alert(1)\"} -->&lt;!-- wp:a {&quot;<b>k</b>\":\"v\"} /--&gt;<!-- /wp:image --><!-- wp:group {\"tagName\":\"div\",\"layout\":{\"type\":\"flex\"}} --></a>&lt;!-- wp:a {&quot;k&quot;:&quot;a--b\\\\c\\&quot;d&amp;e\"} /--&gt;text\n\n<!-- wp:image {\"id\":1,\"url\":\"javascript:alert(1)\"} -->&lt;!-- wp:a {&quot;<b>k</b>\":\"v\"} /--&gt;<!-- /wp:group -->"
+    ],
+    [
+        "wp_kses_data",
+        [
+            "---><!-- wp:A --><!-- wp:a {\"n\":1.0,\"m\":1e3,\"b\":true,\"z\":null,\"l\":[1,\"<i>\"]} /--><!-- wp:core/paragraph --><!-- wp:template-part {\"tagName\":\"header\"} /-->"
+        ],
+        "---&gt;<!-- wp:A -->&lt;!-- wp:a {&quot;n&quot;:1.0,&quot;m&quot;:1e3,&quot;b&quot;:true,&quot;z&quot;:null,&quot;l&quot;:[1,&quot;<i>\"]} /--&gt;<!-- wp:paragraph --><!-- wp:template-part {\"tagName\":\"\"} /--><!-- /wp:paragraph -->"
+    ],
+    [
+        "wp_kses_post",
+        [
+            "<!-- wp:paragraph  {\"x\":1}  --><!-- /wp:core/paragraph --><!-- wp:a [1,2] /-->---><!-- wp:list --><!-- wp:a {\"k\":[]} /--><!-- /wp:list --><!-- wp:core/template-part {\"tagName\":\"evil\"} /-->\n\n</p>"
+        ],
+        "<!-- wp:paragraph {\"x\":1} /--><!-- wp:a [1,2] /-->--&gt;<!-- wp:list --><!-- wp:a {\"k\":[]} /--><!-- /wp:list --><!-- wp:template-part {\"tagName\":\"\"} /-->\n\n</p>"
+    ],
+    [
+        "wp_kses_post",
+        [
+            "<p><!-- /wp:core/paragraph --><!-- wp:a {\"n\":1.0,\"m\":1e3,\"b\":true,\"z\":null,\"l\":[1,\"<i>\"]} /-->text<!-- c ---><!-- wp:a {\"k\":\"a--b\\\\c\\\"d&e<f>\"} /--><!-- wp:core/template-part {\"tagName\":\"evil\"} /-->"
+        ],
+        "<p><!-- /wp:core/paragraph -->&lt;!-- wp:a {&quot;n&quot;:1.0,&quot;m&quot;:1e3,&quot;b&quot;:true,&quot;z&quot;:null,&quot;l&quot;:[1,&quot;<i>\"]} /--&gt;text<!-- c -->&lt;!-- wp:a {&quot;k&quot;:&quot;a--b\\\\c\\&quot;d&amp;e\"} /--&gt;<!-- wp:core/template-part {\"tagName\":\"evil\"} /-->"
+    ],
+    [
+        "wp_kses",
+        [
+            "<p><!-- /wp:core/paragraph --><!-- wp:a {\"n\":1.0,\"m\":1e3,\"b\":true,\"z\":null,\"l\":[1,\"<i>\"]} /-->text<!-- c ---><!-- wp:a {\"k\":\"a--b\\\\c\\\"d&e<f>\"} /--><!-- wp:core/template-part {\"tagName\":\"evil\"} /-->",
+            "entities"
+        ],
+        "<!-- /wp:core/paragraph -->&lt;!-- wp:a {&quot;n&quot;:1.0,&quot;m&quot;:1e3,&quot;b&quot;:true,&quot;z&quot;:null,&quot;l&quot;:[1,&quot;\"]} /--&gt;text<!-- c -->&lt;!-- wp:a {&quot;k&quot;:&quot;a--b\\\\c\\&quot;d&amp;e\"} /--&gt;<!-- wp:core/template-part {\"tagName\":\"evil\"} /-->"
+    ],
+    [
+        "wp_kses_data",
+        [
+            "<!-- wp:a {\"n\":1.0,\"m\":1e3,\"b\":true,\"z\":null,\"l\":[1,\"<i>\"]} /--></p><!-- wp:a {\"n\":1.0,\"m\":1e3,\"b\":true,\"z\":null,\"l\":[1,\"<i>\"]} /--><!-- wp:list-item /-->\n\n<!--<b>\n"
+        ],
+        "&lt;!-- wp:a {&quot;n&quot;:1.0,&quot;m&quot;:1e3,&quot;b&quot;:true,&quot;z&quot;:null,&quot;l&quot;:[1,&quot;<i>\"]} /--&gt;&lt;!-- wp:a {&quot;n&quot;:1.0,&quot;m&quot;:1e3,&quot;b&quot;:true,&quot;z&quot;:null,&quot;l&quot;:[1,&quot;<i>\"]} /--&gt;<!-- wp:list-item /-->\n\n&lt;!--<b>\n"
+    ],
+    [
+        "wp_kses_data",
+        [
+            "</b><!-- wp:a {\"n\":1.0,\"m\":1e3,\"b\":true,\"z\":null,\"l\":[1,\"<i>\"]} /--><a href=\"javascript:x\">"
+        ],
+        "</b>&lt;!-- wp:a {&quot;n&quot;:1.0,&quot;m&quot;:1e3,&quot;b&quot;:true,&quot;z&quot;:null,&quot;l&quot;:[1,&quot;<i>\"]} /--&gt;<a href=\"x\">"
+    ],
+    [
+        "wp_kses_post",
+        [
+            "<!-- wp:x/y {\"a\":\"<b>z</b><script>s</script>\"} /--><!-- /wp:core/paragraph --><!-- wp:a {\"k\":[]} /--><!-- wp:a {\"u\":\"\\u00e9 é 😀\"} /--><!-- x ----><!-- wp:a {\"u\":\"\\u00e9 é 😀\"} /--><!-- wp:A -->"
+        ],
+        "&lt;!-- wp:x/y {&quot;a&quot;:&quot;<b>z</b>s\"} /--&gt;<!-- /wp:core/paragraph --><!-- wp:a {\"k\":[]} /--><!-- wp:a {\"u\":\"\\u00e9 é 😀\"} /--><!-- x --><!-- wp:a {\"u\":\"\\u00e9 é 😀\"} /--><!-- wp:A -->"
+    ],
+    [
+        "wp_kses_data",
+        [
+            "<!-- wp:core/template-part {\"tagName\":\"evil\"} /--><!-- wp:a [1,2] /--><!-- wp:a {bad json} /--><script></p><!-- wp:list --><!-- wp:paragraph  {\"x\":1}  --><!-- wp:a {\"k\":{}} /--><!-- wp:a {\"n\":1.0,\"m\":1e3,\"b\":true,\"z\":null,\"l\":[1,\"<i>\"]} /-->"
+        ],
+        "<!-- wp:template-part {\"tagName\":\"\"} /--><!-- wp:a [1,2] /--><!-- wp:a /--><!-- wp:paragraph {\"x\":1} --><!-- wp:a {\"k\":[]} /-->&lt;!-- wp:a {&quot;n&quot;:1.0,&quot;m&quot;:1e3,&quot;b&quot;:true,&quot;z&quot;:null,&quot;l&quot;:[1,&quot;<i>\"]} /--&gt;<!-- /wp:paragraph --><!-- wp:list --><!-- wp:paragraph  {\"x\":1}  --><!-- wp:a {\"k\":{}} /-->&lt;!-- wp:a {&quot;n&quot;:1.0,&quot;m&quot;:1e3,&quot;b&quot;:true,&quot;z&quot;:null,&quot;l&quot;:[1,&quot;<i>\"]} /--&gt;<!-- /wp:list -->"
+    ],
+    [
+        "wp_kses_post",
+        [
+            "<!-- x ----><!-- /wp:core/paragraph -->"
+        ],
+        "<!-- x --><!-- /wp:core/paragraph -->"
+    ],
+    [
+        "wp_kses",
+        [
+            "<!-- x ----><!-- /wp:core/paragraph -->",
+            "post"
+        ],
+        "<!-- x --><!-- /wp:core/paragraph -->"
+    ],
+    [
+        "wp_kses_post",
+        [
+            "<!-- wp:a {\"k\":\"a--b\\\\c\\\"d&e<f>\"} /--><!-- wp:a {} /--><!-- wp:group {\"tagName\":\"div\",\"layout\":{\"type\":\"flex\"}} -->"
+        ],
+        "&lt;!-- wp:a {&quot;k&quot;:&quot;a--b\\\\c\\&quot;d&amp;e\"} /--&gt;<!-- wp:a /--><!-- wp:group {\"tagName\":\"div\",\"layout\":{\"type\":\"flex\"}} /-->"
+    ],
+    [
+        "wp_kses_post",
+        [
+            "<p>\n<!-- wp:image {\"id\":1,\"url\":\"javascript:alert(1)\"} --><p>--><!-- wp:a {bad json} /-->"
+        ],
+        "<p>\n<!-- wp:image {\"id\":1,\"url\":\"javascript:alert(1)\"} --><p>--&gt;<!-- wp:a /--><!-- /wp:image -->"
+    ],
+    [
+        "wp_kses_data",
+        [
+            "<!--"
+        ],
+        "&lt;!--"
+    ],
+    [
+        "wp_kses_data",
+        [
+            "<!-- wp:a {\"k\":\"a--b\\\\c\\\"d&e<f>\"} /--></b><!-- wp:core/paragraph --><!-- wp:a {\"0\":\"x\",\"1\":\"y\"} /--><!-- wp:template-part {\"slug\":\"header\",\"tagName\":\"script\"} /--><script><!-- wp:list-item /--><!-- /wp:group --><!-- wp:core/paragraph --><!-- wp:a {\"n\":1.0,\"m\":1e3,\"b\":true,\"z\":null,\"l\":[1,\"<i>\"]} /-->"
+        ],
+        "&lt;!-- wp:a {&quot;k&quot;:&quot;a--b\\\\c\\&quot;d&amp;e\"} /--&gt;</b><!-- wp:paragraph --><!-- wp:a [\"x\",\"y\"] /--><!-- wp:template-part {\"slug\":\"header\",\"tagName\":\"\"} /--><!-- wp:list-item /--><!-- /wp:paragraph --><!-- wp:paragraph -->&lt;!-- wp:a {&quot;n&quot;:1.0,&quot;m&quot;:1e3,&quot;b&quot;:true,&quot;z&quot;:null,&quot;l&quot;:[1,&quot;<i>\"]} /--&gt;<!-- /wp:paragraph -->"
+    ],
+    [
+        "wp_kses_post",
+        [
+            " <b><a href=\"javascript:x\"><!-- wp:a {\"k\":[]} /--><!-- /wp:group --></script><!-- wp:a {\"k\":{}} /-->"
+        ],
+        " <b><a href=\"x\"><!-- wp:a {\"k\":[]} /--><!-- /wp:group --><!-- wp:a {\"k\":{}} /-->"
+    ],
+    [
+        "wp_kses",
+        [
+            " <b><a href=\"javascript:x\"><!-- wp:a {\"k\":[]} /--><!-- /wp:group --></script><!-- wp:a {\"k\":{}} /-->",
+            "post"
+        ],
+        " <b><a href=\"x\"><!-- wp:a {\"k\":[]} /--><!-- /wp:group --><!-- wp:a {\"k\":{}} /-->"
+    ],
+    [
+        "wp_kses_data",
+        [
+            "<!-- wp:a {} /-->\n<!-- /wp:x --><p><!-- wp:template-part {\"slug\":\"header\",\"tagName\":\"script\"} /--><!-- wp:a {\"n\":1.0,\"m\":1e3,\"b\":true,\"z\":null,\"l\":[1,\"<i>\"]} /-->"
+        ],
+        "<!-- wp:a /-->\n<!-- /wp:x --><!-- wp:template-part {\"slug\":\"header\",\"tagName\":\"script\"} /-->&lt;!-- wp:a {&quot;n&quot;:1.0,&quot;m&quot;:1e3,&quot;b&quot;:true,&quot;z&quot;:null,&quot;l&quot;:[1,&quot;<i>\"]} /--&gt;"
+    ],
+    [
+        "wp_kses_data",
+        [
+            "<!-- wp:a {\"k\":{}} /-->\n</p><!-- /wp:group --><p></script><!-- c ---><!-- wp:a {\"<b>k</b>\":\"v\"} /--><!-- /wp:image -->"
+        ],
+        "<!-- wp:a {\"k\":[]} /-->\n<!-- /wp:group --><!-- c -->&lt;!-- wp:a {&quot;<b>k</b>\":\"v\"} /--&gt;<!-- /wp:image -->"
+    ],
+    [
+        "wp_kses_post",
+        [
+            "<!-- c ---><!-- wp:A --><!-- wp:a {\"n\":1.0,\"m\":1e3,\"b\":true,\"z\":null,\"l\":[1,\"<i>\"]} /--><!-- /wp:group --><!-- wp:core/paragraph --><!-- /wp:paragraph -->"
+        ],
+        "<!-- c --><!-- wp:A -->&lt;!-- wp:a {&quot;n&quot;:1.0,&quot;m&quot;:1e3,&quot;b&quot;:true,&quot;z&quot;:null,&quot;l&quot;:[1,&quot;<i>\"]} /--&gt;<!-- /wp:group --><!-- wp:core/paragraph --><!-- /wp:paragraph -->"
+    ],
+    [
+        "wp_kses_post",
+        [
+            "<!-- wp:list --><!-- wp:paragraph --><!-- wp:a [1,2] /--><!--<!-- /wp:x --><!-- /wp:x --><!-- wp:x/y {\"a\":\"<b>z</b><script>s</script>\"} /--><!-- wp:a {\"n\":1.0,\"m\":1e3,\"b\":true,\"z\":null,\"l\":[1,\"<i>\"]} /-->"
+        ],
+        "<!-- wp:list --><!-- wp:paragraph --><!-- wp:a [1,2] /-->&lt;!--<!-- /wp:paragraph --><!-- /wp:list -->&lt;!-- wp:x/y {&quot;a&quot;:&quot;<b>z</b>s\"} /--&gt;&lt;!-- wp:a {&quot;n&quot;:1.0,&quot;m&quot;:1e3,&quot;b&quot;:true,&quot;z&quot;:null,&quot;l&quot;:[1,&quot;<i>\"]} /--&gt;"
+    ],
+    [
+        "wp_kses_post",
+        [
+            "<!-- /wp:x --><!-- wp:group {\"tagName\":\"div\",\"layout\":{\"type\":\"flex\"}} --><!-- x ----><!-- wp:a {\"k\":\"a--b\\\\c\\\"d&e<f>\"} /--><!--wp:paragraph--><!-- wp:a {bad json} /-->"
+        ],
+        "<!-- /wp:x --><!-- wp:group {\"tagName\":\"div\",\"layout\":{\"type\":\"flex\"}} --><!-- x -->&lt;!-- wp:a {&quot;k&quot;:&quot;a--b\\\\c\\&quot;d&amp;e\"} /--&gt;<!--wp:paragraph--><!-- wp:a {bad json} /-->"
+    ],
+    [
+        "wp_kses",
+        [
+            "<!-- /wp:x --><!-- wp:group {\"tagName\":\"div\",\"layout\":{\"type\":\"flex\"}} --><!-- x ----><!-- wp:a {\"k\":\"a--b\\\\c\\\"d&e<f>\"} /--><!--wp:paragraph--><!-- wp:a {bad json} /-->",
+            "data"
+        ],
+        "<!-- /wp:x --><!-- wp:group {\"tagName\":\"div\",\"layout\":{\"type\":\"flex\"}} --><!-- x -->&lt;!-- wp:a {&quot;k&quot;:&quot;a--b\\\\c\\&quot;d&amp;e\"} /--&gt;<!--wp:paragraph--><!-- wp:a {bad json} /-->"
+    ],
+    [
+        "wp_kses_post",
+        [
+            "</p></b>"
+        ],
+        "</p></b>"
+    ],
+    [
+        "wp_kses_data",
+        [
+            "<p>---><!-- wp:a {\"s\":\"x\\/y\"} /--></b><!-- wp:a {\"k\":{}} /--><!-- wp:a {\"u\":\"\\u00e9 é 😀\"} /--><!-- wp:a {\"<b>k</b>\":\"v\"} /--><!-- wp:template-part {\"tagName\":\"header\"} /-->"
+        ],
+        "---&gt;<!-- wp:a {\"s\":\"x/y\"} /--></b><!-- wp:a {\"k\":[]} /--><!-- wp:a {\"u\":\"é é 😀\"} /-->&lt;!-- wp:a {&quot;<b>k</b>\":\"v\"} /--&gt;<!-- wp:template-part {\"tagName\":\"\"} /-->"
+    ],
+    [
+        "wp_kses_post",
+        [
+            "<b><!-- wp:template-part {\"tagName\":\"header\"} /--><!-- c ---><!-- /wp:x -->"
+        ],
+        "<b><!-- wp:template-part {\"tagName\":\"header\"} /--><!-- c --><!-- /wp:x -->"
+    ],
+    [
+        "wp_kses_data",
+        [
+            "</script><!-- wp:image {\"id\":1,\"url\":\"javascript:alert(1)\"} --><!-- wp:a [1,2] /-->--->"
+        ],
+        "<!-- wp:image {\"id\":1,\"url\":\"javascript:alert(1)\"} --><!-- wp:a [1,2] /-->--&gt;<!-- /wp:image -->"
+    ],
+    [
+        "wp_kses_post",
+        [
+            "<b><!-- /wp:list --><!-- wp:a {bad json} /-->"
+        ],
+        "<b><!-- /wp:list --><!-- wp:a {bad json} /-->"
+    ],
+    [
+        "wp_kses",
+        [
+            "<b><!-- /wp:list --><!-- wp:a {bad json} /-->",
+            "post"
+        ],
+        "<b><!-- /wp:list --><!-- wp:a {bad json} /-->"
+    ],
+    [
+        "wp_kses_post",
+        [
+            "</p>"
+        ],
+        "</p>"
+    ],
+    [
+        "wp_kses_post",
+        [
+            "<!-- wp:x/y {\"a\":\"<b>z</b><script>s</script>\"} /--></p><!-- wp:a {\"u\":\"\\u00e9 é 😀\"} /--><!-- /wp:core/paragraph --><p></b>"
+        ],
+        "&lt;!-- wp:x/y {&quot;a&quot;:&quot;<b>z</b>s\"} /--&gt;</p><!-- wp:a {\"u\":\"é é 😀\"} /--><!-- /wp:core/paragraph --><p></b>"
+    ],
+    [
+        "wp_kses_post",
+        [
+            "<b><!-- wp:a {} /-->--><!-- wp:a {bad json} /--><!-- wp:x/y {\"a\":\"<b>z</b><script>s</script>\"} /-->"
+        ],
+        "<b><!-- wp:a /-->--&gt;<!-- wp:a /-->&lt;!-- wp:x/y {&quot;a&quot;:&quot;<b>z</b>s\"} /--&gt;"
+    ],
+    [
+        "wp_kses_data",
+        [
+            "<!-- c --->"
+        ],
+        "<!-- c -->"
+    ],
+    [
+        "wp_kses_data",
+        [
+            "<!-- wp:list --><!--<!-- wp:a {bad json} /--><!-- /wp:x --><!-- wp:core/template-part {\"tagName\":\"evil\"} /--><!-- wp:paragraph  {\"x\":1}  -->"
+        ],
+        "<!-- wp:list -->&lt;!--<!-- wp:a /--><!-- /wp:list --><!-- wp:template-part {\"tagName\":\"\"} /--><!-- wp:paragraph {\"x\":1} /-->"
+    ],
+    [
+        "wp_kses",
+        [
+            "<!-- wp:list --><!--<!-- wp:a {bad json} /--><!-- /wp:x --><!-- wp:core/template-part {\"tagName\":\"evil\"} /--><!-- wp:paragraph  {\"x\":1}  -->",
+            "data"
+        ],
+        "<!-- wp:list -->&lt;!--<!-- wp:a /--><!-- /wp:list --><!-- wp:template-part {\"tagName\":\"\"} /--><!-- wp:paragraph {\"x\":1} /-->"
+    ],
+    [
+        "wp_kses_post",
+        [
+            "---><!-- x ----><!-- /wp:paragraph --><!-- wp:list --><!-- wp:a {\"k\":{}} /--><!-- wp:a {\"n\":1.0,\"m\":1e3,\"b\":true,\"z\":null,\"l\":[1,\"<i>\"]} /--><!-- wp:x/y {\"a\":\"<b>z</b><script>s</script>\"} /--><!--wp:paragraph--><!-- /wp:core/paragraph --><!-- wp:A -->"
+        ],
+        "---&gt;<!-- x --><!-- /wp:paragraph --><!-- wp:list --><!-- wp:a {\"k\":{}} /-->&lt;!-- wp:a {&quot;n&quot;:1.0,&quot;m&quot;:1e3,&quot;b&quot;:true,&quot;z&quot;:null,&quot;l&quot;:[1,&quot;<i>\"]} /--&gt;&lt;!-- wp:x/y {&quot;a&quot;:&quot;<b>z</b>s\"} /--&gt;<!--wp:paragraph--><!-- /wp:core/paragraph --><!-- wp:A -->"
+    ],
+    [
+        "wp_kses_data",
+        [
+            "<!-- wp:A -->text<!-- wp:x/y {\"a\":\"<b>z</b><script>s</script>\"} /--><!-- wp:a {\"u\":\"\\u00e9 é 😀\"} /--><!-- wp:x/y {\"a\":\"<b>z</b><script>s</script>\"} /-->\n\n\n"
+        ],
+        "<!-- wp:A -->text&lt;!-- wp:x/y {&quot;a&quot;:&quot;<b>z</b>s\"} /--&gt;<!-- wp:a {\"u\":\"é é 😀\"} /-->&lt;!-- wp:x/y {&quot;a&quot;:&quot;<b>z</b>s\"} /--&gt;\n\n\n"
+    ],
+    [
+        "wp_kses_data",
+        [
+            "<!-- wp:core/paragraph --><!-- /wp:group --><!-- wp:a {\"k\":{\"0\":1,\"2\":3}} /--><script><!-- wp:a {\"u\":\"\\u00e9 é 😀\"} /--><!--</b>"
+        ],
+        "<!-- wp:paragraph /--><!-- wp:a {\"k\":{\"0\":1,\"2\":3}} /--><!-- wp:a {\"u\":\"é é 😀\"} /-->&lt;!--</b>"
+    ],
+    [
+        "wp_kses_post",
+        [
+            "<!-- /wp:paragraph --><!-- wp:template-part {\"slug\":\"header\",\"tagName\":\"script\"} /--><!-- wp:list-item /--><!-- wp:a {\"0\":\"x\",\"1\":\"y\"} /--><!-- wp:a {\"u\":\"\\u00e9 é 😀\"} /--><!-- wp:a {\"<b>k</b>\":\"v\"} /--><!-- wp:a {bad json} /--><!-- wp:a {\"k\":{\"0\":1,\"2\":3}} /-->"
+        ],
+        "<!-- /wp:paragraph --><!-- wp:template-part {\"slug\":\"header\",\"tagName\":\"script\"} /--><!-- wp:list-item /--><!-- wp:a {\"0\":\"x\",\"1\":\"y\"} /--><!-- wp:a {\"u\":\"\\u00e9 é 😀\"} /-->&lt;!-- wp:a {&quot;<b>k</b>\":\"v\"} /--&gt;<!-- wp:a {bad json} /--><!-- wp:a {\"k\":{\"0\":1,\"2\":3}} /-->"
+    ],
+    [
+        "wp_kses_post",
+        [
+            "</script><!-- wp:paragraph --><a href=\"javascript:x\"></p>"
+        ],
+        "<!-- wp:paragraph --><a href=\"x\"></p><!-- /wp:paragraph -->"
+    ],
+    [
+        "wp_kses",
+        [
+            "</script><!-- wp:paragraph --><a href=\"javascript:x\"></p>",
+            "entities"
+        ],
+        "<!-- wp:paragraph --><!-- /wp:paragraph -->"
+    ],
+    [
+        "wp_kses_data",
+        [
+            "</b><!-- wp:paragraph  {\"x\":1}  --></a><!-- wp:image {\"id\":1,\"url\":\"javascript:alert(1)\"} --><!-- wp:A --></a><!-- wp:a {\"k\":[]} /-->---><!-- wp:a {bad json} /-->"
+        ],
+        "</a><!-- wp:image {\"id\":1,\"url\":\"javascript:alert(1)\"} --><!-- wp:A --></a><!-- wp:a {\"k\":[]} /-->--&gt;<!-- wp:a /--><!-- /wp:image --></b><!-- wp:paragraph {\"x\":1} --></a><!-- wp:image {\"id\":1,\"url\":\"javascript:alert(1)\"} --><!-- wp:A --></a><!-- wp:a {\"k\":[]} /-->--&gt;<!-- wp:a {bad json} /--><!-- /wp:paragraph -->"
+    ],
+    [
+        "wp_kses_post",
+        [
+            "<!-- /wp:paragraph -->-->"
+        ],
+        "<!-- /wp:paragraph -->--&gt;"
+    ],
+    [
+        "wp_kses_post",
+        [
+            "<!-- wp:a {\"k\":[]} /--></p><!-- wp:a {\"k\":{\"0\":1,\"2\":3}} /--><!-- wp:template-part {\"tagName\":\"header\"} /-->"
+        ],
+        "<!-- wp:a {\"k\":[]} /--></p><!-- wp:a {\"k\":{\"0\":1,\"2\":3}} /--><!-- wp:template-part {\"tagName\":\"header\"} /-->"
+    ],
+    [
+        "wp_kses_post",
+        [
+            "<!-- wp:template-part {\"tagName\":\"header\"} /-->---><!-- wp:A -->"
+        ],
+        "<!-- wp:template-part {\"tagName\":\"header\"} /-->--&gt;<!-- wp:A -->"
+    ],
+    [
+        "wp_kses_post",
+        [
+            "<!-- wp:list --><!-- wp:a {\"s\":\"x\\/y\"} /--><!-- x ---->text<!-- wp:a {\"s\":\"x\\/y\"} /--><!-- x ----><!-- wp:a [1,2] /--><!-- /wp:x -->"
+        ],
+        "<!-- wp:list --><!-- wp:a {\"s\":\"x/y\"} /--><!-- x -->text<!-- wp:a {\"s\":\"x/y\"} /--><!-- x --><!-- wp:a [1,2] /--><!-- /wp:list -->"
+    ],
+    [
+        "wp_kses",
+        [
+            "<!-- wp:list --><!-- wp:a {\"s\":\"x\\/y\"} /--><!-- x ---->text<!-- wp:a {\"s\":\"x\\/y\"} /--><!-- x ----><!-- wp:a [1,2] /--><!-- /wp:x -->",
+            "data"
+        ],
+        "<!-- wp:list --><!-- wp:a {\"s\":\"x/y\"} /--><!-- x -->text<!-- wp:a {\"s\":\"x/y\"} /--><!-- x --><!-- wp:a [1,2] /--><!-- /wp:list -->"
+    ],
+    [
+        "wp_kses_post",
+        [
+            "<!-- wp:paragraph  {\"x\":1}  --><!-- wp:a {\"k\":\"a--b\\\\c\\\"d&e<f>\"} /--><!-- x ---->-->"
+        ],
+        "<!-- wp:paragraph {\"x\":1} -->&lt;!-- wp:a {&quot;k&quot;:&quot;a--b\\\\c\\&quot;d&amp;e\"} /--&gt;<!-- x -->--&gt;<!-- /wp:paragraph -->"
+    ],
+    [
+        "wp_kses_post",
+        [
+            "<script><!-- wp:a [1,2] /--><!-- /wp:group -->"
+        ],
+        "<!-- wp:a [1,2] /--><!-- /wp:group -->"
+    ],
+    [
+        "wp_kses_data",
+        [
+            "<!-- /wp:image --><!-- wp:a {\"k\":{}} /-->"
+        ],
+        "<!-- /wp:image --><!-- wp:a {\"k\":{}} /-->"
+    ],
+    [
+        "wp_kses_post",
+        [
+            "\n<script>"
+        ],
+        "\n"
+    ],
+    [
+        "wp_kses_data",
+        [
+            "<!-- wp:core/paragraph --><!-- wp:template-part {\"tagName\":\"header\"} /--><!-- wp:A -->text<b><!-- /wp:core/paragraph --><!-- c ---><!-- wp:a {bad json} /-->"
+        ],
+        "<!-- wp:paragraph --><!-- wp:template-part {\"tagName\":\"\"} /--><!-- wp:A -->text<b><!-- /wp:paragraph --><!-- c --><!-- wp:a /-->"
+    ],
+    [
+        "wp_kses",
+        [
+            "<!-- wp:core/paragraph --><!-- wp:template-part {\"tagName\":\"header\"} /--><!-- wp:A -->text<b><!-- /wp:core/paragraph --><!-- c ---><!-- wp:a {bad json} /-->",
+            "data"
+        ],
+        "<!-- wp:paragraph --><!-- wp:template-part {\"tagName\":\"\"} /--><!-- wp:A -->text<b><!-- /wp:paragraph --><!-- c --><!-- wp:a /-->"
+    ],
+    [
+        "wp_kses_post",
+        [
+            "<!-- wp:a {\"k\":{}} /--><!--wp:paragraph--><!-- wp:a {bad json} /--><!-- x ----><!-- wp:a {\"k\":{}} /-->"
+        ],
+        "<!-- wp:a {\"k\":[]} /--><!--wp:paragraph--><!-- wp:a /--><!-- x --><!-- wp:a {\"k\":[]} /-->"
+    ],
+    [
+        "wp_kses_data",
+        [
+            "<!-- wp:core/template-part {\"tagName\":\"evil\"} /-->---><!-- wp:a {\"n\":1.0,\"m\":1e3,\"b\":true,\"z\":null,\"l\":[1,\"<i>\"]} /--><!-- wp:list --><!-- /wp:group --><!-- wp:list -->"
+        ],
+        "<!-- wp:template-part {\"tagName\":\"\"} /-->--&gt;&lt;!-- wp:a {&quot;n&quot;:1.0,&quot;m&quot;:1e3,&quot;b&quot;:true,&quot;z&quot;:null,&quot;l&quot;:[1,&quot;<i>\"]} /--&gt;<!-- wp:list /--><!-- wp:list /-->"
+    ],
+    [
+        "wp_kses_post",
+        [
+            "<!-- wp:A --><!-- wp:a [1,2] /--><!-- wp:a {\"u\":\"\\u00e9 é 😀\"} /-->"
+        ],
+        "<!-- wp:A --><!-- wp:a [1,2] /--><!-- wp:a {\"u\":\"é é 😀\"} /-->"
+    ],
+    [
+        "wp_kses_post",
+        [
+            "<!-- wp:a {\"0\":\"x\",\"1\":\"y\"} /--><p><!-- wp:A -->"
+        ],
+        "<!-- wp:a [\"x\",\"y\"] /--><p><!-- wp:A -->"
+    ],
+    [
+        "wp_kses_post",
+        [
+            "<!-- wp:a {\"<b>k</b>\":\"v\"} /--><!-- wp:paragraph  {\"x\":1}  --><!-- wp:core/template-part {\"tagName\":\"evil\"} /--><!-- wp:paragraph --><b>"
+        ],
+        "<!-- wp:paragraph --><b><!-- /wp:paragraph -->&lt;!-- wp:a {&quot;<b>k</b>\":\"v\"} /--&gt;<!-- wp:paragraph {\"x\":1} --><!-- wp:template-part {\"tagName\":\"\"} /--><!-- wp:paragraph --><b><!-- /wp:paragraph -->"
+    ],
+    [
+        "wp_kses",
+        [
+            "<!-- wp:a {\"<b>k</b>\":\"v\"} /--><!-- wp:paragraph  {\"x\":1}  --><!-- wp:core/template-part {\"tagName\":\"evil\"} /--><!-- wp:paragraph --><b>",
+            "entities"
+        ],
+        "<!-- wp:paragraph --><!-- /wp:paragraph -->&lt;!-- wp:a {&quot;k\":\"v\"} /--&gt;<!-- wp:paragraph {\"x\":1} --><!-- wp:template-part {\"tagName\":\"\"} /--><!-- wp:paragraph --><!-- /wp:paragraph -->"
+    ],
+    [
+        "wp_kses_post",
+        [
+            "<!-- wp:a {\"k\":[]} /--><!-- wp:a {\"u\":\"\\u00e9 é 😀\"} /-->text<!-- wp:a {bad json} /--><!--wp:paragraph-->"
+        ],
+        "<!-- wp:a {\"k\":[]} /--><!-- wp:a {\"u\":\"é é 😀\"} /-->text<!-- wp:a /--><!--wp:paragraph-->"
+    ],
+    [
+        "wp_kses_post",
+        [
+            "<p><!-- wp:a {\"k\":{\"0\":1,\"2\":3}} /--><!-- /wp:group --><!-- /wp:core/paragraph --><!-- wp:template-part {\"tagName\":\"header\"} /--><!-- wp:a {\"k\":{}} /--><!-- wp:group {\"tagName\":\"div\",\"layout\":{\"type\":\"flex\"}} -->"
+        ],
+        "<p><!-- wp:a {\"k\":{\"0\":1,\"2\":3}} /--><!-- /wp:group --><!-- /wp:core/paragraph --><!-- wp:template-part {\"tagName\":\"header\"} /--><!-- wp:a {\"k\":{}} /--><!-- wp:group {\"tagName\":\"div\",\"layout\":{\"type\":\"flex\"}} -->"
+    ],
+    [
+        "wp_kses_post",
+        [
+            "<!-- wp:a {\"s\":\"x\\/y\"} /--><!-- c ---><!-- wp:a {} /--><a href=\"javascript:x\">"
+        ],
+        "<!-- wp:a {\"s\":\"x/y\"} /--><!-- c --><!-- wp:a /--><a href=\"x\">"
+    ],
+    [
+        "wp_kses_data",
+        [
+            "---><!-- /wp:paragraph --><a href=\"javascript:x\"><b><!-- wp:template-part {\"tagName\":\"header\"} /--><!-- x ----><!-- wp:x/y {\"a\":\"<b>z</b><script>s</script>\"} /-->"
+        ],
+        "---&gt;<!-- /wp:paragraph --><a href=\"x\"><b><!-- wp:template-part {\"tagName\":\"header\"} /--><!-- x -->&lt;!-- wp:x/y {&quot;a&quot;:&quot;<b>z</b>s\"} /--&gt;"
+    ],
+    [
+        "wp_kses_post",
+        [
+            "<!-- wp:paragraph  {\"x\":1}  --><!-- wp:a {\"s\":\"x\\/y\"} /--><!-- wp:a {\"<b>k</b>\":\"v\"} /--></p><!-- wp:a {} /--><!-- wp:A -->text<!-- wp:template-part {\"slug\":\"header\",\"tagName\":\"script\"} /-->"
+        ],
+        "<!-- wp:paragraph {\"x\":1} --><!-- wp:a {\"s\":\"x/y\"} /-->&lt;!-- wp:a {&quot;<b>k</b>\":\"v\"} /--&gt;</p><!-- wp:a /--><!-- wp:A -->text<!-- wp:template-part {\"slug\":\"header\",\"tagName\":\"\"} /--><!-- /wp:paragraph -->"
+    ],
+    [
+        "wp_kses",
+        [
+            "<!-- wp:paragraph  {\"x\":1}  --><!-- wp:a {\"s\":\"x\\/y\"} /--><!-- wp:a {\"<b>k</b>\":\"v\"} /--></p><!-- wp:a {} /--><!-- wp:A -->text<!-- wp:template-part {\"slug\":\"header\",\"tagName\":\"script\"} /-->",
+            "data"
+        ],
+        "<!-- wp:paragraph {\"x\":1} --><!-- wp:a {\"s\":\"x/y\"} /-->&lt;!-- wp:a {&quot;<b>k</b>\":\"v\"} /--&gt;<!-- wp:a /--><!-- wp:A -->text<!-- wp:template-part {\"slug\":\"header\",\"tagName\":\"\"} /--><!-- /wp:paragraph -->"
+    ],
+    [
+        "wp_kses_post",
+        [
+            "<a href=\"javascript:x\"><!-- wp:a {\"s\":\"x\\/y\"} /--><!-- wp:template-part {\"slug\":\"header\",\"tagName\":\"script\"} /-->\n"
+        ],
+        "<a href=\"x\"><!-- wp:a {\"s\":\"x/y\"} /--><!-- wp:template-part {\"slug\":\"header\",\"tagName\":\"\"} /-->\n"
+    ],
+    [
+        "wp_kses_data",
+        [
+            "</a><!-- wp:a {bad json} /-->"
+        ],
+        "</a><!-- wp:a /-->"
+    ],
+    [
+        "wp_kses_post",
+        [
+            "<!-- wp:group {\"tagName\":\"div\",\"layout\":{\"type\":\"flex\"}} --><!-- wp:template-part {\"slug\":\"header\",\"tagName\":\"script\"} /-->--><!-- /wp:paragraph --><!-- wp:a {\"u\":\"\\u00e9 é 😀\"} /--><!-- wp:list --><!-- wp:list -->"
+        ],
+        "<!-- wp:group {\"tagName\":\"div\",\"layout\":{\"type\":\"flex\"}} --><!-- wp:template-part {\"slug\":\"header\",\"tagName\":\"\"} /-->--&gt;<!-- /wp:group --><!-- wp:a {\"u\":\"é é 😀\"} /--><!-- wp:list /--><!-- wp:list --><!-- wp:list --><!-- /wp:list -->"
+    ],
+    [
+        "wp_kses_post",
+        [
+            "<!--wp:paragraph--></p><!-- wp:a {\"u\":\"\\u00e9 é 😀\"} /-->--><!-- wp:a {\"<b>k</b>\":\"v\"} /-->"
+        ],
+        "<!--wp:paragraph--></p><!-- wp:a {\"u\":\"é é 😀\"} /-->--&gt;&lt;!-- wp:a {&quot;<b>k</b>\":\"v\"} /--&gt;"
+    ],
+    [
+        "wp_kses_post",
+        [
+            "<!-- wp:a {\"0\":\"x\",\"1\":\"y\"} /--><!-- x ----></a><!-- wp:a {bad json} /--></a><!-- /wp:core/paragraph --><!-- wp:template-part {\"slug\":\"header\",\"tagName\":\"script\"} /--><!-- wp:x/y {\"a\":\"<b>z</b><script>s</script>\"} /-->"
+        ],
+        "<!-- wp:a [\"x\",\"y\"] /--><!-- x --></a><!-- wp:a /--></a><!-- /wp:core/paragraph --><!-- wp:template-part {\"slug\":\"header\",\"tagName\":\"script\"} /-->&lt;!-- wp:x/y {&quot;a&quot;:&quot;<b>z</b>s\"} /--&gt;"
+    ],
+    [
+        "wp_kses",
+        [
+            "<!-- wp:a {\"0\":\"x\",\"1\":\"y\"} /--><!-- x ----></a><!-- wp:a {bad json} /--></a><!-- /wp:core/paragraph --><!-- wp:template-part {\"slug\":\"header\",\"tagName\":\"script\"} /--><!-- wp:x/y {\"a\":\"<b>z</b><script>s</script>\"} /-->",
+            "post"
+        ],
+        "<!-- wp:a [\"x\",\"y\"] /--><!-- x --></a><!-- wp:a /--></a><!-- /wp:core/paragraph --><!-- wp:template-part {\"slug\":\"header\",\"tagName\":\"script\"} /-->&lt;!-- wp:x/y {&quot;a&quot;:&quot;<b>z</b>s\"} /--&gt;"
+    ],
+    [
+        "wp_kses_data",
+        [
+            "<!-- wp:paragraph --><!-- wp:core/template-part {\"tagName\":\"evil\"} /-->"
+        ],
+        "<!-- wp:paragraph --><!-- wp:template-part {\"tagName\":\"\"} /--><!-- /wp:paragraph -->"
+    ],
+    [
+        "wp_kses_data",
+        [
+            "<!-- /wp:group --><!-- wp:a {\"0\":\"x\",\"1\":\"y\"} /-->text<b><!-- wp:core/paragraph -->text<!-- c ---></a>"
+        ],
+        "<!-- /wp:group --><!-- wp:a {\"0\":\"x\",\"1\":\"y\"} /-->text<b><!-- wp:core/paragraph -->text<!-- c --></a>"
+    ],
+    [
+        "wp_kses_data",
+        [
+            "<!-- /wp:core/paragraph --><!-- wp:a {\"n\":1.0,\"m\":1e3,\"b\":true,\"z\":null,\"l\":[1,\"<i>\"]} /--></a><!-- wp:A --><!-- /wp:x --><!-- wp:A --><!-- wp:a {bad json} /--><!-- wp:a {\"u\":\"\\u00e9 é 😀\"} /--><!-- wp:a {\"0\":\"x\",\"1\":\"y\"} /-->"
+        ],
+        "<!-- /wp:core/paragraph -->&lt;!-- wp:a {&quot;n&quot;:1.0,&quot;m&quot;:1e3,&quot;b&quot;:true,&quot;z&quot;:null,&quot;l&quot;:[1,&quot;<i>\"]} /--&gt;</a><!-- wp:A --><!-- /wp:x --><!-- wp:A --><!-- wp:a {bad json} /--><!-- wp:a {\"u\":\"\\u00e9 é 😀\"} /--><!-- wp:a {\"0\":\"x\",\"1\":\"y\"} /-->"
+    ],
+    [
+        "wp_kses_post",
+        [
+            "\n<!-- wp:list --><!-- wp:a {} /--><!-- /wp:core/paragraph -->"
+        ],
+        "\n<!-- wp:list --><!-- wp:a /--><!-- /wp:list -->"
+    ],
+    [
+        "wp_kses_post",
+        [
+            "<!-- wp:template-part {\"tagName\":\"header\"} /-->"
+        ],
+        "<!-- wp:template-part {\"tagName\":\"header\"} /-->"
+    ],
+    [
+        "wp_kses",
+        [
+            "<!-- wp:template-part {\"tagName\":\"header\"} /-->",
+            "strip"
+        ],
+        "<!-- wp:template-part {\"tagName\":\"\"} /-->"
+    ],
+    [
+        "wp_kses_post",
+        [
+            "<!-- wp:a {\"u\":\"\\u00e9 é 😀\"} /--><!-- c --->"
+        ],
+        "<!-- wp:a {\"u\":\"é é 😀\"} /--><!-- c -->"
+    ],
+    [
+        "wp_kses_post",
+        [
+            "<!--<!-- wp:x/y {\"a\":\"<b>z</b><script>s</script>\"} /--><script>\n\n<!-- wp:paragraph --><!-- wp:a {\"n\":1.0,\"m\":1e3,\"b\":true,\"z\":null,\"l\":[1,\"<i>\"]} /--><!-- wp:x/y {\"a\":\"<b>z</b><script>s</script>\"} /--><!-- x ----><!-- wp:paragraph -->"
+        ],
+        "&lt;!-- wp:a {&quot;n&quot;:1.0,&quot;m&quot;:1e3,&quot;b&quot;:true,&quot;z&quot;:null,&quot;l&quot;:[1,&quot;<i>\"]} /--&gt;&lt;!-- wp:x/y {&quot;a&quot;:&quot;<b>z</b>s\"} /--&gt;<!-- x --><!-- wp:paragraph /-->&lt;!--&lt;!-- wp:x/y {&quot;a&quot;:&quot;<b>z</b>s\"} /--&gt;\n\n<!-- wp:paragraph -->&lt;!-- wp:a {&quot;n&quot;:1.0,&quot;m&quot;:1e3,&quot;b&quot;:true,&quot;z&quot;:null,&quot;l&quot;:[1,&quot;<i>\"]} /--&gt;&lt;!-- wp:x/y {&quot;a&quot;:&quot;<b>z</b>s\"} /--&gt;<!-- x --><!-- wp:paragraph --><!-- /wp:paragraph -->"
+    ],
+    [
+        "wp_kses_post",
+        [
+            "<!-- wp:a {\"k\":\"a--b\\\\c\\\"d&e<f>\"} /--><!-- wp:a [1,2] /--></b></p><!--"
+        ],
+        "&lt;!-- wp:a {&quot;k&quot;:&quot;a--b\\\\c\\&quot;d&amp;e\"} /--&gt;<!-- wp:a [1,2] /--></b></p>&lt;!--"
+    ],
+    [
+        "wp_kses_post",
+        [
+            "<b></p>"
+        ],
+        "<b></p>"
+    ],
+    [
+        "wp_kses_data",
+        [
+            "<!-- wp:a {bad json} /--><!-- wp:A --><!-- /wp:paragraph --><!-- wp:paragraph --><!-- wp:list --><!-- wp:template-part {\"slug\":\"header\",\"tagName\":\"script\"} /--><!-- wp:a {\"<b>k</b>\":\"v\"} /-->"
+        ],
+        "<!-- wp:a /--><!-- wp:A --><!-- /wp:paragraph --><!-- wp:paragraph --><!-- wp:list --><!-- wp:template-part {\"slug\":\"header\",\"tagName\":\"script\"} /-->&lt;!-- wp:a {&quot;<b>k</b>\":\"v\"} /--&gt;"
+    ],
+    [
+        "wp_kses",
+        [
+            "<!-- wp:a {bad json} /--><!-- wp:A --><!-- /wp:paragraph --><!-- wp:paragraph --><!-- wp:list --><!-- wp:template-part {\"slug\":\"header\",\"tagName\":\"script\"} /--><!-- wp:a {\"<b>k</b>\":\"v\"} /-->",
+            "data"
+        ],
+        "<!-- wp:a /--><!-- wp:A --><!-- /wp:paragraph --><!-- wp:paragraph --><!-- wp:list --><!-- wp:template-part {\"slug\":\"header\",\"tagName\":\"script\"} /-->&lt;!-- wp:a {&quot;<b>k</b>\":\"v\"} /--&gt;"
+    ],
+    [
+        "wp_kses_data",
+        [
+            "<script><!-- /wp:x --><!-- wp:a {\"u\":\"\\u00e9 é 😀\"} /--><!-- x ----><!--wp:paragraph--><!--wp:paragraph-->"
+        ],
+        "<!-- /wp:x --><!-- wp:a {\"u\":\"\\u00e9 é 😀\"} /--><!-- x --><!--wp:paragraph--><!--wp:paragraph-->"
+    ],
+    [
+        "wp_kses_post",
+        [
+            "<!--<!-- wp:a {\"u\":\"\\u00e9 é 😀\"} /--><!-- wp:x/y {\"a\":\"<b>z</b><script>s</script>\"} /--><!-- wp:paragraph  {\"x\":1}  -->--><!-- wp:list-item /-->"
+        ],
+        "&lt;!--<!-- wp:a {\"u\":\"é é 😀\"} /-->&lt;!-- wp:x/y {&quot;a&quot;:&quot;<b>z</b>s\"} /--&gt;<!-- wp:paragraph {\"x\":1} -->--&gt;<!-- wp:list-item /--><!-- /wp:paragraph -->"
+    ],
+    [
+        "wp_kses_post",
+        [
+            "---><!-- wp:a {\"n\":1.0,\"m\":1e3,\"b\":true,\"z\":null,\"l\":[1,\"<i>\"]} /--><!-- wp:a [1,2] /--><!-- wp:core/template-part {\"tagName\":\"evil\"} /--><!-- wp:a {\"n\":1.0,\"m\":1e3,\"b\":true,\"z\":null,\"l\":[1,\"<i>\"]} /-->"
+        ],
+        "---&gt;&lt;!-- wp:a {&quot;n&quot;:1.0,&quot;m&quot;:1e3,&quot;b&quot;:true,&quot;z&quot;:null,&quot;l&quot;:[1,&quot;<i>\"]} /--&gt;<!-- wp:a [1,2] /--><!-- wp:template-part {\"tagName\":\"\"} /-->&lt;!-- wp:a {&quot;n&quot;:1.0,&quot;m&quot;:1e3,&quot;b&quot;:true,&quot;z&quot;:null,&quot;l&quot;:[1,&quot;<i>\"]} /--&gt;"
+    ],
+    [
+        "wp_kses_post",
+        [
+            "<a href=\"javascript:x\"><!--<!-- wp:a {\"k\":{\"0\":1,\"2\":3}} /-->"
+        ],
+        "<a href=\"x\">&lt;!--<!-- wp:a {\"k\":{\"0\":1,\"2\":3}} /-->"
+    ]
+]

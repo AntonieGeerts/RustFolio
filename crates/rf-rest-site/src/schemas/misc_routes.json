@@ -1,0 +1,2959 @@
+{
+ "/wp/v2/block-directory/search": {
+  "class": "WP_REST_Block_Directory_Controller",
+  "namespace": "wp/v2",
+  "endpoints": [
+   {
+    "methods": [
+     "GET"
+    ],
+    "args": {
+     "context": {
+      "description": "Scope under which the request is made; determines fields present in response.",
+      "type": "string",
+      "enum": [
+       "view"
+      ],
+      "default": "view",
+      "required": false
+     },
+     "page": {
+      "description": "Current page of the collection.",
+      "type": "integer",
+      "default": 1,
+      "minimum": 1,
+      "required": false
+     },
+     "per_page": {
+      "description": "Maximum number of items to be returned in result set.",
+      "type": "integer",
+      "default": 10,
+      "minimum": 1,
+      "maximum": 100,
+      "required": false
+     },
+     "term": {
+      "description": "Limit result set to blocks matching the search term.",
+      "type": "string",
+      "minLength": 1,
+      "required": true
+     }
+    }
+   }
+  ],
+  "schema": {
+   "$schema": "http://json-schema.org/draft-04/schema#",
+   "title": "block-directory-item",
+   "type": "object",
+   "properties": {
+    "name": {
+     "description": "The block name, in namespace/block-name format.",
+     "type": "string",
+     "context": [
+      "view"
+     ]
+    },
+    "title": {
+     "description": "The block title, in human readable format.",
+     "type": "string",
+     "context": [
+      "view"
+     ]
+    },
+    "description": {
+     "description": "A short description of the block, in human readable format.",
+     "type": "string",
+     "context": [
+      "view"
+     ]
+    },
+    "id": {
+     "description": "The block slug.",
+     "type": "string",
+     "context": [
+      "view"
+     ]
+    },
+    "rating": {
+     "description": "The star rating of the block.",
+     "type": "number",
+     "context": [
+      "view"
+     ]
+    },
+    "rating_count": {
+     "description": "The number of ratings.",
+     "type": "integer",
+     "context": [
+      "view"
+     ]
+    },
+    "active_installs": {
+     "description": "The number sites that have activated this block.",
+     "type": "integer",
+     "context": [
+      "view"
+     ]
+    },
+    "author_block_rating": {
+     "description": "The average rating of blocks published by the same author.",
+     "type": "number",
+     "context": [
+      "view"
+     ]
+    },
+    "author_block_count": {
+     "description": "The number of blocks published by the same author.",
+     "type": "integer",
+     "context": [
+      "view"
+     ]
+    },
+    "author": {
+     "description": "The WordPress.org username of the block author.",
+     "type": "string",
+     "context": [
+      "view"
+     ]
+    },
+    "icon": {
+     "description": "The block icon.",
+     "type": "string",
+     "format": "uri",
+     "context": [
+      "view"
+     ]
+    },
+    "last_updated": {
+     "description": "The date when the block was last updated.",
+     "type": "string",
+     "format": "date-time",
+     "context": [
+      "view"
+     ]
+    },
+    "humanized_updated": {
+     "description": "The date when the block was last updated, in human readable format.",
+     "type": "string",
+     "context": [
+      "view"
+     ]
+    }
+   }
+  }
+ },
+ "/wp/v2/pattern-directory/patterns": {
+  "class": "WP_REST_Pattern_Directory_Controller",
+  "namespace": "wp/v2",
+  "endpoints": [
+   {
+    "methods": [
+     "GET"
+    ],
+    "args": {
+     "context": {
+      "description": "Scope under which the request is made; determines fields present in response.",
+      "type": "string",
+      "enum": [
+       "view",
+       "embed",
+       "edit"
+      ],
+      "default": "view",
+      "required": false
+     },
+     "page": {
+      "description": "Current page of the collection.",
+      "type": "integer",
+      "default": 1,
+      "minimum": 1,
+      "required": false
+     },
+     "per_page": {
+      "description": "Maximum number of items to be returned in result set.",
+      "type": "integer",
+      "default": 100,
+      "minimum": 1,
+      "maximum": 100,
+      "required": false
+     },
+     "search": {
+      "description": "Limit results to those matching a string.",
+      "type": "string",
+      "minLength": 1,
+      "required": false
+     },
+     "category": {
+      "description": "Limit results to those matching a category ID.",
+      "type": "integer",
+      "minimum": 1,
+      "required": false
+     },
+     "keyword": {
+      "description": "Limit results to those matching a keyword ID.",
+      "type": "integer",
+      "minimum": 1,
+      "required": false
+     },
+     "slug": {
+      "description": "Limit results to those matching a pattern (slug).",
+      "type": "array",
+      "required": false
+     },
+     "offset": {
+      "description": "Offset the result set by a specific number of items.",
+      "type": "integer",
+      "required": false
+     },
+     "order": {
+      "description": "Order sort attribute ascending or descending.",
+      "type": "string",
+      "default": "desc",
+      "enum": [
+       "asc",
+       "desc"
+      ],
+      "required": false
+     },
+     "orderby": {
+      "description": "Sort collection by post attribute.",
+      "type": "string",
+      "default": "date",
+      "enum": [
+       "author",
+       "date",
+       "id",
+       "include",
+       "modified",
+       "parent",
+       "relevance",
+       "slug",
+       "include_slugs",
+       "title",
+       "favorite_count"
+      ],
+      "required": false
+     }
+    }
+   }
+  ],
+  "schema": {
+   "$schema": "http://json-schema.org/draft-04/schema#",
+   "title": "pattern-directory-item",
+   "type": "object",
+   "properties": {
+    "id": {
+     "description": "The pattern ID.",
+     "type": "integer",
+     "minimum": 1,
+     "context": [
+      "view",
+      "edit",
+      "embed"
+     ]
+    },
+    "title": {
+     "description": "The pattern title, in human readable format.",
+     "type": "string",
+     "minLength": 1,
+     "context": [
+      "view",
+      "edit",
+      "embed"
+     ]
+    },
+    "content": {
+     "description": "The pattern content.",
+     "type": "string",
+     "minLength": 1,
+     "context": [
+      "view",
+      "edit",
+      "embed"
+     ]
+    },
+    "categories": {
+     "description": "The pattern's category slugs.",
+     "type": "array",
+     "uniqueItems": true,
+     "items": {
+      "type": "string"
+     },
+     "context": [
+      "view",
+      "edit",
+      "embed"
+     ]
+    },
+    "keywords": {
+     "description": "The pattern's keywords.",
+     "type": "array",
+     "uniqueItems": true,
+     "items": {
+      "type": "string"
+     },
+     "context": [
+      "view",
+      "edit",
+      "embed"
+     ]
+    },
+    "description": {
+     "description": "A description of the pattern.",
+     "type": "string",
+     "minLength": 1,
+     "context": [
+      "view",
+      "edit",
+      "embed"
+     ]
+    },
+    "viewport_width": {
+     "description": "The preferred width of the viewport when previewing a pattern, in pixels.",
+     "type": "integer",
+     "context": [
+      "view",
+      "edit",
+      "embed"
+     ]
+    },
+    "block_types": {
+     "description": "The block types which can use this pattern.",
+     "type": "array",
+     "uniqueItems": true,
+     "items": {
+      "type": "string"
+     },
+     "context": [
+      "view",
+      "embed"
+     ]
+    }
+   }
+  }
+ },
+ "/wp-block-editor/v1/url-details": {
+  "class": "WP_REST_URL_Details_Controller",
+  "namespace": "wp-block-editor/v1",
+  "endpoints": [
+   {
+    "methods": [
+     "GET"
+    ],
+    "args": {
+     "url": {
+      "description": "The URL to process.",
+      "type": "string",
+      "format": "uri",
+      "required": true
+     }
+    }
+   }
+  ]
+ },
+ "/wp-block-editor/v1/export": {
+  "class": "WP_REST_Edit_Site_Export_Controller",
+  "namespace": "wp-block-editor/v1",
+  "endpoints": [
+   {
+    "methods": [
+     "GET"
+    ],
+    "args": []
+   }
+  ]
+ },
+ "/wp-block-editor/v1/navigation-fallback": {
+  "class": "WP_REST_Navigation_Fallback_Controller",
+  "namespace": "wp-block-editor/v1",
+  "endpoints": [
+   {
+    "methods": [
+     "GET"
+    ],
+    "args": []
+   }
+  ],
+  "schema": {
+   "$schema": "http://json-schema.org/draft-04/schema#",
+   "title": "navigation-fallback",
+   "type": "object",
+   "properties": {
+    "id": {
+     "description": "The unique identifier for the Navigation Menu.",
+     "type": "integer",
+     "context": [
+      "view",
+      "edit",
+      "embed"
+     ],
+     "readonly": true
+    }
+   }
+  }
+ },
+ "/wp-abilities/v1/categories": {
+  "class": "WP_REST_Abilities_V1_Categories_Controller",
+  "namespace": "wp-abilities/v1",
+  "endpoints": [
+   {
+    "methods": [
+     "GET"
+    ],
+    "args": {
+     "context": {
+      "description": "Scope under which the request is made; determines fields present in response.",
+      "type": "string",
+      "enum": [
+       "view",
+       "embed",
+       "edit"
+      ],
+      "default": "view",
+      "required": false
+     },
+     "page": {
+      "description": "Current page of the collection.",
+      "type": "integer",
+      "default": 1,
+      "minimum": 1,
+      "required": false
+     },
+     "per_page": {
+      "description": "Maximum number of items to be returned in result set.",
+      "type": "integer",
+      "default": 50,
+      "minimum": 1,
+      "maximum": 100,
+      "required": false
+     }
+    }
+   }
+  ],
+  "schema": {
+   "$schema": "http://json-schema.org/draft-04/schema#",
+   "title": "ability-category",
+   "type": "object",
+   "properties": {
+    "slug": {
+     "description": "Unique identifier for the ability category.",
+     "type": "string",
+     "context": [
+      "view",
+      "edit",
+      "embed"
+     ],
+     "readonly": true
+    },
+    "label": {
+     "description": "Display label for the category.",
+     "type": "string",
+     "context": [
+      "view",
+      "edit",
+      "embed"
+     ],
+     "readonly": true
+    },
+    "description": {
+     "description": "Description of the category.",
+     "type": "string",
+     "context": [
+      "view",
+      "edit"
+     ],
+     "readonly": true
+    },
+    "meta": {
+     "description": "Meta information about the category.",
+     "type": "object",
+     "context": [
+      "view",
+      "edit"
+     ],
+     "readonly": true
+    }
+   }
+  }
+ },
+ "/wp-abilities/v1/categories/(?P<slug>[a-z0-9]+(?:-[a-z0-9]+)*)": {
+  "class": "WP_REST_Abilities_V1_Categories_Controller",
+  "namespace": "wp-abilities/v1",
+  "endpoints": [
+   {
+    "methods": [
+     "GET"
+    ],
+    "args": {
+     "slug": {
+      "description": "Unique identifier for the ability category.",
+      "type": "string",
+      "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$",
+      "required": false
+     }
+    }
+   }
+  ],
+  "schema": {
+   "$schema": "http://json-schema.org/draft-04/schema#",
+   "title": "ability-category",
+   "type": "object",
+   "properties": {
+    "slug": {
+     "description": "Unique identifier for the ability category.",
+     "type": "string",
+     "context": [
+      "view",
+      "edit",
+      "embed"
+     ],
+     "readonly": true
+    },
+    "label": {
+     "description": "Display label for the category.",
+     "type": "string",
+     "context": [
+      "view",
+      "edit",
+      "embed"
+     ],
+     "readonly": true
+    },
+    "description": {
+     "description": "Description of the category.",
+     "type": "string",
+     "context": [
+      "view",
+      "edit"
+     ],
+     "readonly": true
+    },
+    "meta": {
+     "description": "Meta information about the category.",
+     "type": "object",
+     "context": [
+      "view",
+      "edit"
+     ],
+     "readonly": true
+    }
+   }
+  }
+ },
+ "/wp-abilities/v1/abilities/(?P<name>[a-zA-Z0-9\\-\\/]+?)/run": {
+  "class": "WP_REST_Abilities_V1_Run_Controller",
+  "namespace": "wp-abilities/v1",
+  "endpoints": [
+   {
+    "methods": [
+     "GET",
+     "POST",
+     "PUT",
+     "PATCH",
+     "DELETE"
+    ],
+    "args": {
+     "name": {
+      "description": "Unique identifier for the ability.",
+      "type": "string",
+      "pattern": "^[a-zA-Z0-9\\-\\/]+$",
+      "required": false
+     },
+     "input": {
+      "description": "Input parameters for the ability execution.",
+      "type": [
+       "integer",
+       "number",
+       "boolean",
+       "string",
+       "array",
+       "object",
+       "null"
+      ],
+      "default": null,
+      "required": false
+     }
+    }
+   }
+  ],
+  "schema": {
+   "$schema": "http://json-schema.org/draft-04/schema#",
+   "title": "ability-execution",
+   "type": "object",
+   "properties": {
+    "result": {
+     "description": "The result of the ability execution.",
+     "type": [
+      "integer",
+      "number",
+      "boolean",
+      "string",
+      "array",
+      "object",
+      "null"
+     ],
+     "context": [
+      "view",
+      "edit"
+     ],
+     "readonly": true
+    }
+   }
+  }
+ },
+ "/wp-abilities/v1/abilities": {
+  "class": "WP_REST_Abilities_V1_List_Controller",
+  "namespace": "wp-abilities/v1",
+  "endpoints": [
+   {
+    "methods": [
+     "GET"
+    ],
+    "args": {
+     "context": {
+      "description": "Scope under which the request is made; determines fields present in response.",
+      "type": "string",
+      "enum": [
+       "view",
+       "embed",
+       "edit"
+      ],
+      "default": "view",
+      "required": false
+     },
+     "page": {
+      "description": "Current page of the collection.",
+      "type": "integer",
+      "default": 1,
+      "minimum": 1,
+      "required": false
+     },
+     "per_page": {
+      "description": "Maximum number of items to be returned in result set.",
+      "type": "integer",
+      "default": 50,
+      "minimum": 1,
+      "maximum": 100,
+      "required": false
+     },
+     "category": {
+      "description": "Limit results to abilities in specific ability category.",
+      "type": "string",
+      "required": false
+     },
+     "namespace": {
+      "description": "Limit results to abilities in a specific namespace.",
+      "type": "string",
+      "required": false
+     },
+     "meta": {
+      "description": "Limit results to abilities matching all of the given meta fields.",
+      "type": "object",
+      "properties": {
+       "annotations": {
+        "description": "Limit results to abilities matching the given behavioral annotations.",
+        "type": "object",
+        "properties": {
+         "readonly": {
+          "description": "Whether the ability does not modify its environment.",
+          "type": [
+           "boolean",
+           "null"
+          ]
+         },
+         "destructive": {
+          "description": "Whether the ability may perform destructive updates to its environment.",
+          "type": [
+           "boolean",
+           "null"
+          ]
+         },
+         "idempotent": {
+          "description": "Whether repeated calls with the same arguments have no additional effect.",
+          "type": [
+           "boolean",
+           "null"
+          ]
+         }
+        },
+        "additionalProperties": true
+       }
+      },
+      "additionalProperties": true,
+      "required": false
+     }
+    }
+   }
+  ],
+  "schema": {
+   "$schema": "http://json-schema.org/draft-04/schema#",
+   "title": "ability",
+   "type": "object",
+   "properties": {
+    "name": {
+     "description": "Unique identifier for the ability.",
+     "type": "string",
+     "context": [
+      "view",
+      "edit",
+      "embed"
+     ],
+     "readonly": true
+    },
+    "label": {
+     "description": "Display label for the ability.",
+     "type": "string",
+     "context": [
+      "view",
+      "edit",
+      "embed"
+     ],
+     "readonly": true
+    },
+    "description": {
+     "description": "Description of the ability.",
+     "type": "string",
+     "context": [
+      "view",
+      "edit"
+     ],
+     "readonly": true
+    },
+    "category": {
+     "description": "Ability category this ability belongs to.",
+     "type": "string",
+     "context": [
+      "view",
+      "edit",
+      "embed"
+     ],
+     "readonly": true
+    },
+    "input_schema": {
+     "description": "JSON Schema for the ability input.",
+     "type": "object",
+     "context": [
+      "view",
+      "edit"
+     ],
+     "readonly": true
+    },
+    "output_schema": {
+     "description": "JSON Schema for the ability output.",
+     "type": "object",
+     "context": [
+      "view",
+      "edit"
+     ],
+     "readonly": true
+    },
+    "meta": {
+     "description": "Meta information about the ability.",
+     "type": "object",
+     "properties": {
+      "annotations": {
+       "description": "Behavioral annotations for the ability.",
+       "type": "object",
+       "properties": {
+        "readonly": {
+         "description": "Whether the ability does not modify its environment.",
+         "type": [
+          "boolean",
+          "null"
+         ]
+        },
+        "destructive": {
+         "description": "Whether the ability may perform destructive updates to its environment.",
+         "type": [
+          "boolean",
+          "null"
+         ]
+        },
+        "idempotent": {
+         "description": "Whether repeated calls with the same arguments have no additional effect.",
+         "type": [
+          "boolean",
+          "null"
+         ]
+        }
+       },
+       "additionalProperties": true
+      },
+      "public": {
+       "description": "Whether the ability is meant to be available to clients such as the REST API, MCP, or AI agents. Defaults to false, but individual channel settings such as show_in_rest can override it.",
+       "type": "boolean"
+      }
+     },
+     "context": [
+      "view",
+      "edit"
+     ],
+     "readonly": true
+    }
+   }
+  }
+ },
+ "/wp-abilities/v1/abilities/(?P<name>[a-zA-Z0-9\\-\\/]+)": {
+  "class": "WP_REST_Abilities_V1_List_Controller",
+  "namespace": "wp-abilities/v1",
+  "endpoints": [
+   {
+    "methods": [
+     "GET"
+    ],
+    "args": {
+     "name": {
+      "description": "Unique identifier for the ability.",
+      "type": "string",
+      "pattern": "^[a-zA-Z0-9\\-\\/]+$",
+      "required": false
+     }
+    }
+   }
+  ],
+  "schema": {
+   "$schema": "http://json-schema.org/draft-04/schema#",
+   "title": "ability",
+   "type": "object",
+   "properties": {
+    "name": {
+     "description": "Unique identifier for the ability.",
+     "type": "string",
+     "context": [
+      "view",
+      "edit",
+      "embed"
+     ],
+     "readonly": true
+    },
+    "label": {
+     "description": "Display label for the ability.",
+     "type": "string",
+     "context": [
+      "view",
+      "edit",
+      "embed"
+     ],
+     "readonly": true
+    },
+    "description": {
+     "description": "Description of the ability.",
+     "type": "string",
+     "context": [
+      "view",
+      "edit"
+     ],
+     "readonly": true
+    },
+    "category": {
+     "description": "Ability category this ability belongs to.",
+     "type": "string",
+     "context": [
+      "view",
+      "edit",
+      "embed"
+     ],
+     "readonly": true
+    },
+    "input_schema": {
+     "description": "JSON Schema for the ability input.",
+     "type": "object",
+     "context": [
+      "view",
+      "edit"
+     ],
+     "readonly": true
+    },
+    "output_schema": {
+     "description": "JSON Schema for the ability output.",
+     "type": "object",
+     "context": [
+      "view",
+      "edit"
+     ],
+     "readonly": true
+    },
+    "meta": {
+     "description": "Meta information about the ability.",
+     "type": "object",
+     "properties": {
+      "annotations": {
+       "description": "Behavioral annotations for the ability.",
+       "type": "object",
+       "properties": {
+        "readonly": {
+         "description": "Whether the ability does not modify its environment.",
+         "type": [
+          "boolean",
+          "null"
+         ]
+        },
+        "destructive": {
+         "description": "Whether the ability may perform destructive updates to its environment.",
+         "type": [
+          "boolean",
+          "null"
+         ]
+        },
+        "idempotent": {
+         "description": "Whether repeated calls with the same arguments have no additional effect.",
+         "type": [
+          "boolean",
+          "null"
+         ]
+        }
+       },
+       "additionalProperties": true
+      },
+      "public": {
+       "description": "Whether the ability is meant to be available to clients such as the REST API, MCP, or AI agents. Defaults to false, but individual channel settings such as show_in_rest can override it.",
+       "type": "boolean"
+      }
+     },
+     "context": [
+      "view",
+      "edit"
+     ],
+     "readonly": true
+    }
+   }
+  }
+ },
+ "/wp/v2/icons": {
+  "class": "WP_REST_Icons_Controller",
+  "namespace": "wp/v2",
+  "endpoints": [
+   {
+    "methods": [
+     "GET"
+    ],
+    "args": {
+     "context": {
+      "description": "Scope under which the request is made; determines fields present in response.",
+      "type": "string",
+      "enum": [
+       "view",
+       "embed",
+       "edit"
+      ],
+      "default": "view",
+      "required": false
+     },
+     "page": {
+      "description": "Current page of the collection.",
+      "type": "integer",
+      "default": 1,
+      "minimum": 1,
+      "required": false
+     },
+     "per_page": {
+      "description": "Maximum number of items to be returned in result set.",
+      "type": "integer",
+      "default": 10,
+      "minimum": 1,
+      "maximum": 100,
+      "required": false
+     },
+     "search": {
+      "description": "Limit results to those matching a string.",
+      "type": "string",
+      "required": false
+     },
+     "collection": {
+      "description": "Limit results to icons belonging to the given collection slug.",
+      "type": "string",
+      "pattern": "^[a-z0-9]([a-z0-9_-]*[a-z0-9])?$",
+      "required": false
+     }
+    }
+   }
+  ],
+  "schema": {
+   "$schema": "http://json-schema.org/draft-04/schema#",
+   "title": "icon",
+   "type": "object",
+   "properties": {
+    "name": {
+     "description": "The icon name.",
+     "type": "string",
+     "readonly": true,
+     "context": [
+      "view",
+      "edit",
+      "embed"
+     ]
+    },
+    "label": {
+     "description": "The icon label.",
+     "type": "string",
+     "readonly": true,
+     "context": [
+      "view",
+      "edit",
+      "embed"
+     ]
+    },
+    "content": {
+     "description": "The icon content (SVG markup).",
+     "type": "string",
+     "readonly": true,
+     "context": [
+      "view",
+      "edit",
+      "embed"
+     ]
+    },
+    "collection": {
+     "description": "The slug of the collection this icon belongs to.",
+     "type": "string",
+     "readonly": true,
+     "context": [
+      "view",
+      "edit",
+      "embed"
+     ]
+    }
+   }
+  }
+ },
+ "/wp/v2/icons/(?P<collection>[a-z0-9](?:[a-z0-9_-]*[a-z0-9])?)": {
+  "class": "WP_REST_Icons_Controller",
+  "namespace": "wp/v2",
+  "endpoints": [
+   {
+    "methods": [
+     "GET"
+    ],
+    "args": {
+     "collection": {
+      "description": "Limit results to icons belonging to the given collection slug.",
+      "type": "string",
+      "pattern": "^[a-z0-9]([a-z0-9_-]*[a-z0-9])?$",
+      "required": false
+     },
+     "context": {
+      "description": "Scope under which the request is made; determines fields present in response.",
+      "type": "string",
+      "enum": [
+       "view",
+       "embed",
+       "edit"
+      ],
+      "default": "view",
+      "required": false
+     },
+     "page": {
+      "description": "Current page of the collection.",
+      "type": "integer",
+      "default": 1,
+      "minimum": 1,
+      "required": false
+     },
+     "per_page": {
+      "description": "Maximum number of items to be returned in result set.",
+      "type": "integer",
+      "default": 10,
+      "minimum": 1,
+      "maximum": 100,
+      "required": false
+     },
+     "search": {
+      "description": "Limit results to those matching a string.",
+      "type": "string",
+      "required": false
+     }
+    }
+   }
+  ],
+  "schema": {
+   "$schema": "http://json-schema.org/draft-04/schema#",
+   "title": "icon",
+   "type": "object",
+   "properties": {
+    "name": {
+     "description": "The icon name.",
+     "type": "string",
+     "readonly": true,
+     "context": [
+      "view",
+      "edit",
+      "embed"
+     ]
+    },
+    "label": {
+     "description": "The icon label.",
+     "type": "string",
+     "readonly": true,
+     "context": [
+      "view",
+      "edit",
+      "embed"
+     ]
+    },
+    "content": {
+     "description": "The icon content (SVG markup).",
+     "type": "string",
+     "readonly": true,
+     "context": [
+      "view",
+      "edit",
+      "embed"
+     ]
+    },
+    "collection": {
+     "description": "The slug of the collection this icon belongs to.",
+     "type": "string",
+     "readonly": true,
+     "context": [
+      "view",
+      "edit",
+      "embed"
+     ]
+    }
+   }
+  }
+ },
+ "/wp/v2/icons/(?P<name>[a-z0-9](?:[a-z0-9_-]*[a-z0-9])?/[a-z0-9](?:[a-z0-9_-]*[a-z0-9])?)": {
+  "class": "WP_REST_Icons_Controller",
+  "namespace": "wp/v2",
+  "endpoints": [
+   {
+    "methods": [
+     "GET"
+    ],
+    "args": {
+     "name": {
+      "description": "Icon name.",
+      "type": "string",
+      "required": false
+     },
+     "context": {
+      "description": "Scope under which the request is made; determines fields present in response.",
+      "type": "string",
+      "enum": [
+       "view",
+       "embed",
+       "edit"
+      ],
+      "default": "view",
+      "required": false
+     }
+    }
+   }
+  ],
+  "schema": {
+   "$schema": "http://json-schema.org/draft-04/schema#",
+   "title": "icon",
+   "type": "object",
+   "properties": {
+    "name": {
+     "description": "The icon name.",
+     "type": "string",
+     "readonly": true,
+     "context": [
+      "view",
+      "edit",
+      "embed"
+     ]
+    },
+    "label": {
+     "description": "The icon label.",
+     "type": "string",
+     "readonly": true,
+     "context": [
+      "view",
+      "edit",
+      "embed"
+     ]
+    },
+    "content": {
+     "description": "The icon content (SVG markup).",
+     "type": "string",
+     "readonly": true,
+     "context": [
+      "view",
+      "edit",
+      "embed"
+     ]
+    },
+    "collection": {
+     "description": "The slug of the collection this icon belongs to.",
+     "type": "string",
+     "readonly": true,
+     "context": [
+      "view",
+      "edit",
+      "embed"
+     ]
+    }
+   }
+  }
+ },
+ "/wp/v2/icon-collections": {
+  "class": "WP_REST_Icon_Collections_Controller",
+  "namespace": "wp/v2",
+  "endpoints": [
+   {
+    "methods": [
+     "GET"
+    ],
+    "args": {
+     "context": {
+      "description": "Scope under which the request is made; determines fields present in response.",
+      "type": "string",
+      "enum": [
+       "view",
+       "embed",
+       "edit"
+      ],
+      "default": "view",
+      "required": false
+     },
+     "page": {
+      "description": "Current page of the collection.",
+      "type": "integer",
+      "default": 1,
+      "minimum": 1,
+      "required": false
+     },
+     "per_page": {
+      "description": "Maximum number of items to be returned in result set.",
+      "type": "integer",
+      "default": 10,
+      "minimum": 1,
+      "maximum": 100,
+      "required": false
+     },
+     "search": {
+      "description": "Limit results to those matching a string.",
+      "type": "string",
+      "required": false
+     }
+    }
+   }
+  ],
+  "schema": {
+   "$schema": "http://json-schema.org/draft-04/schema#",
+   "title": "icon-collection",
+   "type": "object",
+   "properties": {
+    "slug": {
+     "description": "The icon collection slug.",
+     "type": "string",
+     "readonly": true,
+     "context": [
+      "view",
+      "edit",
+      "embed"
+     ]
+    },
+    "label": {
+     "description": "The icon collection label.",
+     "type": "string",
+     "readonly": true,
+     "context": [
+      "view",
+      "edit",
+      "embed"
+     ]
+    },
+    "description": {
+     "description": "The icon collection description.",
+     "type": "string",
+     "readonly": true,
+     "context": [
+      "view",
+      "edit",
+      "embed"
+     ]
+    }
+   }
+  }
+ },
+ "/wp/v2/icon-collections/(?P<slug>[a-z0-9](?:[a-z0-9_-]*[a-z0-9])?)": {
+  "class": "WP_REST_Icon_Collections_Controller",
+  "namespace": "wp/v2",
+  "endpoints": [
+   {
+    "methods": [
+     "GET"
+    ],
+    "args": {
+     "slug": {
+      "description": "Icon collection slug.",
+      "type": "string",
+      "required": false
+     },
+     "context": {
+      "description": "Scope under which the request is made; determines fields present in response.",
+      "type": "string",
+      "enum": [
+       "view",
+       "embed",
+       "edit"
+      ],
+      "default": "view",
+      "required": false
+     }
+    }
+   }
+  ],
+  "schema": {
+   "$schema": "http://json-schema.org/draft-04/schema#",
+   "title": "icon-collection",
+   "type": "object",
+   "properties": {
+    "slug": {
+     "description": "The icon collection slug.",
+     "type": "string",
+     "readonly": true,
+     "context": [
+      "view",
+      "edit",
+      "embed"
+     ]
+    },
+    "label": {
+     "description": "The icon collection label.",
+     "type": "string",
+     "readonly": true,
+     "context": [
+      "view",
+      "edit",
+      "embed"
+     ]
+    },
+    "description": {
+     "description": "The icon collection description.",
+     "type": "string",
+     "readonly": true,
+     "context": [
+      "view",
+      "edit",
+      "embed"
+     ]
+    }
+   }
+  }
+ },
+ "/wp/v2/view-config": {
+  "class": "WP_REST_View_Config_Controller",
+  "namespace": "wp/v2",
+  "endpoints": [
+   {
+    "methods": [
+     "GET"
+    ],
+    "args": {
+     "kind": {
+      "description": "Entity kind.",
+      "type": "string",
+      "required": true
+     },
+     "name": {
+      "description": "Entity name.",
+      "type": "string",
+      "required": true
+     }
+    }
+   }
+  ],
+  "schema": {
+   "$schema": "http://json-schema.org/draft-04/schema#",
+   "title": "view-config",
+   "type": "object",
+   "properties": {
+    "kind": {
+     "description": "Entity kind.",
+     "type": "string",
+     "readonly": true
+    },
+    "name": {
+     "description": "Entity name.",
+     "type": "string",
+     "readonly": true
+    },
+    "version": {
+     "description": "The schema version of the configuration.",
+     "type": "integer",
+     "readonly": true
+    },
+    "default_view": {
+     "description": "Default view configuration.",
+     "type": "object",
+     "readonly": true,
+     "properties": {
+      "type": {
+       "type": "string"
+      },
+      "layout": {
+       "type": "object",
+       "properties": {
+        "styles": {
+         "type": "object",
+         "additionalProperties": {
+          "type": "object",
+          "properties": {
+           "width": {
+            "type": [
+             "string",
+             "number"
+            ]
+           },
+           "maxWidth": {
+            "type": [
+             "string",
+             "number"
+            ]
+           },
+           "minWidth": {
+            "type": [
+             "string",
+             "number"
+            ]
+           },
+           "align": {
+            "type": "string",
+            "enum": [
+             "start",
+             "center",
+             "end"
+            ]
+           }
+          }
+         }
+        },
+        "density": {
+         "type": "string",
+         "enum": [
+          "compact",
+          "balanced",
+          "comfortable"
+         ]
+        },
+        "enableMoving": {
+         "type": "boolean"
+        },
+        "badgeFields": {
+         "type": "array",
+         "items": {
+          "type": "string"
+         }
+        },
+        "previewSize": {
+         "type": "number"
+        }
+       }
+      },
+      "filters": {
+       "type": "array",
+       "items": {
+        "type": "object",
+        "properties": {
+         "field": {
+          "type": "string"
+         },
+         "operator": {
+          "type": "string",
+          "enum": [
+           "is",
+           "isNot",
+           "isAny",
+           "isNone",
+           "isAll",
+           "isNotAll",
+           "lessThan",
+           "greaterThan",
+           "lessThanOrEqual",
+           "greaterThanOrEqual",
+           "before",
+           "after"
+          ]
+         },
+         "value": [],
+         "isLocked": {
+          "type": "boolean"
+         }
+        }
+       }
+      },
+      "sort": {
+       "type": "object",
+       "properties": {
+        "field": {
+         "type": "string"
+        },
+        "direction": {
+         "type": "string",
+         "enum": [
+          "asc",
+          "desc"
+         ]
+        }
+       }
+      },
+      "perPage": {
+       "type": "integer"
+      },
+      "fields": {
+       "type": "array",
+       "items": {
+        "type": "string"
+       }
+      },
+      "titleField": {
+       "type": "string"
+      },
+      "mediaField": {
+       "type": "string"
+      },
+      "descriptionField": {
+       "type": "string"
+      },
+      "showTitle": {
+       "type": "boolean"
+      },
+      "showMedia": {
+       "type": "boolean"
+      },
+      "showDescription": {
+       "type": "boolean"
+      },
+      "showLevels": {
+       "type": "boolean"
+      },
+      "groupBy": {
+       "type": "object",
+       "properties": {
+        "field": {
+         "type": "string"
+        },
+        "direction": {
+         "type": "string",
+         "enum": [
+          "asc",
+          "desc"
+         ]
+        },
+        "showLabel": {
+         "type": "boolean",
+         "default": true
+        }
+       }
+      },
+      "infiniteScrollEnabled": {
+       "type": "boolean"
+      }
+     }
+    },
+    "default_layouts": {
+     "description": "Default layout configurations.",
+     "type": "object",
+     "readonly": true,
+     "properties": {
+      "table": {
+       "type": "object",
+       "properties": {
+        "filters": {
+         "type": "array",
+         "items": {
+          "type": "object",
+          "properties": {
+           "field": {
+            "type": "string"
+           },
+           "operator": {
+            "type": "string",
+            "enum": [
+             "is",
+             "isNot",
+             "isAny",
+             "isNone",
+             "isAll",
+             "isNotAll",
+             "lessThan",
+             "greaterThan",
+             "lessThanOrEqual",
+             "greaterThanOrEqual",
+             "before",
+             "after"
+            ]
+           },
+           "value": [],
+           "isLocked": {
+            "type": "boolean"
+           }
+          }
+         }
+        },
+        "sort": {
+         "type": "object",
+         "properties": {
+          "field": {
+           "type": "string"
+          },
+          "direction": {
+           "type": "string",
+           "enum": [
+            "asc",
+            "desc"
+           ]
+          }
+         }
+        },
+        "perPage": {
+         "type": "integer"
+        },
+        "fields": {
+         "type": "array",
+         "items": {
+          "type": "string"
+         }
+        },
+        "titleField": {
+         "type": "string"
+        },
+        "mediaField": {
+         "type": "string"
+        },
+        "descriptionField": {
+         "type": "string"
+        },
+        "showTitle": {
+         "type": "boolean"
+        },
+        "showMedia": {
+         "type": "boolean"
+        },
+        "showDescription": {
+         "type": "boolean"
+        },
+        "showLevels": {
+         "type": "boolean"
+        },
+        "groupBy": {
+         "type": "object",
+         "properties": {
+          "field": {
+           "type": "string"
+          },
+          "direction": {
+           "type": "string",
+           "enum": [
+            "asc",
+            "desc"
+           ]
+          },
+          "showLabel": {
+           "type": "boolean",
+           "default": true
+          }
+         }
+        },
+        "infiniteScrollEnabled": {
+         "type": "boolean"
+        },
+        "layout": {
+         "type": "object",
+         "properties": {
+          "styles": {
+           "type": "object",
+           "additionalProperties": {
+            "type": "object",
+            "properties": {
+             "width": {
+              "type": [
+               "string",
+               "number"
+              ]
+             },
+             "maxWidth": {
+              "type": [
+               "string",
+               "number"
+              ]
+             },
+             "minWidth": {
+              "type": [
+               "string",
+               "number"
+              ]
+             },
+             "align": {
+              "type": "string",
+              "enum": [
+               "start",
+               "center",
+               "end"
+              ]
+             }
+            }
+           }
+          },
+          "density": {
+           "type": "string",
+           "enum": [
+            "compact",
+            "balanced",
+            "comfortable"
+           ]
+          },
+          "enableMoving": {
+           "type": "boolean"
+          }
+         }
+        }
+       }
+      },
+      "list": {
+       "type": "object",
+       "properties": {
+        "filters": {
+         "type": "array",
+         "items": {
+          "type": "object",
+          "properties": {
+           "field": {
+            "type": "string"
+           },
+           "operator": {
+            "type": "string",
+            "enum": [
+             "is",
+             "isNot",
+             "isAny",
+             "isNone",
+             "isAll",
+             "isNotAll",
+             "lessThan",
+             "greaterThan",
+             "lessThanOrEqual",
+             "greaterThanOrEqual",
+             "before",
+             "after"
+            ]
+           },
+           "value": [],
+           "isLocked": {
+            "type": "boolean"
+           }
+          }
+         }
+        },
+        "sort": {
+         "type": "object",
+         "properties": {
+          "field": {
+           "type": "string"
+          },
+          "direction": {
+           "type": "string",
+           "enum": [
+            "asc",
+            "desc"
+           ]
+          }
+         }
+        },
+        "perPage": {
+         "type": "integer"
+        },
+        "fields": {
+         "type": "array",
+         "items": {
+          "type": "string"
+         }
+        },
+        "titleField": {
+         "type": "string"
+        },
+        "mediaField": {
+         "type": "string"
+        },
+        "descriptionField": {
+         "type": "string"
+        },
+        "showTitle": {
+         "type": "boolean"
+        },
+        "showMedia": {
+         "type": "boolean"
+        },
+        "showDescription": {
+         "type": "boolean"
+        },
+        "showLevels": {
+         "type": "boolean"
+        },
+        "groupBy": {
+         "type": "object",
+         "properties": {
+          "field": {
+           "type": "string"
+          },
+          "direction": {
+           "type": "string",
+           "enum": [
+            "asc",
+            "desc"
+           ]
+          },
+          "showLabel": {
+           "type": "boolean",
+           "default": true
+          }
+         }
+        },
+        "infiniteScrollEnabled": {
+         "type": "boolean"
+        },
+        "layout": {
+         "type": "object",
+         "properties": {
+          "density": {
+           "type": "string",
+           "enum": [
+            "compact",
+            "balanced",
+            "comfortable"
+           ]
+          }
+         }
+        }
+       }
+      },
+      "grid": {
+       "type": "object",
+       "properties": {
+        "filters": {
+         "type": "array",
+         "items": {
+          "type": "object",
+          "properties": {
+           "field": {
+            "type": "string"
+           },
+           "operator": {
+            "type": "string",
+            "enum": [
+             "is",
+             "isNot",
+             "isAny",
+             "isNone",
+             "isAll",
+             "isNotAll",
+             "lessThan",
+             "greaterThan",
+             "lessThanOrEqual",
+             "greaterThanOrEqual",
+             "before",
+             "after"
+            ]
+           },
+           "value": [],
+           "isLocked": {
+            "type": "boolean"
+           }
+          }
+         }
+        },
+        "sort": {
+         "type": "object",
+         "properties": {
+          "field": {
+           "type": "string"
+          },
+          "direction": {
+           "type": "string",
+           "enum": [
+            "asc",
+            "desc"
+           ]
+          }
+         }
+        },
+        "perPage": {
+         "type": "integer"
+        },
+        "fields": {
+         "type": "array",
+         "items": {
+          "type": "string"
+         }
+        },
+        "titleField": {
+         "type": "string"
+        },
+        "mediaField": {
+         "type": "string"
+        },
+        "descriptionField": {
+         "type": "string"
+        },
+        "showTitle": {
+         "type": "boolean"
+        },
+        "showMedia": {
+         "type": "boolean"
+        },
+        "showDescription": {
+         "type": "boolean"
+        },
+        "showLevels": {
+         "type": "boolean"
+        },
+        "groupBy": {
+         "type": "object",
+         "properties": {
+          "field": {
+           "type": "string"
+          },
+          "direction": {
+           "type": "string",
+           "enum": [
+            "asc",
+            "desc"
+           ]
+          },
+          "showLabel": {
+           "type": "boolean",
+           "default": true
+          }
+         }
+        },
+        "infiniteScrollEnabled": {
+         "type": "boolean"
+        },
+        "layout": {
+         "type": "object",
+         "properties": {
+          "badgeFields": {
+           "type": "array",
+           "items": {
+            "type": "string"
+           }
+          },
+          "previewSize": {
+           "type": "number"
+          },
+          "density": {
+           "type": "string",
+           "enum": [
+            "compact",
+            "balanced",
+            "comfortable"
+           ]
+          }
+         }
+        }
+       }
+      },
+      "activity": {
+       "type": "object",
+       "properties": {
+        "filters": {
+         "type": "array",
+         "items": {
+          "type": "object",
+          "properties": {
+           "field": {
+            "type": "string"
+           },
+           "operator": {
+            "type": "string",
+            "enum": [
+             "is",
+             "isNot",
+             "isAny",
+             "isNone",
+             "isAll",
+             "isNotAll",
+             "lessThan",
+             "greaterThan",
+             "lessThanOrEqual",
+             "greaterThanOrEqual",
+             "before",
+             "after"
+            ]
+           },
+           "value": [],
+           "isLocked": {
+            "type": "boolean"
+           }
+          }
+         }
+        },
+        "sort": {
+         "type": "object",
+         "properties": {
+          "field": {
+           "type": "string"
+          },
+          "direction": {
+           "type": "string",
+           "enum": [
+            "asc",
+            "desc"
+           ]
+          }
+         }
+        },
+        "perPage": {
+         "type": "integer"
+        },
+        "fields": {
+         "type": "array",
+         "items": {
+          "type": "string"
+         }
+        },
+        "titleField": {
+         "type": "string"
+        },
+        "mediaField": {
+         "type": "string"
+        },
+        "descriptionField": {
+         "type": "string"
+        },
+        "showTitle": {
+         "type": "boolean"
+        },
+        "showMedia": {
+         "type": "boolean"
+        },
+        "showDescription": {
+         "type": "boolean"
+        },
+        "showLevels": {
+         "type": "boolean"
+        },
+        "groupBy": {
+         "type": "object",
+         "properties": {
+          "field": {
+           "type": "string"
+          },
+          "direction": {
+           "type": "string",
+           "enum": [
+            "asc",
+            "desc"
+           ]
+          },
+          "showLabel": {
+           "type": "boolean",
+           "default": true
+          }
+         }
+        },
+        "infiniteScrollEnabled": {
+         "type": "boolean"
+        },
+        "layout": {
+         "type": "object",
+         "properties": {
+          "density": {
+           "type": "string",
+           "enum": [
+            "compact",
+            "balanced",
+            "comfortable"
+           ]
+          }
+         }
+        }
+       }
+      },
+      "pickerGrid": {
+       "type": "object",
+       "properties": {
+        "filters": {
+         "type": "array",
+         "items": {
+          "type": "object",
+          "properties": {
+           "field": {
+            "type": "string"
+           },
+           "operator": {
+            "type": "string",
+            "enum": [
+             "is",
+             "isNot",
+             "isAny",
+             "isNone",
+             "isAll",
+             "isNotAll",
+             "lessThan",
+             "greaterThan",
+             "lessThanOrEqual",
+             "greaterThanOrEqual",
+             "before",
+             "after"
+            ]
+           },
+           "value": [],
+           "isLocked": {
+            "type": "boolean"
+           }
+          }
+         }
+        },
+        "sort": {
+         "type": "object",
+         "properties": {
+          "field": {
+           "type": "string"
+          },
+          "direction": {
+           "type": "string",
+           "enum": [
+            "asc",
+            "desc"
+           ]
+          }
+         }
+        },
+        "perPage": {
+         "type": "integer"
+        },
+        "fields": {
+         "type": "array",
+         "items": {
+          "type": "string"
+         }
+        },
+        "titleField": {
+         "type": "string"
+        },
+        "mediaField": {
+         "type": "string"
+        },
+        "descriptionField": {
+         "type": "string"
+        },
+        "showTitle": {
+         "type": "boolean"
+        },
+        "showMedia": {
+         "type": "boolean"
+        },
+        "showDescription": {
+         "type": "boolean"
+        },
+        "showLevels": {
+         "type": "boolean"
+        },
+        "groupBy": {
+         "type": "object",
+         "properties": {
+          "field": {
+           "type": "string"
+          },
+          "direction": {
+           "type": "string",
+           "enum": [
+            "asc",
+            "desc"
+           ]
+          },
+          "showLabel": {
+           "type": "boolean",
+           "default": true
+          }
+         }
+        },
+        "infiniteScrollEnabled": {
+         "type": "boolean"
+        },
+        "layout": {
+         "type": "object",
+         "properties": {
+          "badgeFields": {
+           "type": "array",
+           "items": {
+            "type": "string"
+           }
+          },
+          "previewSize": {
+           "type": "number"
+          },
+          "density": {
+           "type": "string",
+           "enum": [
+            "compact",
+            "balanced",
+            "comfortable"
+           ]
+          }
+         }
+        }
+       }
+      },
+      "pickerTable": {
+       "type": "object",
+       "properties": {
+        "filters": {
+         "type": "array",
+         "items": {
+          "type": "object",
+          "properties": {
+           "field": {
+            "type": "string"
+           },
+           "operator": {
+            "type": "string",
+            "enum": [
+             "is",
+             "isNot",
+             "isAny",
+             "isNone",
+             "isAll",
+             "isNotAll",
+             "lessThan",
+             "greaterThan",
+             "lessThanOrEqual",
+             "greaterThanOrEqual",
+             "before",
+             "after"
+            ]
+           },
+           "value": [],
+           "isLocked": {
+            "type": "boolean"
+           }
+          }
+         }
+        },
+        "sort": {
+         "type": "object",
+         "properties": {
+          "field": {
+           "type": "string"
+          },
+          "direction": {
+           "type": "string",
+           "enum": [
+            "asc",
+            "desc"
+           ]
+          }
+         }
+        },
+        "perPage": {
+         "type": "integer"
+        },
+        "fields": {
+         "type": "array",
+         "items": {
+          "type": "string"
+         }
+        },
+        "titleField": {
+         "type": "string"
+        },
+        "mediaField": {
+         "type": "string"
+        },
+        "descriptionField": {
+         "type": "string"
+        },
+        "showTitle": {
+         "type": "boolean"
+        },
+        "showMedia": {
+         "type": "boolean"
+        },
+        "showDescription": {
+         "type": "boolean"
+        },
+        "showLevels": {
+         "type": "boolean"
+        },
+        "groupBy": {
+         "type": "object",
+         "properties": {
+          "field": {
+           "type": "string"
+          },
+          "direction": {
+           "type": "string",
+           "enum": [
+            "asc",
+            "desc"
+           ]
+          },
+          "showLabel": {
+           "type": "boolean",
+           "default": true
+          }
+         }
+        },
+        "infiniteScrollEnabled": {
+         "type": "boolean"
+        },
+        "layout": {
+         "type": "object",
+         "properties": {
+          "styles": {
+           "type": "object",
+           "additionalProperties": {
+            "type": "object",
+            "properties": {
+             "width": {
+              "type": [
+               "string",
+               "number"
+              ]
+             },
+             "maxWidth": {
+              "type": [
+               "string",
+               "number"
+              ]
+             },
+             "minWidth": {
+              "type": [
+               "string",
+               "number"
+              ]
+             },
+             "align": {
+              "type": "string",
+              "enum": [
+               "start",
+               "center",
+               "end"
+              ]
+             }
+            }
+           }
+          },
+          "density": {
+           "type": "string",
+           "enum": [
+            "compact",
+            "balanced",
+            "comfortable"
+           ]
+          },
+          "enableMoving": {
+           "type": "boolean"
+          }
+         }
+        }
+       }
+      }
+     }
+    },
+    "view_list": {
+     "description": "List of default views.",
+     "type": "array",
+     "readonly": true,
+     "items": {
+      "type": "object",
+      "properties": {
+       "title": {
+        "type": "string"
+       },
+       "slug": {
+        "type": "string"
+       },
+       "view": {
+        "type": "object",
+        "properties": {
+         "type": {
+          "type": "string"
+         },
+         "layout": {
+          "type": "object",
+          "properties": {
+           "styles": {
+            "type": "object",
+            "additionalProperties": {
+             "type": "object",
+             "properties": {
+              "width": {
+               "type": [
+                "string",
+                "number"
+               ]
+              },
+              "maxWidth": {
+               "type": [
+                "string",
+                "number"
+               ]
+              },
+              "minWidth": {
+               "type": [
+                "string",
+                "number"
+               ]
+              },
+              "align": {
+               "type": "string",
+               "enum": [
+                "start",
+                "center",
+                "end"
+               ]
+              }
+             }
+            }
+           },
+           "density": {
+            "type": "string",
+            "enum": [
+             "compact",
+             "balanced",
+             "comfortable"
+            ]
+           },
+           "enableMoving": {
+            "type": "boolean"
+           },
+           "badgeFields": {
+            "type": "array",
+            "items": {
+             "type": "string"
+            }
+           },
+           "previewSize": {
+            "type": "number"
+           }
+          }
+         },
+         "filters": {
+          "type": "array",
+          "items": {
+           "type": "object",
+           "properties": {
+            "field": {
+             "type": "string"
+            },
+            "operator": {
+             "type": "string",
+             "enum": [
+              "is",
+              "isNot",
+              "isAny",
+              "isNone",
+              "isAll",
+              "isNotAll",
+              "lessThan",
+              "greaterThan",
+              "lessThanOrEqual",
+              "greaterThanOrEqual",
+              "before",
+              "after"
+             ]
+            },
+            "value": [],
+            "isLocked": {
+             "type": "boolean"
+            }
+           }
+          }
+         },
+         "sort": {
+          "type": "object",
+          "properties": {
+           "field": {
+            "type": "string"
+           },
+           "direction": {
+            "type": "string",
+            "enum": [
+             "asc",
+             "desc"
+            ]
+           }
+          }
+         },
+         "perPage": {
+          "type": "integer"
+         },
+         "fields": {
+          "type": "array",
+          "items": {
+           "type": "string"
+          }
+         },
+         "titleField": {
+          "type": "string"
+         },
+         "mediaField": {
+          "type": "string"
+         },
+         "descriptionField": {
+          "type": "string"
+         },
+         "showTitle": {
+          "type": "boolean"
+         },
+         "showMedia": {
+          "type": "boolean"
+         },
+         "showDescription": {
+          "type": "boolean"
+         },
+         "showLevels": {
+          "type": "boolean"
+         },
+         "groupBy": {
+          "type": "object",
+          "properties": {
+           "field": {
+            "type": "string"
+           },
+           "direction": {
+            "type": "string",
+            "enum": [
+             "asc",
+             "desc"
+            ]
+           },
+           "showLabel": {
+            "type": "boolean",
+            "default": true
+           }
+          }
+         },
+         "infiniteScrollEnabled": {
+          "type": "boolean"
+         }
+        }
+       }
+      }
+     }
+    },
+    "form": {
+     "description": "Default form configuration.",
+     "type": "object",
+     "readonly": true,
+     "properties": {
+      "layout": {
+       "oneOf": [
+        {
+         "type": "object",
+         "properties": {
+          "type": {
+           "type": "string",
+           "enum": [
+            "regular"
+           ]
+          },
+          "labelPosition": {
+           "type": "string",
+           "enum": [
+            "top",
+            "side",
+            "none"
+           ]
+          }
+         }
+        },
+        {
+         "type": "object",
+         "properties": {
+          "type": {
+           "type": "string",
+           "enum": [
+            "panel"
+           ]
+          },
+          "labelPosition": {
+           "type": "string",
+           "enum": [
+            "top",
+            "side",
+            "none"
+           ]
+          },
+          "openAs": {
+           "oneOf": [
+            {
+             "type": "string",
+             "enum": [
+              "dropdown",
+              "modal"
+             ]
+            },
+            {
+             "type": "object",
+             "properties": {
+              "type": {
+               "type": "string",
+               "enum": [
+                "dropdown",
+                "modal"
+               ]
+              },
+              "applyLabel": {
+               "type": "string"
+              },
+              "cancelLabel": {
+               "type": "string"
+              }
+             }
+            }
+           ]
+          },
+          "summary": {
+           "oneOf": [
+            {
+             "type": "string"
+            },
+            {
+             "type": "array",
+             "items": {
+              "type": "string"
+             }
+            }
+           ]
+          },
+          "editVisibility": {
+           "type": "string",
+           "enum": [
+            "always",
+            "on-hover"
+           ]
+          }
+         }
+        },
+        {
+         "type": "object",
+         "properties": {
+          "type": {
+           "type": "string",
+           "enum": [
+            "card"
+           ]
+          },
+          "withHeader": {
+           "type": "boolean"
+          },
+          "isOpened": {
+           "type": "boolean"
+          },
+          "isCollapsible": {
+           "type": "boolean"
+          },
+          "summary": {
+           "oneOf": [
+            {
+             "type": "string"
+            },
+            {
+             "type": "array",
+             "items": {
+              "oneOf": [
+               {
+                "type": "string"
+               },
+               {
+                "type": "object",
+                "properties": {
+                 "id": {
+                  "type": "string"
+                 },
+                 "visibility": {
+                  "type": "string",
+                  "enum": [
+                   "always",
+                   "when-collapsed"
+                  ]
+                 }
+                }
+               }
+              ]
+             }
+            }
+           ]
+          }
+         }
+        },
+        {
+         "type": "object",
+         "properties": {
+          "type": {
+           "type": "string",
+           "enum": [
+            "row"
+           ]
+          },
+          "alignment": {
+           "type": "string",
+           "enum": [
+            "start",
+            "center",
+            "end"
+           ]
+          },
+          "styles": {
+           "type": "object",
+           "additionalProperties": {
+            "type": "object",
+            "properties": {
+             "flex": {
+              "type": [
+               "string",
+               "number"
+              ]
+             }
+            }
+           }
+          }
+         }
+        },
+        {
+         "type": "object",
+         "properties": {
+          "type": {
+           "type": "string",
+           "enum": [
+            "details"
+           ]
+          },
+          "summary": {
+           "type": "string"
+          }
+         }
+        }
+       ]
+      },
+      "fields": {
+       "type": "array",
+       "items": {
+        "oneOf": [
+         {
+          "type": "string"
+         },
+         {
+          "type": "object",
+          "properties": {
+           "id": {
+            "type": "string"
+           },
+           "label": {
+            "type": "string"
+           },
+           "description": {
+            "type": "string"
+           },
+           "layout": {
+            "oneOf": [
+             {
+              "type": "object",
+              "properties": {
+               "type": {
+                "type": "string",
+                "enum": [
+                 "regular"
+                ]
+               },
+               "labelPosition": {
+                "type": "string",
+                "enum": [
+                 "top",
+                 "side",
+                 "none"
+                ]
+               }
+              }
+             },
+             {
+              "type": "object",
+              "properties": {
+               "type": {
+                "type": "string",
+                "enum": [
+                 "panel"
+                ]
+               },
+               "labelPosition": {
+                "type": "string",
+                "enum": [
+                 "top",
+                 "side",
+                 "none"
+                ]
+               },
+               "openAs": {
+                "oneOf": [
+                 {
+                  "type": "string",
+                  "enum": [
+                   "dropdown",
+                   "modal"
+                  ]
+                 },
+                 {
+                  "type": "object",
+                  "properties": {
+                   "type": {
+                    "type": "string",
+                    "enum": [
+                     "dropdown",
+                     "modal"
+                    ]
+                   },
+                   "applyLabel": {
+                    "type": "string"
+                   },
+                   "cancelLabel": {
+                    "type": "string"
+                   }
+                  }
+                 }
+                ]
+               },
+               "summary": {
+                "oneOf": [
+                 {
+                  "type": "string"
+                 },
+                 {
+                  "type": "array",
+                  "items": {
+                   "type": "string"
+                  }
+                 }
+                ]
+               },
+               "editVisibility": {
+                "type": "string",
+                "enum": [
+                 "always",
+                 "on-hover"
+                ]
+               }
+              }
+             },
+             {
+              "type": "object",
+              "properties": {
+               "type": {
+                "type": "string",
+                "enum": [
+                 "card"
+                ]
+               },
+               "withHeader": {
+                "type": "boolean"
+               },
+               "isOpened": {
+                "type": "boolean"
+               },
+               "isCollapsible": {
+                "type": "boolean"
+               },
+               "summary": {
+                "oneOf": [
+                 {
+                  "type": "string"
+                 },
+                 {
+                  "type": "array",
+                  "items": {
+                   "oneOf": [
+                    {
+                     "type": "string"
+                    },
+                    {
+                     "type": "object",
+                     "properties": {
+                      "id": {
+                       "type": "string"
+                      },
+                      "visibility": {
+                       "type": "string",
+                       "enum": [
+                        "always",
+                        "when-collapsed"
+                       ]
+                      }
+                     }
+                    }
+                   ]
+                  }
+                 }
+                ]
+               }
+              }
+             },
+             {
+              "type": "object",
+              "properties": {
+               "type": {
+                "type": "string",
+                "enum": [
+                 "row"
+                ]
+               },
+               "alignment": {
+                "type": "string",
+                "enum": [
+                 "start",
+                 "center",
+                 "end"
+                ]
+               },
+               "styles": {
+                "type": "object",
+                "additionalProperties": {
+                 "type": "object",
+                 "properties": {
+                  "flex": {
+                   "type": [
+                    "string",
+                    "number"
+                   ]
+                  }
+                 }
+                }
+               }
+              }
+             },
+             {
+              "type": "object",
+              "properties": {
+               "type": {
+                "type": "string",
+                "enum": [
+                 "details"
+                ]
+               },
+               "summary": {
+                "type": "string"
+               }
+              }
+             }
+            ]
+           },
+           "children": {
+            "type": "array",
+            "items": {
+             "oneOf": [
+              {
+               "type": "string"
+              },
+              {
+               "type": "object"
+              }
+             ]
+            }
+           }
+          }
+         }
+        ]
+       }
+      }
+     }
+    }
+   }
+  }
+ }
+}

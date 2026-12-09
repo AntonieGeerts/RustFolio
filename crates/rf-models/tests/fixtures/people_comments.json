@@ -1,0 +1,461 @@
+{
+ "get_comment": {
+  "comment_ID": "1",
+  "comment_post_ID": "1",
+  "comment_author": "A WordPress Commenter",
+  "comment_author_email": "wapuu@wordpress.example",
+  "comment_author_url": "https://wordpress.org/",
+  "comment_author_IP": "",
+  "comment_date": "2026-12-08 03:59:47",
+  "comment_date_gmt": "2026-12-08 03:59:47",
+  "comment_content": "Hi, this is a comment.\nTo get started with moderating, editing, and deleting comments, please visit the Comments screen in the dashboard.\nCommenter avatars come from <a href=\"https://gravatar.com/\">Gravatar</a>.",
+  "comment_karma": "0",
+  "comment_approved": "1",
+  "comment_agent": "",
+  "comment_type": "comment",
+  "comment_parent": "0",
+  "user_id": "0",
+  "children": null,
+  "populated_children": false
+ },
+ "count0": {
+  "approved": 1,
+  "spam": 0,
+  "trash": 0,
+  "post-trashed": 0,
+  "all": 1,
+  "total_comments": 1,
+  "moderated": 0
+ },
+ "count1": {
+  "approved": 1,
+  "awaiting_moderation": 0,
+  "spam": 0,
+  "trash": 0,
+  "post-trashed": 0,
+  "all": 1,
+  "total_comments": 1
+ },
+ "meta": "v",
+ "post_count_after_insert": 2,
+ "status2": "unapproved",
+ "set_status": true,
+ "post_count_after_approve": 3,
+ "trash": true,
+ "trash_meta": "1",
+ "count_after_trash": {
+  "approved": 2,
+  "spam": 0,
+  "trash": 1,
+  "post-trashed": 0,
+  "all": 2,
+  "total_comments": 2,
+  "moderated": 0
+ },
+ "untrash": true,
+ "status_after_untrash": "approved",
+ "spam": true,
+ "unspam": true,
+ "upd": 1,
+ "after_upd": [
+  "Edited",
+  "0"
+ ],
+ "page_of": 1,
+ "comment_query": [
+  [
+   [],
+   "SELECT  wp_comments.comment_ID\n\t\t\t FROM wp_comments \n\t\t\t WHERE ( ( comment_approved = '0' OR comment_approved = '1' ) ) AND comment_type NOT IN ('note')\n\t\t\t \n\t\t\t ORDER BY wp_comments.comment_date_gmt DESC\n\t\t\t ",
+   [
+    [
+     "A WordPress Commenter",
+     1
+    ],
+    [
+     "Ann",
+     0
+    ],
+    [
+     "Bob",
+     0
+    ]
+   ],
+   0,
+   0
+  ],
+  [
+   {
+    "post_id": 1
+   },
+   "SELECT  wp_comments.comment_ID\n\t\t\t FROM wp_comments \n\t\t\t WHERE ( ( comment_approved = '0' OR comment_approved = '1' ) ) AND comment_post_ID = 1 AND comment_type NOT IN ('note')\n\t\t\t \n\t\t\t ORDER BY wp_comments.comment_date_gmt DESC\n\t\t\t ",
+   [
+    [
+     "A WordPress Commenter",
+     1
+    ],
+    [
+     "Ann",
+     0
+    ],
+    [
+     "Bob",
+     0
+    ]
+   ],
+   0,
+   0
+  ],
+  [
+   {
+    "status": "approve",
+    "order": "ASC",
+    "orderby": "comment_date_gmt"
+   },
+   "SELECT  wp_comments.comment_ID\n\t\t\t FROM wp_comments \n\t\t\t WHERE ( comment_approved = '1' ) AND comment_type NOT IN ('note')\n\t\t\t \n\t\t\t ORDER BY wp_comments.comment_date_gmt ASC, wp_comments.comment_ID ASC\n\t\t\t ",
+   [
+    [
+     "Ann",
+     0
+    ],
+    [
+     "A WordPress Commenter",
+     1
+    ]
+   ],
+   0,
+   0
+  ],
+  [
+   {
+    "count": true,
+    "status": "hold"
+   },
+   "SELECT  COUNT(*)\n\t\t\t FROM wp_comments \n\t\t\t WHERE ( comment_approved = '0' ) AND comment_type NOT IN ('note')\n\t\t\t \n\t\t\t ORDER BY wp_comments.comment_date_gmt DESC\n\t\t\t ",
+   1,
+   0,
+   0
+  ],
+  [
+   {
+    "search": "hel",
+    "fields": "ids"
+   },
+   "SELECT  wp_comments.comment_ID\n\t\t\t FROM wp_comments \n\t\t\t WHERE ( ( comment_approved = '0' OR comment_approved = '1' ) ) AND comment_type NOT IN ('note') AND (comment_author LIKE '%hel%' OR comment_author_email LIKE '%hel%' OR comment_author_url LIKE '%hel%' OR comment_author_IP LIKE '%hel%' OR comment_content LIKE '%hel%')\n\t\t\t \n\t\t\t ORDER BY wp_comments.comment_date_gmt DESC\n\t\t\t ",
+   [],
+   0,
+   0
+  ],
+  [
+   {
+    "author_email": "bob@example.com",
+    "status": "all"
+   },
+   "SELECT  wp_comments.comment_ID\n\t\t\t FROM wp_comments \n\t\t\t WHERE ( ( comment_approved = '0' OR comment_approved = '1' ) ) AND comment_author_email = 'bob@example.com' AND comment_type NOT IN ('note')\n\t\t\t \n\t\t\t ORDER BY wp_comments.comment_date_gmt DESC\n\t\t\t ",
+   [
+    [
+     "Bob",
+     0
+    ]
+   ],
+   0,
+   0
+  ],
+  [
+   {
+    "type": "comment",
+    "number": 1,
+    "paged": 2,
+    "no_found_rows": false
+   },
+   "SELECT SQL_CALC_FOUND_ROWS wp_comments.comment_ID\n\t\t\t FROM wp_comments \n\t\t\t WHERE ( ( comment_approved = '0' OR comment_approved = '1' ) ) AND comment_type IN ('', 'comment') AND comment_type NOT IN ('note')\n\t\t\t \n\t\t\t ORDER BY wp_comments.comment_date_gmt DESC\n\t\t\t LIMIT 1,1",
+   [
+    [
+     "Ann",
+     0
+    ]
+   ],
+   3,
+   3
+  ],
+  [
+   {
+    "type": "pings"
+   },
+   "SELECT  wp_comments.comment_ID\n\t\t\t FROM wp_comments \n\t\t\t WHERE ( ( comment_approved = '0' OR comment_approved = '1' ) ) AND comment_type IN ('pingback', 'trackback') AND comment_type NOT IN ('note')\n\t\t\t \n\t\t\t ORDER BY wp_comments.comment_date_gmt DESC\n\t\t\t ",
+   [],
+   0,
+   0
+  ],
+  [
+   {
+    "type__not_in": [
+     "pingback"
+    ],
+    "parent": 0
+   },
+   "SELECT  wp_comments.comment_ID\n\t\t\t FROM wp_comments \n\t\t\t WHERE ( ( comment_approved = '0' OR comment_approved = '1' ) ) AND comment_type NOT IN ('pingback', 'note') AND comment_parent = 0\n\t\t\t \n\t\t\t ORDER BY wp_comments.comment_date_gmt DESC\n\t\t\t ",
+   [
+    [
+     "A WordPress Commenter",
+     1
+    ],
+    [
+     "Bob",
+     0
+    ]
+   ],
+   0,
+   0
+  ],
+  [
+   {
+    "post_type": "post",
+    "post_status": "publish"
+   },
+   "SELECT  wp_comments.comment_ID\n\t\t\t FROM wp_comments JOIN wp_posts ON wp_posts.ID = wp_comments.comment_post_ID\n\t\t\t WHERE ( ( comment_approved = '0' OR comment_approved = '1' ) ) AND comment_type NOT IN ('note') AND  wp_posts.post_status IN ('publish') AND  wp_posts.post_type IN ('post')\n\t\t\t \n\t\t\t ORDER BY wp_comments.comment_date_gmt DESC\n\t\t\t ",
+   [
+    [
+     "A WordPress Commenter",
+     1
+    ],
+    [
+     "Ann",
+     0
+    ],
+    [
+     "Bob",
+     0
+    ]
+   ],
+   0,
+   0
+  ],
+  [
+   {
+    "orderby": {
+     "comment_author": "ASC",
+     "comment_ID": "DESC"
+    }
+   },
+   "SELECT  wp_comments.comment_ID\n\t\t\t FROM wp_comments \n\t\t\t WHERE ( ( comment_approved = '0' OR comment_approved = '1' ) ) AND comment_type NOT IN ('note')\n\t\t\t \n\t\t\t ORDER BY wp_comments.comment_author ASC, wp_comments.comment_ID DESC\n\t\t\t ",
+   [
+    [
+     "A WordPress Commenter",
+     1
+    ],
+    [
+     "Ann",
+     0
+    ],
+    [
+     "Bob",
+     0
+    ]
+   ],
+   0,
+   0
+  ],
+  [
+   {
+    "orderby": "comment__in",
+    "comment__in": [
+     3,
+     1
+    ]
+   },
+   "SELECT  wp_comments.comment_ID\n\t\t\t FROM wp_comments \n\t\t\t WHERE ( ( comment_approved = '0' OR comment_approved = '1' ) ) AND wp_comments.comment_ID IN ( 3,1 ) AND comment_type NOT IN ('note')\n\t\t\t \n\t\t\t ORDER BY FIELD( wp_comments.comment_ID, 3,1 )\n\t\t\t ",
+   [
+    [
+     "Ann",
+     0
+    ],
+    [
+     "A WordPress Commenter",
+     1
+    ]
+   ],
+   0,
+   0
+  ],
+  [
+   {
+    "meta_key": "k",
+    "orderby": "meta_value"
+   },
+   "SELECT  wp_comments.comment_ID\n\t\t\t FROM wp_comments  INNER JOIN wp_commentmeta ON ( wp_comments.comment_ID = wp_commentmeta.comment_id )\n\t\t\t WHERE ( ( comment_approved = '0' OR comment_approved = '1' ) ) AND comment_type NOT IN ('note') AND ( \n  wp_commentmeta.meta_key = 'k'\n)\n\t\t\t GROUP BY wp_comments.comment_ID\n\t\t\t ORDER BY wp_commentmeta.meta_value DESC, wp_comments.comment_ID DESC\n\t\t\t ",
+   [
+    [
+     "Ann",
+     0
+    ]
+   ],
+   0,
+   0
+  ],
+  [
+   {
+    "include_unapproved": [
+     1,
+     "bob@example.com"
+    ]
+   },
+   "SELECT  wp_comments.comment_ID\n\t\t\t FROM wp_comments \n\t\t\t WHERE ( ( ( comment_approved = '0' OR comment_approved = '1' ) ) OR ( user_id = 1 AND comment_approved = '0' ) OR ( comment_author_email = 'bob@example.com' AND comment_approved = '0' ) ) AND comment_type NOT IN ('note')\n\t\t\t \n\t\t\t ORDER BY wp_comments.comment_date_gmt DESC\n\t\t\t ",
+   [
+    [
+     "A WordPress Commenter",
+     1
+    ],
+    [
+     "Ann",
+     0
+    ],
+    [
+     "Bob",
+     0
+    ]
+   ],
+   0,
+   0
+  ],
+  [
+   {
+    "hierarchical": "threaded",
+    "status": "all"
+   },
+   "SELECT  wp_comments.comment_ID\n\t\t\t FROM wp_comments \n\t\t\t WHERE ( ( comment_approved = '0' OR comment_approved = '1' ) ) AND comment_type NOT IN ('note') AND comment_parent = 0\n\t\t\t \n\t\t\t ORDER BY wp_comments.comment_date_gmt DESC\n\t\t\t ",
+   [
+    [
+     "A WordPress Commenter",
+     1
+    ],
+    [
+     "Bob",
+     0
+    ]
+   ],
+   0,
+   0
+  ],
+  [
+   {
+    "user_id": [
+     1,
+     2
+    ],
+    "karma": 0
+   },
+   "SELECT  wp_comments.comment_ID\n\t\t\t FROM wp_comments \n\t\t\t WHERE ( ( comment_approved = '0' OR comment_approved = '1' ) ) AND comment_karma = 0 AND comment_type NOT IN ('note') AND user_id IN (1,2)\n\t\t\t \n\t\t\t ORDER BY wp_comments.comment_date_gmt DESC\n\t\t\t ",
+   [],
+   0,
+   0
+  ],
+  [
+   {
+    "date_query": [
+     {
+      "before": "2024-01-03"
+     }
+    ]
+   },
+   "SELECT  wp_comments.comment_ID\n\t\t\t FROM wp_comments \n\t\t\t WHERE ( ( comment_approved = '0' OR comment_approved = '1' ) ) AND comment_type NOT IN ('note') AND ( \n  wp_comments.comment_date < '2024-01-03 00:00:00'\n)\n\t\t\t \n\t\t\t ORDER BY wp_comments.comment_date_gmt DESC\n\t\t\t ",
+   [
+    [
+     "Bob",
+     0
+    ]
+   ],
+   0,
+   0
+  ],
+  [
+   {
+    "post_author__in": [
+     1
+    ],
+    "author__not_in": [
+     5
+    ]
+   },
+   "SELECT  wp_comments.comment_ID\n\t\t\t FROM wp_comments JOIN wp_posts ON wp_posts.ID = wp_comments.comment_post_ID\n\t\t\t WHERE ( ( comment_approved = '0' OR comment_approved = '1' ) ) AND comment_type NOT IN ('note') AND user_id NOT IN ( 5 ) AND post_author IN ( 1 )\n\t\t\t \n\t\t\t ORDER BY wp_comments.comment_date_gmt DESC\n\t\t\t ",
+   [
+    [
+     "A WordPress Commenter",
+     1
+    ],
+    [
+     "Ann",
+     0
+    ],
+    [
+     "Bob",
+     0
+    ]
+   ],
+   0,
+   0
+  ],
+  [
+   {
+    "orderby": "none"
+   },
+   "SELECT  wp_comments.comment_ID\n\t\t\t FROM wp_comments \n\t\t\t WHERE ( ( comment_approved = '0' OR comment_approved = '1' ) ) AND comment_type NOT IN ('note')\n\t\t\t \n\t\t\t \n\t\t\t ",
+   [
+    [
+     "Bob",
+     0
+    ],
+    [
+     "Ann",
+     0
+    ],
+    [
+     "A WordPress Commenter",
+     1
+    ]
+   ],
+   0,
+   0
+  ],
+  [
+   {
+    "orderby": "comment_karma bogus"
+   },
+   "SELECT  wp_comments.comment_ID\n\t\t\t FROM wp_comments \n\t\t\t WHERE ( ( comment_approved = '0' OR comment_approved = '1' ) ) AND comment_type NOT IN ('note')\n\t\t\t \n\t\t\t ORDER BY wp_comments.comment_karma DESC, wp_comments.comment_ID DESC\n\t\t\t ",
+   [
+    [
+     "Ann",
+     0
+    ],
+    [
+     "Bob",
+     0
+    ],
+    [
+     "A WordPress Commenter",
+     1
+    ]
+   ],
+   0,
+   0
+  ]
+ ],
+ "del": true,
+ "final_count": 1,
+ "max_lengths": {
+  "comment_author": 245,
+  "comment_author_email": 100,
+  "comment_author_url": 200,
+  "comment_content": 65525
+ },
+ "is_email": [
+  "a@b.co",
+  false,
+  false,
+  "x..y@a.com"
+ ],
+ "allow_dupe": [
+  "comment_duplicate",
+  "Duplicate comment detected; it looks as though you&#8217;ve already said that!",
+  409
+ ]
+}

@@ -1,0 +1,9175 @@
+[
+{
+"kind": "tag",
+"html": "<div class=\"a b\">text</div>",
+"ops": [
+[
+"dump"
+]
+]
+},
+{
+"kind": "tag",
+"html": "<p>Hello <b>world</b>!</p>",
+"ops": [
+[
+"dump"
+]
+]
+},
+{
+"kind": "tag",
+"html": "plain text only",
+"ops": [
+[
+"dump"
+]
+]
+},
+{
+"kind": "tag",
+"html": "<!-- comment --><p>x</p>",
+"ops": [
+[
+"dump"
+]
+]
+},
+{
+"kind": "tag",
+"html": "<!---->",
+"ops": [
+[
+"dump"
+]
+]
+},
+{
+"kind": "tag",
+"html": "<!--->",
+"ops": [
+[
+"dump"
+]
+]
+},
+{
+"kind": "tag",
+"html": "<!-->",
+"ops": [
+[
+"dump"
+]
+]
+},
+{
+"kind": "tag",
+"html": "<!-- a --!> b",
+"ops": [
+[
+"dump"
+]
+]
+},
+{
+"kind": "tag",
+"html": "<!-- unclosed",
+"ops": [
+[
+"dump"
+]
+]
+},
+{
+"kind": "tag",
+"html": "<!DOCTYPE html><html><body>x</body></html>",
+"ops": [
+[
+"dump"
+]
+]
+},
+{
+"kind": "tag",
+"html": "<!doctype HTML PUBLIC \"-//W3C//DTD HTML 4.01//EN\" \"http://www.w3.org/TR/html4/strict.dtd\">",
+"ops": [
+[
+"dump"
+]
+]
+},
+{
+"kind": "tag",
+"html": "<![CDATA[ some ]]><p>",
+"ops": [
+[
+"dump"
+]
+]
+},
+{
+"kind": "tag",
+"html": "<![CDATA[ x > y ]]>",
+"ops": [
+[
+"dump"
+]
+]
+},
+{
+"kind": "tag",
+"html": "<?xml version=\"1.0\"?><p>",
+"ops": [
+[
+"dump"
+]
+]
+},
+{
+"kind": "tag",
+"html": "<?php echo 1; ?>",
+"ops": [
+[
+"dump"
+]
+]
+},
+{
+"kind": "tag",
+"html": "<?wp-bit data ?>",
+"ops": [
+[
+"dump"
+]
+]
+},
+{
+"kind": "tag",
+"html": "</3 funky>",
+"ops": [
+[
+"dump"
+]
+]
+},
+{
+"kind": "tag",
+"html": "</#anything>",
+"ops": [
+[
+"dump"
+]
+]
+},
+{
+"kind": "tag",
+"html": "</>",
+"ops": [
+[
+"dump"
+]
+]
+},
+{
+"kind": "tag",
+"html": "<>",
+"ops": [
+[
+"dump"
+]
+]
+},
+{
+"kind": "tag",
+"html": "<3 hearts",
+"ops": [
+[
+"dump"
+]
+]
+},
+{
+"kind": "tag",
+"html": "a < b > c",
+"ops": [
+[
+"dump"
+]
+]
+},
+{
+"kind": "tag",
+"html": "<script>var a = \"</div>\";</script><p>",
+"ops": [
+[
+"dump"
+]
+]
+},
+{
+"kind": "tag",
+"html": "<script><!-- <script> </script> --></script><b>",
+"ops": [
+[
+"dump"
+]
+]
+},
+{
+"kind": "tag",
+"html": "<script>if (a<b) x--; </SCRIPT ><i>",
+"ops": [
+[
+"dump"
+]
+]
+},
+{
+"kind": "tag",
+"html": "<style>p { color: red } </style><p>",
+"ops": [
+[
+"dump"
+]
+]
+},
+{
+"kind": "tag",
+"html": "<textarea>\n<b>&amp; not tags</b></textarea>",
+"ops": [
+[
+"dump"
+]
+]
+},
+{
+"kind": "tag",
+"html": "<textarea>\nline</textarea>",
+"ops": [
+[
+"dump"
+]
+]
+},
+{
+"kind": "tag",
+"html": "<title>A &amp; B</title>",
+"ops": [
+[
+"dump"
+]
+]
+},
+{
+"kind": "tag",
+"html": "<iframe><p>raw &amp;</p></iframe>",
+"ops": [
+[
+"dump"
+]
+]
+},
+{
+"kind": "tag",
+"html": "<xmp>a<b>c</xmp>",
+"ops": [
+[
+"dump"
+]
+]
+},
+{
+"kind": "tag",
+"html": "<noembed>x</noembed>",
+"ops": [
+[
+"dump"
+]
+]
+},
+{
+"kind": "tag",
+"html": "<noframes>y</noframes>",
+"ops": [
+[
+"dump"
+]
+]
+},
+{
+"kind": "tag",
+"html": "<pre>\nfirst newline</pre>",
+"ops": [
+[
+"dump"
+]
+]
+},
+{
+"kind": "tag",
+"html": "<listing>\nx</listing>",
+"ops": [
+[
+"dump"
+]
+]
+},
+{
+"kind": "tag",
+"html": "<pre>&#x0a;keep?</pre>",
+"ops": [
+[
+"dump"
+]
+]
+},
+{
+"kind": "tag",
+"html": "<div attr=unquoted other='single' third=\"double\" bool>",
+"ops": [
+[
+"dump"
+]
+]
+},
+{
+"kind": "tag",
+"html": "<div a=\"1\" A=\"2\" a=\"3\">",
+"ops": [
+[
+"dump"
+]
+]
+},
+{
+"kind": "tag",
+"html": "<div =foo>",
+"ops": [
+[
+"dump"
+]
+]
+},
+{
+"kind": "tag",
+"html": "<div a=>",
+"ops": [
+[
+"dump"
+]
+]
+},
+{
+"kind": "tag",
+"html": "<div/ a/b>",
+"ops": [
+[
+"dump"
+]
+]
+},
+{
+"kind": "tag",
+"html": "<br/>",
+"ops": [
+[
+"dump"
+]
+]
+},
+{
+"kind": "tag",
+"html": "<br />",
+"ops": [
+[
+"dump"
+]
+]
+},
+{
+"kind": "tag",
+"html": "<div/>",
+"ops": [
+[
+"dump"
+]
+]
+},
+{
+"kind": "tag",
+"html": "</br>",
+"ops": [
+[
+"dump"
+]
+]
+},
+{
+"kind": "tag",
+"html": "</div class=\"x\">",
+"ops": [
+[
+"dump"
+]
+]
+},
+{
+"kind": "tag",
+"html": "<img src=\"a&amp;b\" alt=\"&lt;&gt;&quot;\" data-x=\"&notin; &notit; &not=\">",
+"ops": [
+[
+"dump"
+]
+]
+},
+{
+"kind": "tag",
+"html": "<a href=\"?a=1&copy=2&copy\">",
+"ops": [
+[
+"dump"
+]
+]
+},
+{
+"kind": "tag",
+"html": "<p title=\"&#x41;&#66;&#0;&#xD800;&#x110000;&#128;\">",
+"ops": [
+[
+"dump"
+]
+]
+},
+{
+"kind": "tag",
+"html": "text &amp; &lt; &copy &copy; &CounterClockwiseContourIntegral; &#128512; &#x1F600;",
+"ops": [
+[
+"dump"
+]
+]
+},
+{
+"kind": "tag",
+"html": "<p>\u0000null\u0000</p>",
+"ops": [
+[
+"dump"
+]
+]
+},
+{
+"kind": "tag",
+"html": "<p a\u0000b=\"c\u0000d\">",
+"ops": [
+[
+"dump"
+]
+]
+},
+{
+"kind": "tag",
+"html": "<div\n\tclass=\"x\"\r\nid=\"y\">",
+"ops": [
+[
+"dump"
+]
+]
+},
+{
+"kind": "tag",
+"html": "<p>a\r\nb\rc</p>",
+"ops": [
+[
+"dump"
+]
+]
+},
+{
+"kind": "tag",
+"html": "<div",
+"ops": [
+[
+"dump"
+]
+]
+},
+{
+"kind": "tag",
+"html": "<div class=\"x",
+"ops": [
+[
+"dump"
+]
+]
+},
+{
+"kind": "tag",
+"html": "<div class=\"x\">text<",
+"ops": [
+[
+"dump"
+]
+]
+},
+{
+"kind": "tag",
+"html": "<!DOCTYPE",
+"ops": [
+[
+"dump"
+]
+]
+},
+{
+"kind": "tag",
+"html": "<script>never closes",
+"ops": [
+[
+"dump"
+]
+]
+},
+{
+"kind": "tag",
+"html": "<textarea>abc",
+"ops": [
+[
+"dump"
+]
+]
+},
+{
+"kind": "tag",
+"html": "<a href=x",
+"ops": [
+[
+"dump"
+]
+]
+},
+{
+"kind": "tag",
+"html": "<svg><![CDATA[x]]></svg>",
+"ops": [
+[
+"dump"
+]
+]
+},
+{
+"kind": "tag",
+"html": "<math><mi>x</mi></math>",
+"ops": [
+[
+"dump"
+]
+]
+},
+{
+"kind": "tag",
+"html": "<ul><li>One<li>Two</ul>",
+"ops": [
+[
+"dump"
+]
+]
+},
+{
+"kind": "tag",
+"html": "<table><tr><td>1</td></tr></table>",
+"ops": [
+[
+"dump"
+]
+]
+},
+{
+"kind": "tag",
+"html": "<image src=\"x\">",
+"ops": [
+[
+"dump"
+]
+]
+},
+{
+"kind": "tag",
+"html": "<template><p>a</p></template>",
+"ops": [
+[
+"dump"
+]
+]
+},
+{
+"kind": "tag",
+"html": " \t\n &#x20;&#9; text",
+"ops": [
+[
+"dump"
+]
+]
+},
+{
+"kind": "tag",
+"html": "&amp;",
+"ops": [
+[
+"dump"
+]
+]
+},
+{
+"kind": "tag",
+"html": "&",
+"ops": [
+[
+"dump"
+]
+]
+},
+{
+"kind": "tag",
+"html": "&#",
+"ops": [
+[
+"dump"
+]
+]
+},
+{
+"kind": "tag",
+"html": "&#x",
+"ops": [
+[
+"dump"
+]
+]
+},
+{
+"kind": "tag",
+"html": "&#x;",
+"ops": [
+[
+"dump"
+]
+]
+},
+{
+"kind": "tag",
+"html": "&#;",
+"ops": [
+[
+"dump"
+]
+]
+},
+{
+"kind": "tag",
+"html": "&#00;",
+"ops": [
+[
+"dump"
+]
+]
+},
+{
+"kind": "tag",
+"html": "&#000065;",
+"ops": [
+[
+"dump"
+]
+]
+},
+{
+"kind": "tag",
+"html": "&GT",
+"ops": [
+[
+"dump"
+]
+]
+},
+{
+"kind": "tag",
+"html": "&GT;x&gt",
+"ops": [
+[
+"dump"
+]
+]
+},
+{
+"kind": "tag",
+"html": "&ampx",
+"ops": [
+[
+"dump"
+]
+]
+},
+{
+"kind": "tag",
+"html": "&amp;x",
+"ops": [
+[
+"dump"
+]
+]
+},
+{
+"kind": "tag",
+"html": "<div class=\"a\"><p class=\"b c\">x</p><P CLASS=\"B\">y</P><span class=\"a b\"></span><img class=\"a\"></div>",
+"ops": [
+[
+"next_tag_loop",
+null
+]
+]
+},
+{
+"kind": "tag",
+"html": "<div class=\"a\"><p class=\"b c\">x</p><P CLASS=\"B\">y</P><span class=\"a b\"></span><img class=\"a\"></div>",
+"ops": [
+[
+"next_tag_loop",
+"p"
+]
+]
+},
+{
+"kind": "tag",
+"html": "<div class=\"a\"><p class=\"b c\">x</p><P CLASS=\"B\">y</P><span class=\"a b\"></span><img class=\"a\"></div>",
+"ops": [
+[
+"next_tag_loop",
+"P"
+]
+]
+},
+{
+"kind": "tag",
+"html": "<div class=\"a\"><p class=\"b c\">x</p><P CLASS=\"B\">y</P><span class=\"a b\"></span><img class=\"a\"></div>",
+"ops": [
+[
+"next_tag_loop",
+"span"
+]
+]
+},
+{
+"kind": "tag",
+"html": "<div class=\"a\"><p class=\"b c\">x</p><P CLASS=\"B\">y</P><span class=\"a b\"></span><img class=\"a\"></div>",
+"ops": [
+[
+"next_tag_loop",
+"nope"
+]
+]
+},
+{
+"kind": "tag",
+"html": "<div class=\"a\"><p class=\"b c\">x</p><P CLASS=\"B\">y</P><span class=\"a b\"></span><img class=\"a\"></div>",
+"ops": [
+[
+"next_tag_loop",
+{
+"class_name": "a"
+}
+]
+]
+},
+{
+"kind": "tag",
+"html": "<div class=\"a\"><p class=\"b c\">x</p><P CLASS=\"B\">y</P><span class=\"a b\"></span><img class=\"a\"></div>",
+"ops": [
+[
+"next_tag_loop",
+{
+"class_name": "B"
+}
+]
+]
+},
+{
+"kind": "tag",
+"html": "<div class=\"a\"><p class=\"b c\">x</p><P CLASS=\"B\">y</P><span class=\"a b\"></span><img class=\"a\"></div>",
+"ops": [
+[
+"next_tag_loop",
+{
+"tag_name": "p",
+"class_name": "c"
+}
+]
+]
+},
+{
+"kind": "tag",
+"html": "<div class=\"a\"><p class=\"b c\">x</p><P CLASS=\"B\">y</P><span class=\"a b\"></span><img class=\"a\"></div>",
+"ops": [
+[
+"next_tag_loop",
+{
+"tag_name": "p",
+"match_offset": 2
+}
+]
+]
+},
+{
+"kind": "tag",
+"html": "<div class=\"a\"><p class=\"b c\">x</p><P CLASS=\"B\">y</P><span class=\"a b\"></span><img class=\"a\"></div>",
+"ops": [
+[
+"next_tag_loop",
+{
+"match_offset": 3
+}
+]
+]
+},
+{
+"kind": "tag",
+"html": "<div class=\"a\"><p class=\"b c\">x</p><P CLASS=\"B\">y</P><span class=\"a b\"></span><img class=\"a\"></div>",
+"ops": [
+[
+"next_tag_loop",
+{
+"tag_closers": "visit"
+}
+]
+]
+},
+{
+"kind": "tag",
+"html": "<div class=\"a\"><p class=\"b c\">x</p><P CLASS=\"B\">y</P><span class=\"a b\"></span><img class=\"a\"></div>",
+"ops": [
+[
+"next_tag_loop",
+{
+"tag_name": "p",
+"tag_closers": "visit"
+}
+]
+]
+},
+{
+"kind": "tag",
+"html": "<div class=\"a\"><p class=\"b c\">x</p><P CLASS=\"B\">y</P><span class=\"a b\"></span><img class=\"a\"></div>",
+"ops": [
+[
+"next_tag_loop",
+{
+"class_name": "a",
+"match_offset": 2
+}
+]
+]
+},
+{
+"kind": "tag",
+"html": "<div class=\"a\"><p class=\"b c\">x</p><P CLASS=\"B\">y</P><span class=\"a b\"></span><img class=\"a\"></div>",
+"ops": [
+[
+"next_tag_loop",
+{
+"match_offset": 0
+}
+]
+]
+},
+{
+"kind": "tag",
+"html": "<div class=\"a\"><p class=\"b c\">x</p><P CLASS=\"B\">y</P><span class=\"a b\"></span><img class=\"a\"></div>",
+"ops": [
+[
+"next_tag_loop",
+{
+"match_offset": -1
+}
+]
+]
+},
+{
+"kind": "tag",
+"html": "<div>",
+"ops": [
+[
+"next_tag"
+],
+[
+"set_attribute",
+"id",
+"new"
+],
+[
+"get_attribute",
+"id"
+],
+[
+"get_attribute",
+"class"
+],
+[
+"get_attribute_names_with_prefix",
+""
+]
+]
+},
+{
+"kind": "tag",
+"html": "<div>",
+"ops": [
+[
+"next_tag"
+],
+[
+"set_attribute",
+"ID",
+"UP"
+],
+[
+"get_attribute",
+"ID"
+],
+[
+"get_attribute",
+"class"
+],
+[
+"get_attribute_names_with_prefix",
+""
+]
+]
+},
+{
+"kind": "tag",
+"html": "<div>",
+"ops": [
+[
+"next_tag"
+],
+[
+"set_attribute",
+"data-x",
+"<\"&'>"
+],
+[
+"get_attribute",
+"data-x"
+],
+[
+"get_attribute",
+"class"
+],
+[
+"get_attribute_names_with_prefix",
+""
+]
+]
+},
+{
+"kind": "tag",
+"html": "<div>",
+"ops": [
+[
+"next_tag"
+],
+[
+"set_attribute",
+"disabled",
+true
+],
+[
+"get_attribute",
+"disabled"
+],
+[
+"get_attribute",
+"class"
+],
+[
+"get_attribute_names_with_prefix",
+""
+]
+]
+},
+{
+"kind": "tag",
+"html": "<div>",
+"ops": [
+[
+"next_tag"
+],
+[
+"set_attribute",
+"id",
+false
+],
+[
+"get_attribute",
+"id"
+],
+[
+"get_attribute",
+"class"
+],
+[
+"get_attribute_names_with_prefix",
+""
+]
+]
+},
+{
+"kind": "tag",
+"html": "<div>",
+"ops": [
+[
+"next_tag"
+],
+[
+"set_attribute",
+"class",
+"z"
+],
+[
+"get_attribute",
+"class"
+],
+[
+"get_attribute",
+"class"
+],
+[
+"get_attribute_names_with_prefix",
+""
+]
+]
+},
+{
+"kind": "tag",
+"html": "<div>",
+"ops": [
+[
+"next_tag"
+],
+[
+"set_attribute",
+"href",
+"javascript:alert(1)"
+],
+[
+"get_attribute",
+"href"
+],
+[
+"get_attribute",
+"class"
+],
+[
+"get_attribute_names_with_prefix",
+""
+]
+]
+},
+{
+"kind": "tag",
+"html": "<div>",
+"ops": [
+[
+"next_tag"
+],
+[
+"set_attribute",
+"href",
+"http://a.com/?x=1&y=2"
+],
+[
+"get_attribute",
+"href"
+],
+[
+"get_attribute",
+"class"
+],
+[
+"get_attribute_names_with_prefix",
+""
+]
+]
+},
+{
+"kind": "tag",
+"html": "<div>",
+"ops": [
+[
+"next_tag"
+],
+[
+"set_attribute",
+"src",
+"b c.png"
+],
+[
+"get_attribute",
+"src"
+],
+[
+"get_attribute",
+"class"
+],
+[
+"get_attribute_names_with_prefix",
+""
+]
+]
+},
+{
+"kind": "tag",
+"html": "<div>",
+"ops": [
+[
+"next_tag"
+],
+[
+"set_attribute",
+"bad name",
+"x"
+],
+[
+"get_attribute",
+"bad name"
+],
+[
+"get_attribute",
+"class"
+],
+[
+"get_attribute_names_with_prefix",
+""
+]
+]
+},
+{
+"kind": "tag",
+"html": "<div>",
+"ops": [
+[
+"next_tag"
+],
+[
+"set_attribute",
+"a\"b",
+"x"
+],
+[
+"get_attribute",
+"a\"b"
+],
+[
+"get_attribute",
+"class"
+],
+[
+"get_attribute_names_with_prefix",
+""
+]
+]
+},
+{
+"kind": "tag",
+"html": "<div>",
+"ops": [
+[
+"next_tag"
+],
+[
+"set_attribute",
+"",
+"x"
+],
+[
+"get_attribute",
+""
+],
+[
+"get_attribute",
+"class"
+],
+[
+"get_attribute_names_with_prefix",
+""
+]
+]
+},
+{
+"kind": "tag",
+"html": "<div>",
+"ops": [
+[
+"next_tag"
+],
+[
+"set_attribute",
+"data-empty",
+""
+],
+[
+"get_attribute",
+"data-empty"
+],
+[
+"get_attribute",
+"class"
+],
+[
+"get_attribute_names_with_prefix",
+""
+]
+]
+},
+{
+"kind": "tag",
+"html": "<div>",
+"ops": [
+[
+"next_tag"
+],
+[
+"set_attribute",
+"title",
+"&amp; &copy;"
+],
+[
+"get_attribute",
+"title"
+],
+[
+"get_attribute",
+"class"
+],
+[
+"get_attribute_names_with_prefix",
+""
+]
+]
+},
+{
+"kind": "tag",
+"html": "<div>",
+"ops": [
+[
+"next_tag"
+],
+[
+"remove_attribute",
+"id"
+],
+[
+"get_attribute",
+"id"
+],
+[
+"get_attribute",
+"class"
+],
+[
+"get_attribute_names_with_prefix",
+""
+]
+]
+},
+{
+"kind": "tag",
+"html": "<div>",
+"ops": [
+[
+"next_tag"
+],
+[
+"remove_attribute",
+"class"
+],
+[
+"get_attribute",
+"class"
+],
+[
+"get_attribute",
+"class"
+],
+[
+"get_attribute_names_with_prefix",
+""
+]
+]
+},
+{
+"kind": "tag",
+"html": "<div>",
+"ops": [
+[
+"next_tag"
+],
+[
+"remove_attribute",
+"nope"
+],
+[
+"get_attribute",
+"nope"
+],
+[
+"get_attribute",
+"class"
+],
+[
+"get_attribute_names_with_prefix",
+""
+]
+]
+},
+{
+"kind": "tag",
+"html": "<div>",
+"ops": [
+[
+"next_tag"
+],
+[
+"remove_attribute",
+"CLASS"
+],
+[
+"get_attribute",
+"CLASS"
+],
+[
+"get_attribute",
+"class"
+],
+[
+"get_attribute_names_with_prefix",
+""
+]
+]
+},
+{
+"kind": "tag",
+"html": "<div>",
+"ops": [
+[
+"next_tag"
+],
+[
+"add_class",
+"new"
+],
+[
+"get_attribute",
+"new"
+],
+[
+"get_attribute",
+"class"
+],
+[
+"get_attribute_names_with_prefix",
+""
+]
+]
+},
+{
+"kind": "tag",
+"html": "<div>",
+"ops": [
+[
+"next_tag"
+],
+[
+"add_class",
+"a"
+],
+[
+"get_attribute",
+"a"
+],
+[
+"get_attribute",
+"class"
+],
+[
+"get_attribute_names_with_prefix",
+""
+]
+]
+},
+{
+"kind": "tag",
+"html": "<div>",
+"ops": [
+[
+"next_tag"
+],
+[
+"remove_class",
+"a"
+],
+[
+"get_attribute",
+"a"
+],
+[
+"get_attribute",
+"class"
+],
+[
+"get_attribute_names_with_prefix",
+""
+]
+]
+},
+{
+"kind": "tag",
+"html": "<div>",
+"ops": [
+[
+"next_tag"
+],
+[
+"remove_class",
+"b"
+],
+[
+"get_attribute",
+"b"
+],
+[
+"get_attribute",
+"class"
+],
+[
+"get_attribute_names_with_prefix",
+""
+]
+]
+},
+{
+"kind": "tag",
+"html": "<div>",
+"ops": [
+[
+"next_tag"
+],
+[
+"remove_class",
+"nope"
+],
+[
+"get_attribute",
+"nope"
+],
+[
+"get_attribute",
+"class"
+],
+[
+"get_attribute_names_with_prefix",
+""
+]
+]
+},
+{
+"kind": "tag",
+"html": "<div id=\"x\">",
+"ops": [
+[
+"next_tag"
+],
+[
+"set_attribute",
+"id",
+"new"
+],
+[
+"get_attribute",
+"id"
+],
+[
+"get_attribute",
+"class"
+],
+[
+"get_attribute_names_with_prefix",
+""
+]
+]
+},
+{
+"kind": "tag",
+"html": "<div id=\"x\">",
+"ops": [
+[
+"next_tag"
+],
+[
+"set_attribute",
+"ID",
+"UP"
+],
+[
+"get_attribute",
+"ID"
+],
+[
+"get_attribute",
+"class"
+],
+[
+"get_attribute_names_with_prefix",
+""
+]
+]
+},
+{
+"kind": "tag",
+"html": "<div id=\"x\">",
+"ops": [
+[
+"next_tag"
+],
+[
+"set_attribute",
+"data-x",
+"<\"&'>"
+],
+[
+"get_attribute",
+"data-x"
+],
+[
+"get_attribute",
+"class"
+],
+[
+"get_attribute_names_with_prefix",
+""
+]
+]
+},
+{
+"kind": "tag",
+"html": "<div id=\"x\">",
+"ops": [
+[
+"next_tag"
+],
+[
+"set_attribute",
+"disabled",
+true
+],
+[
+"get_attribute",
+"disabled"
+],
+[
+"get_attribute",
+"class"
+],
+[
+"get_attribute_names_with_prefix",
+""
+]
+]
+},
+{
+"kind": "tag",
+"html": "<div id=\"x\">",
+"ops": [
+[
+"next_tag"
+],
+[
+"set_attribute",
+"id",
+false
+],
+[
+"get_attribute",
+"id"
+],
+[
+"get_attribute",
+"class"
+],
+[
+"get_attribute_names_with_prefix",
+""
+]
+]
+},
+{
+"kind": "tag",
+"html": "<div id=\"x\">",
+"ops": [
+[
+"next_tag"
+],
+[
+"set_attribute",
+"class",
+"z"
+],
+[
+"get_attribute",
+"class"
+],
+[
+"get_attribute",
+"class"
+],
+[
+"get_attribute_names_with_prefix",
+""
+]
+]
+},
+{
+"kind": "tag",
+"html": "<div id=\"x\">",
+"ops": [
+[
+"next_tag"
+],
+[
+"set_attribute",
+"href",
+"javascript:alert(1)"
+],
+[
+"get_attribute",
+"href"
+],
+[
+"get_attribute",
+"class"
+],
+[
+"get_attribute_names_with_prefix",
+""
+]
+]
+},
+{
+"kind": "tag",
+"html": "<div id=\"x\">",
+"ops": [
+[
+"next_tag"
+],
+[
+"set_attribute",
+"href",
+"http://a.com/?x=1&y=2"
+],
+[
+"get_attribute",
+"href"
+],
+[
+"get_attribute",
+"class"
+],
+[
+"get_attribute_names_with_prefix",
+""
+]
+]
+},
+{
+"kind": "tag",
+"html": "<div id=\"x\">",
+"ops": [
+[
+"next_tag"
+],
+[
+"set_attribute",
+"src",
+"b c.png"
+],
+[
+"get_attribute",
+"src"
+],
+[
+"get_attribute",
+"class"
+],
+[
+"get_attribute_names_with_prefix",
+""
+]
+]
+},
+{
+"kind": "tag",
+"html": "<div id=\"x\">",
+"ops": [
+[
+"next_tag"
+],
+[
+"set_attribute",
+"bad name",
+"x"
+],
+[
+"get_attribute",
+"bad name"
+],
+[
+"get_attribute",
+"class"
+],
+[
+"get_attribute_names_with_prefix",
+""
+]
+]
+},
+{
+"kind": "tag",
+"html": "<div id=\"x\">",
+"ops": [
+[
+"next_tag"
+],
+[
+"set_attribute",
+"a\"b",
+"x"
+],
+[
+"get_attribute",
+"a\"b"
+],
+[
+"get_attribute",
+"class"
+],
+[
+"get_attribute_names_with_prefix",
+""
+]
+]
+},
+{
+"kind": "tag",
+"html": "<div id=\"x\">",
+"ops": [
+[
+"next_tag"
+],
+[
+"set_attribute",
+"",
+"x"
+],
+[
+"get_attribute",
+""
+],
+[
+"get_attribute",
+"class"
+],
+[
+"get_attribute_names_with_prefix",
+""
+]
+]
+},
+{
+"kind": "tag",
+"html": "<div id=\"x\">",
+"ops": [
+[
+"next_tag"
+],
+[
+"set_attribute",
+"data-empty",
+""
+],
+[
+"get_attribute",
+"data-empty"
+],
+[
+"get_attribute",
+"class"
+],
+[
+"get_attribute_names_with_prefix",
+""
+]
+]
+},
+{
+"kind": "tag",
+"html": "<div id=\"x\">",
+"ops": [
+[
+"next_tag"
+],
+[
+"set_attribute",
+"title",
+"&amp; &copy;"
+],
+[
+"get_attribute",
+"title"
+],
+[
+"get_attribute",
+"class"
+],
+[
+"get_attribute_names_with_prefix",
+""
+]
+]
+},
+{
+"kind": "tag",
+"html": "<div id=\"x\">",
+"ops": [
+[
+"next_tag"
+],
+[
+"remove_attribute",
+"id"
+],
+[
+"get_attribute",
+"id"
+],
+[
+"get_attribute",
+"class"
+],
+[
+"get_attribute_names_with_prefix",
+""
+]
+]
+},
+{
+"kind": "tag",
+"html": "<div id=\"x\">",
+"ops": [
+[
+"next_tag"
+],
+[
+"remove_attribute",
+"class"
+],
+[
+"get_attribute",
+"class"
+],
+[
+"get_attribute",
+"class"
+],
+[
+"get_attribute_names_with_prefix",
+""
+]
+]
+},
+{
+"kind": "tag",
+"html": "<div id=\"x\">",
+"ops": [
+[
+"next_tag"
+],
+[
+"remove_attribute",
+"nope"
+],
+[
+"get_attribute",
+"nope"
+],
+[
+"get_attribute",
+"class"
+],
+[
+"get_attribute_names_with_prefix",
+""
+]
+]
+},
+{
+"kind": "tag",
+"html": "<div id=\"x\">",
+"ops": [
+[
+"next_tag"
+],
+[
+"remove_attribute",
+"CLASS"
+],
+[
+"get_attribute",
+"CLASS"
+],
+[
+"get_attribute",
+"class"
+],
+[
+"get_attribute_names_with_prefix",
+""
+]
+]
+},
+{
+"kind": "tag",
+"html": "<div id=\"x\">",
+"ops": [
+[
+"next_tag"
+],
+[
+"add_class",
+"new"
+],
+[
+"get_attribute",
+"new"
+],
+[
+"get_attribute",
+"class"
+],
+[
+"get_attribute_names_with_prefix",
+""
+]
+]
+},
+{
+"kind": "tag",
+"html": "<div id=\"x\">",
+"ops": [
+[
+"next_tag"
+],
+[
+"add_class",
+"a"
+],
+[
+"get_attribute",
+"a"
+],
+[
+"get_attribute",
+"class"
+],
+[
+"get_attribute_names_with_prefix",
+""
+]
+]
+},
+{
+"kind": "tag",
+"html": "<div id=\"x\">",
+"ops": [
+[
+"next_tag"
+],
+[
+"remove_class",
+"a"
+],
+[
+"get_attribute",
+"a"
+],
+[
+"get_attribute",
+"class"
+],
+[
+"get_attribute_names_with_prefix",
+""
+]
+]
+},
+{
+"kind": "tag",
+"html": "<div id=\"x\">",
+"ops": [
+[
+"next_tag"
+],
+[
+"remove_class",
+"b"
+],
+[
+"get_attribute",
+"b"
+],
+[
+"get_attribute",
+"class"
+],
+[
+"get_attribute_names_with_prefix",
+""
+]
+]
+},
+{
+"kind": "tag",
+"html": "<div id=\"x\">",
+"ops": [
+[
+"next_tag"
+],
+[
+"remove_class",
+"nope"
+],
+[
+"get_attribute",
+"nope"
+],
+[
+"get_attribute",
+"class"
+],
+[
+"get_attribute_names_with_prefix",
+""
+]
+]
+},
+{
+"kind": "tag",
+"html": "<div class=\"a b c\">",
+"ops": [
+[
+"next_tag"
+],
+[
+"set_attribute",
+"id",
+"new"
+],
+[
+"get_attribute",
+"id"
+],
+[
+"get_attribute",
+"class"
+],
+[
+"get_attribute_names_with_prefix",
+""
+]
+]
+},
+{
+"kind": "tag",
+"html": "<div class=\"a b c\">",
+"ops": [
+[
+"next_tag"
+],
+[
+"set_attribute",
+"ID",
+"UP"
+],
+[
+"get_attribute",
+"ID"
+],
+[
+"get_attribute",
+"class"
+],
+[
+"get_attribute_names_with_prefix",
+""
+]
+]
+},
+{
+"kind": "tag",
+"html": "<div class=\"a b c\">",
+"ops": [
+[
+"next_tag"
+],
+[
+"set_attribute",
+"data-x",
+"<\"&'>"
+],
+[
+"get_attribute",
+"data-x"
+],
+[
+"get_attribute",
+"class"
+],
+[
+"get_attribute_names_with_prefix",
+""
+]
+]
+},
+{
+"kind": "tag",
+"html": "<div class=\"a b c\">",
+"ops": [
+[
+"next_tag"
+],
+[
+"set_attribute",
+"disabled",
+true
+],
+[
+"get_attribute",
+"disabled"
+],
+[
+"get_attribute",
+"class"
+],
+[
+"get_attribute_names_with_prefix",
+""
+]
+]
+},
+{
+"kind": "tag",
+"html": "<div class=\"a b c\">",
+"ops": [
+[
+"next_tag"
+],
+[
+"set_attribute",
+"id",
+false
+],
+[
+"get_attribute",
+"id"
+],
+[
+"get_attribute",
+"class"
+],
+[
+"get_attribute_names_with_prefix",
+""
+]
+]
+},
+{
+"kind": "tag",
+"html": "<div class=\"a b c\">",
+"ops": [
+[
+"next_tag"
+],
+[
+"set_attribute",
+"class",
+"z"
+],
+[
+"get_attribute",
+"class"
+],
+[
+"get_attribute",
+"class"
+],
+[
+"get_attribute_names_with_prefix",
+""
+]
+]
+},
+{
+"kind": "tag",
+"html": "<div class=\"a b c\">",
+"ops": [
+[
+"next_tag"
+],
+[
+"set_attribute",
+"href",
+"javascript:alert(1)"
+],
+[
+"get_attribute",
+"href"
+],
+[
+"get_attribute",
+"class"
+],
+[
+"get_attribute_names_with_prefix",
+""
+]
+]
+},
+{
+"kind": "tag",
+"html": "<div class=\"a b c\">",
+"ops": [
+[
+"next_tag"
+],
+[
+"set_attribute",
+"href",
+"http://a.com/?x=1&y=2"
+],
+[
+"get_attribute",
+"href"
+],
+[
+"get_attribute",
+"class"
+],
+[
+"get_attribute_names_with_prefix",
+""
+]
+]
+},
+{
+"kind": "tag",
+"html": "<div class=\"a b c\">",
+"ops": [
+[
+"next_tag"
+],
+[
+"set_attribute",
+"src",
+"b c.png"
+],
+[
+"get_attribute",
+"src"
+],
+[
+"get_attribute",
+"class"
+],
+[
+"get_attribute_names_with_prefix",
+""
+]
+]
+},
+{
+"kind": "tag",
+"html": "<div class=\"a b c\">",
+"ops": [
+[
+"next_tag"
+],
+[
+"set_attribute",
+"bad name",
+"x"
+],
+[
+"get_attribute",
+"bad name"
+],
+[
+"get_attribute",
+"class"
+],
+[
+"get_attribute_names_with_prefix",
+""
+]
+]
+},
+{
+"kind": "tag",
+"html": "<div class=\"a b c\">",
+"ops": [
+[
+"next_tag"
+],
+[
+"set_attribute",
+"a\"b",
+"x"
+],
+[
+"get_attribute",
+"a\"b"
+],
+[
+"get_attribute",
+"class"
+],
+[
+"get_attribute_names_with_prefix",
+""
+]
+]
+},
+{
+"kind": "tag",
+"html": "<div class=\"a b c\">",
+"ops": [
+[
+"next_tag"
+],
+[
+"set_attribute",
+"",
+"x"
+],
+[
+"get_attribute",
+""
+],
+[
+"get_attribute",
+"class"
+],
+[
+"get_attribute_names_with_prefix",
+""
+]
+]
+},
+{
+"kind": "tag",
+"html": "<div class=\"a b c\">",
+"ops": [
+[
+"next_tag"
+],
+[
+"set_attribute",
+"data-empty",
+""
+],
+[
+"get_attribute",
+"data-empty"
+],
+[
+"get_attribute",
+"class"
+],
+[
+"get_attribute_names_with_prefix",
+""
+]
+]
+},
+{
+"kind": "tag",
+"html": "<div class=\"a b c\">",
+"ops": [
+[
+"next_tag"
+],
+[
+"set_attribute",
+"title",
+"&amp; &copy;"
+],
+[
+"get_attribute",
+"title"
+],
+[
+"get_attribute",
+"class"
+],
+[
+"get_attribute_names_with_prefix",
+""
+]
+]
+},
+{
+"kind": "tag",
+"html": "<div class=\"a b c\">",
+"ops": [
+[
+"next_tag"
+],
+[
+"remove_attribute",
+"id"
+],
+[
+"get_attribute",
+"id"
+],
+[
+"get_attribute",
+"class"
+],
+[
+"get_attribute_names_with_prefix",
+""
+]
+]
+},
+{
+"kind": "tag",
+"html": "<div class=\"a b c\">",
+"ops": [
+[
+"next_tag"
+],
+[
+"remove_attribute",
+"class"
+],
+[
+"get_attribute",
+"class"
+],
+[
+"get_attribute",
+"class"
+],
+[
+"get_attribute_names_with_prefix",
+""
+]
+]
+},
+{
+"kind": "tag",
+"html": "<div class=\"a b c\">",
+"ops": [
+[
+"next_tag"
+],
+[
+"remove_attribute",
+"nope"
+],
+[
+"get_attribute",
+"nope"
+],
+[
+"get_attribute",
+"class"
+],
+[
+"get_attribute_names_with_prefix",
+""
+]
+]
+},
+{
+"kind": "tag",
+"html": "<div class=\"a b c\">",
+"ops": [
+[
+"next_tag"
+],
+[
+"remove_attribute",
+"CLASS"
+],
+[
+"get_attribute",
+"CLASS"
+],
+[
+"get_attribute",
+"class"
+],
+[
+"get_attribute_names_with_prefix",
+""
+]
+]
+},
+{
+"kind": "tag",
+"html": "<div class=\"a b c\">",
+"ops": [
+[
+"next_tag"
+],
+[
+"add_class",
+"new"
+],
+[
+"get_attribute",
+"new"
+],
+[
+"get_attribute",
+"class"
+],
+[
+"get_attribute_names_with_prefix",
+""
+]
+]
+},
+{
+"kind": "tag",
+"html": "<div class=\"a b c\">",
+"ops": [
+[
+"next_tag"
+],
+[
+"add_class",
+"a"
+],
+[
+"get_attribute",
+"a"
+],
+[
+"get_attribute",
+"class"
+],
+[
+"get_attribute_names_with_prefix",
+""
+]
+]
+},
+{
+"kind": "tag",
+"html": "<div class=\"a b c\">",
+"ops": [
+[
+"next_tag"
+],
+[
+"remove_class",
+"a"
+],
+[
+"get_attribute",
+"a"
+],
+[
+"get_attribute",
+"class"
+],
+[
+"get_attribute_names_with_prefix",
+""
+]
+]
+},
+{
+"kind": "tag",
+"html": "<div class=\"a b c\">",
+"ops": [
+[
+"next_tag"
+],
+[
+"remove_class",
+"b"
+],
+[
+"get_attribute",
+"b"
+],
+[
+"get_attribute",
+"class"
+],
+[
+"get_attribute_names_with_prefix",
+""
+]
+]
+},
+{
+"kind": "tag",
+"html": "<div class=\"a b c\">",
+"ops": [
+[
+"next_tag"
+],
+[
+"remove_class",
+"nope"
+],
+[
+"get_attribute",
+"nope"
+],
+[
+"get_attribute",
+"class"
+],
+[
+"get_attribute_names_with_prefix",
+""
+]
+]
+},
+{
+"kind": "tag",
+"html": "<img src=\"a.png\" alt=\"x\"/>",
+"ops": [
+[
+"next_tag"
+],
+[
+"set_attribute",
+"id",
+"new"
+],
+[
+"get_attribute",
+"id"
+],
+[
+"get_attribute",
+"class"
+],
+[
+"get_attribute_names_with_prefix",
+""
+]
+]
+},
+{
+"kind": "tag",
+"html": "<img src=\"a.png\" alt=\"x\"/>",
+"ops": [
+[
+"next_tag"
+],
+[
+"set_attribute",
+"ID",
+"UP"
+],
+[
+"get_attribute",
+"ID"
+],
+[
+"get_attribute",
+"class"
+],
+[
+"get_attribute_names_with_prefix",
+""
+]
+]
+},
+{
+"kind": "tag",
+"html": "<img src=\"a.png\" alt=\"x\"/>",
+"ops": [
+[
+"next_tag"
+],
+[
+"set_attribute",
+"data-x",
+"<\"&'>"
+],
+[
+"get_attribute",
+"data-x"
+],
+[
+"get_attribute",
+"class"
+],
+[
+"get_attribute_names_with_prefix",
+""
+]
+]
+},
+{
+"kind": "tag",
+"html": "<img src=\"a.png\" alt=\"x\"/>",
+"ops": [
+[
+"next_tag"
+],
+[
+"set_attribute",
+"disabled",
+true
+],
+[
+"get_attribute",
+"disabled"
+],
+[
+"get_attribute",
+"class"
+],
+[
+"get_attribute_names_with_prefix",
+""
+]
+]
+},
+{
+"kind": "tag",
+"html": "<img src=\"a.png\" alt=\"x\"/>",
+"ops": [
+[
+"next_tag"
+],
+[
+"set_attribute",
+"id",
+false
+],
+[
+"get_attribute",
+"id"
+],
+[
+"get_attribute",
+"class"
+],
+[
+"get_attribute_names_with_prefix",
+""
+]
+]
+},
+{
+"kind": "tag",
+"html": "<img src=\"a.png\" alt=\"x\"/>",
+"ops": [
+[
+"next_tag"
+],
+[
+"set_attribute",
+"class",
+"z"
+],
+[
+"get_attribute",
+"class"
+],
+[
+"get_attribute",
+"class"
+],
+[
+"get_attribute_names_with_prefix",
+""
+]
+]
+},
+{
+"kind": "tag",
+"html": "<img src=\"a.png\" alt=\"x\"/>",
+"ops": [
+[
+"next_tag"
+],
+[
+"set_attribute",
+"href",
+"javascript:alert(1)"
+],
+[
+"get_attribute",
+"href"
+],
+[
+"get_attribute",
+"class"
+],
+[
+"get_attribute_names_with_prefix",
+""
+]
+]
+},
+{
+"kind": "tag",
+"html": "<img src=\"a.png\" alt=\"x\"/>",
+"ops": [
+[
+"next_tag"
+],
+[
+"set_attribute",
+"href",
+"http://a.com/?x=1&y=2"
+],
+[
+"get_attribute",
+"href"
+],
+[
+"get_attribute",
+"class"
+],
+[
+"get_attribute_names_with_prefix",
+""
+]
+]
+},
+{
+"kind": "tag",
+"html": "<img src=\"a.png\" alt=\"x\"/>",
+"ops": [
+[
+"next_tag"
+],
+[
+"set_attribute",
+"src",
+"b c.png"
+],
+[
+"get_attribute",
+"src"
+],
+[
+"get_attribute",
+"class"
+],
+[
+"get_attribute_names_with_prefix",
+""
+]
+]
+},
+{
+"kind": "tag",
+"html": "<img src=\"a.png\" alt=\"x\"/>",
+"ops": [
+[
+"next_tag"
+],
+[
+"set_attribute",
+"bad name",
+"x"
+],
+[
+"get_attribute",
+"bad name"
+],
+[
+"get_attribute",
+"class"
+],
+[
+"get_attribute_names_with_prefix",
+""
+]
+]
+},
+{
+"kind": "tag",
+"html": "<img src=\"a.png\" alt=\"x\"/>",
+"ops": [
+[
+"next_tag"
+],
+[
+"set_attribute",
+"a\"b",
+"x"
+],
+[
+"get_attribute",
+"a\"b"
+],
+[
+"get_attribute",
+"class"
+],
+[
+"get_attribute_names_with_prefix",
+""
+]
+]
+},
+{
+"kind": "tag",
+"html": "<img src=\"a.png\" alt=\"x\"/>",
+"ops": [
+[
+"next_tag"
+],
+[
+"set_attribute",
+"",
+"x"
+],
+[
+"get_attribute",
+""
+],
+[
+"get_attribute",
+"class"
+],
+[
+"get_attribute_names_with_prefix",
+""
+]
+]
+},
+{
+"kind": "tag",
+"html": "<img src=\"a.png\" alt=\"x\"/>",
+"ops": [
+[
+"next_tag"
+],
+[
+"set_attribute",
+"data-empty",
+""
+],
+[
+"get_attribute",
+"data-empty"
+],
+[
+"get_attribute",
+"class"
+],
+[
+"get_attribute_names_with_prefix",
+""
+]
+]
+},
+{
+"kind": "tag",
+"html": "<img src=\"a.png\" alt=\"x\"/>",
+"ops": [
+[
+"next_tag"
+],
+[
+"set_attribute",
+"title",
+"&amp; &copy;"
+],
+[
+"get_attribute",
+"title"
+],
+[
+"get_attribute",
+"class"
+],
+[
+"get_attribute_names_with_prefix",
+""
+]
+]
+},
+{
+"kind": "tag",
+"html": "<img src=\"a.png\" alt=\"x\"/>",
+"ops": [
+[
+"next_tag"
+],
+[
+"remove_attribute",
+"id"
+],
+[
+"get_attribute",
+"id"
+],
+[
+"get_attribute",
+"class"
+],
+[
+"get_attribute_names_with_prefix",
+""
+]
+]
+},
+{
+"kind": "tag",
+"html": "<img src=\"a.png\" alt=\"x\"/>",
+"ops": [
+[
+"next_tag"
+],
+[
+"remove_attribute",
+"class"
+],
+[
+"get_attribute",
+"class"
+],
+[
+"get_attribute",
+"class"
+],
+[
+"get_attribute_names_with_prefix",
+""
+]
+]
+},
+{
+"kind": "tag",
+"html": "<img src=\"a.png\" alt=\"x\"/>",
+"ops": [
+[
+"next_tag"
+],
+[
+"remove_attribute",
+"nope"
+],
+[
+"get_attribute",
+"nope"
+],
+[
+"get_attribute",
+"class"
+],
+[
+"get_attribute_names_with_prefix",
+""
+]
+]
+},
+{
+"kind": "tag",
+"html": "<img src=\"a.png\" alt=\"x\"/>",
+"ops": [
+[
+"next_tag"
+],
+[
+"remove_attribute",
+"CLASS"
+],
+[
+"get_attribute",
+"CLASS"
+],
+[
+"get_attribute",
+"class"
+],
+[
+"get_attribute_names_with_prefix",
+""
+]
+]
+},
+{
+"kind": "tag",
+"html": "<img src=\"a.png\" alt=\"x\"/>",
+"ops": [
+[
+"next_tag"
+],
+[
+"add_class",
+"new"
+],
+[
+"get_attribute",
+"new"
+],
+[
+"get_attribute",
+"class"
+],
+[
+"get_attribute_names_with_prefix",
+""
+]
+]
+},
+{
+"kind": "tag",
+"html": "<img src=\"a.png\" alt=\"x\"/>",
+"ops": [
+[
+"next_tag"
+],
+[
+"add_class",
+"a"
+],
+[
+"get_attribute",
+"a"
+],
+[
+"get_attribute",
+"class"
+],
+[
+"get_attribute_names_with_prefix",
+""
+]
+]
+},
+{
+"kind": "tag",
+"html": "<img src=\"a.png\" alt=\"x\"/>",
+"ops": [
+[
+"next_tag"
+],
+[
+"remove_class",
+"a"
+],
+[
+"get_attribute",
+"a"
+],
+[
+"get_attribute",
+"class"
+],
+[
+"get_attribute_names_with_prefix",
+""
+]
+]
+},
+{
+"kind": "tag",
+"html": "<img src=\"a.png\" alt=\"x\"/>",
+"ops": [
+[
+"next_tag"
+],
+[
+"remove_class",
+"b"
+],
+[
+"get_attribute",
+"b"
+],
+[
+"get_attribute",
+"class"
+],
+[
+"get_attribute_names_with_prefix",
+""
+]
+]
+},
+{
+"kind": "tag",
+"html": "<img src=\"a.png\" alt=\"x\"/>",
+"ops": [
+[
+"next_tag"
+],
+[
+"remove_class",
+"nope"
+],
+[
+"get_attribute",
+"nope"
+],
+[
+"get_attribute",
+"class"
+],
+[
+"get_attribute_names_with_prefix",
+""
+]
+]
+},
+{
+"kind": "tag",
+"html": "<div a b c>",
+"ops": [
+[
+"next_tag"
+],
+[
+"set_attribute",
+"id",
+"new"
+],
+[
+"get_attribute",
+"id"
+],
+[
+"get_attribute",
+"class"
+],
+[
+"get_attribute_names_with_prefix",
+""
+]
+]
+},
+{
+"kind": "tag",
+"html": "<div a b c>",
+"ops": [
+[
+"next_tag"
+],
+[
+"set_attribute",
+"ID",
+"UP"
+],
+[
+"get_attribute",
+"ID"
+],
+[
+"get_attribute",
+"class"
+],
+[
+"get_attribute_names_with_prefix",
+""
+]
+]
+},
+{
+"kind": "tag",
+"html": "<div a b c>",
+"ops": [
+[
+"next_tag"
+],
+[
+"set_attribute",
+"data-x",
+"<\"&'>"
+],
+[
+"get_attribute",
+"data-x"
+],
+[
+"get_attribute",
+"class"
+],
+[
+"get_attribute_names_with_prefix",
+""
+]
+]
+},
+{
+"kind": "tag",
+"html": "<div a b c>",
+"ops": [
+[
+"next_tag"
+],
+[
+"set_attribute",
+"disabled",
+true
+],
+[
+"get_attribute",
+"disabled"
+],
+[
+"get_attribute",
+"class"
+],
+[
+"get_attribute_names_with_prefix",
+""
+]
+]
+},
+{
+"kind": "tag",
+"html": "<div a b c>",
+"ops": [
+[
+"next_tag"
+],
+[
+"set_attribute",
+"id",
+false
+],
+[
+"get_attribute",
+"id"
+],
+[
+"get_attribute",
+"class"
+],
+[
+"get_attribute_names_with_prefix",
+""
+]
+]
+},
+{
+"kind": "tag",
+"html": "<div a b c>",
+"ops": [
+[
+"next_tag"
+],
+[
+"set_attribute",
+"class",
+"z"
+],
+[
+"get_attribute",
+"class"
+],
+[
+"get_attribute",
+"class"
+],
+[
+"get_attribute_names_with_prefix",
+""
+]
+]
+},
+{
+"kind": "tag",
+"html": "<div a b c>",
+"ops": [
+[
+"next_tag"
+],
+[
+"set_attribute",
+"href",
+"javascript:alert(1)"
+],
+[
+"get_attribute",
+"href"
+],
+[
+"get_attribute",
+"class"
+],
+[
+"get_attribute_names_with_prefix",
+""
+]
+]
+},
+{
+"kind": "tag",
+"html": "<div a b c>",
+"ops": [
+[
+"next_tag"
+],
+[
+"set_attribute",
+"href",
+"http://a.com/?x=1&y=2"
+],
+[
+"get_attribute",
+"href"
+],
+[
+"get_attribute",
+"class"
+],
+[
+"get_attribute_names_with_prefix",
+""
+]
+]
+},
+{
+"kind": "tag",
+"html": "<div a b c>",
+"ops": [
+[
+"next_tag"
+],
+[
+"set_attribute",
+"src",
+"b c.png"
+],
+[
+"get_attribute",
+"src"
+],
+[
+"get_attribute",
+"class"
+],
+[
+"get_attribute_names_with_prefix",
+""
+]
+]
+},
+{
+"kind": "tag",
+"html": "<div a b c>",
+"ops": [
+[
+"next_tag"
+],
+[
+"set_attribute",
+"bad name",
+"x"
+],
+[
+"get_attribute",
+"bad name"
+],
+[
+"get_attribute",
+"class"
+],
+[
+"get_attribute_names_with_prefix",
+""
+]
+]
+},
+{
+"kind": "tag",
+"html": "<div a b c>",
+"ops": [
+[
+"next_tag"
+],
+[
+"set_attribute",
+"a\"b",
+"x"
+],
+[
+"get_attribute",
+"a\"b"
+],
+[
+"get_attribute",
+"class"
+],
+[
+"get_attribute_names_with_prefix",
+""
+]
+]
+},
+{
+"kind": "tag",
+"html": "<div a b c>",
+"ops": [
+[
+"next_tag"
+],
+[
+"set_attribute",
+"",
+"x"
+],
+[
+"get_attribute",
+""
+],
+[
+"get_attribute",
+"class"
+],
+[
+"get_attribute_names_with_prefix",
+""
+]
+]
+},
+{
+"kind": "tag",
+"html": "<div a b c>",
+"ops": [
+[
+"next_tag"
+],
+[
+"set_attribute",
+"data-empty",
+""
+],
+[
+"get_attribute",
+"data-empty"
+],
+[
+"get_attribute",
+"class"
+],
+[
+"get_attribute_names_with_prefix",
+""
+]
+]
+},
+{
+"kind": "tag",
+"html": "<div a b c>",
+"ops": [
+[
+"next_tag"
+],
+[
+"set_attribute",
+"title",
+"&amp; &copy;"
+],
+[
+"get_attribute",
+"title"
+],
+[
+"get_attribute",
+"class"
+],
+[
+"get_attribute_names_with_prefix",
+""
+]
+]
+},
+{
+"kind": "tag",
+"html": "<div a b c>",
+"ops": [
+[
+"next_tag"
+],
+[
+"remove_attribute",
+"id"
+],
+[
+"get_attribute",
+"id"
+],
+[
+"get_attribute",
+"class"
+],
+[
+"get_attribute_names_with_prefix",
+""
+]
+]
+},
+{
+"kind": "tag",
+"html": "<div a b c>",
+"ops": [
+[
+"next_tag"
+],
+[
+"remove_attribute",
+"class"
+],
+[
+"get_attribute",
+"class"
+],
+[
+"get_attribute",
+"class"
+],
+[
+"get_attribute_names_with_prefix",
+""
+]
+]
+},
+{
+"kind": "tag",
+"html": "<div a b c>",
+"ops": [
+[
+"next_tag"
+],
+[
+"remove_attribute",
+"nope"
+],
+[
+"get_attribute",
+"nope"
+],
+[
+"get_attribute",
+"class"
+],
+[
+"get_attribute_names_with_prefix",
+""
+]
+]
+},
+{
+"kind": "tag",
+"html": "<div a b c>",
+"ops": [
+[
+"next_tag"
+],
+[
+"remove_attribute",
+"CLASS"
+],
+[
+"get_attribute",
+"CLASS"
+],
+[
+"get_attribute",
+"class"
+],
+[
+"get_attribute_names_with_prefix",
+""
+]
+]
+},
+{
+"kind": "tag",
+"html": "<div a b c>",
+"ops": [
+[
+"next_tag"
+],
+[
+"add_class",
+"new"
+],
+[
+"get_attribute",
+"new"
+],
+[
+"get_attribute",
+"class"
+],
+[
+"get_attribute_names_with_prefix",
+""
+]
+]
+},
+{
+"kind": "tag",
+"html": "<div a b c>",
+"ops": [
+[
+"next_tag"
+],
+[
+"add_class",
+"a"
+],
+[
+"get_attribute",
+"a"
+],
+[
+"get_attribute",
+"class"
+],
+[
+"get_attribute_names_with_prefix",
+""
+]
+]
+},
+{
+"kind": "tag",
+"html": "<div a b c>",
+"ops": [
+[
+"next_tag"
+],
+[
+"remove_class",
+"a"
+],
+[
+"get_attribute",
+"a"
+],
+[
+"get_attribute",
+"class"
+],
+[
+"get_attribute_names_with_prefix",
+""
+]
+]
+},
+{
+"kind": "tag",
+"html": "<div a b c>",
+"ops": [
+[
+"next_tag"
+],
+[
+"remove_class",
+"b"
+],
+[
+"get_attribute",
+"b"
+],
+[
+"get_attribute",
+"class"
+],
+[
+"get_attribute_names_with_prefix",
+""
+]
+]
+},
+{
+"kind": "tag",
+"html": "<div a b c>",
+"ops": [
+[
+"next_tag"
+],
+[
+"remove_class",
+"nope"
+],
+[
+"get_attribute",
+"nope"
+],
+[
+"get_attribute",
+"class"
+],
+[
+"get_attribute_names_with_prefix",
+""
+]
+]
+},
+{
+"kind": "tag",
+"html": "<div    >",
+"ops": [
+[
+"next_tag"
+],
+[
+"set_attribute",
+"id",
+"new"
+],
+[
+"get_attribute",
+"id"
+],
+[
+"get_attribute",
+"class"
+],
+[
+"get_attribute_names_with_prefix",
+""
+]
+]
+},
+{
+"kind": "tag",
+"html": "<div    >",
+"ops": [
+[
+"next_tag"
+],
+[
+"set_attribute",
+"ID",
+"UP"
+],
+[
+"get_attribute",
+"ID"
+],
+[
+"get_attribute",
+"class"
+],
+[
+"get_attribute_names_with_prefix",
+""
+]
+]
+},
+{
+"kind": "tag",
+"html": "<div    >",
+"ops": [
+[
+"next_tag"
+],
+[
+"set_attribute",
+"data-x",
+"<\"&'>"
+],
+[
+"get_attribute",
+"data-x"
+],
+[
+"get_attribute",
+"class"
+],
+[
+"get_attribute_names_with_prefix",
+""
+]
+]
+},
+{
+"kind": "tag",
+"html": "<div    >",
+"ops": [
+[
+"next_tag"
+],
+[
+"set_attribute",
+"disabled",
+true
+],
+[
+"get_attribute",
+"disabled"
+],
+[
+"get_attribute",
+"class"
+],
+[
+"get_attribute_names_with_prefix",
+""
+]
+]
+},
+{
+"kind": "tag",
+"html": "<div    >",
+"ops": [
+[
+"next_tag"
+],
+[
+"set_attribute",
+"id",
+false
+],
+[
+"get_attribute",
+"id"
+],
+[
+"get_attribute",
+"class"
+],
+[
+"get_attribute_names_with_prefix",
+""
+]
+]
+},
+{
+"kind": "tag",
+"html": "<div    >",
+"ops": [
+[
+"next_tag"
+],
+[
+"set_attribute",
+"class",
+"z"
+],
+[
+"get_attribute",
+"class"
+],
+[
+"get_attribute",
+"class"
+],
+[
+"get_attribute_names_with_prefix",
+""
+]
+]
+},
+{
+"kind": "tag",
+"html": "<div    >",
+"ops": [
+[
+"next_tag"
+],
+[
+"set_attribute",
+"href",
+"javascript:alert(1)"
+],
+[
+"get_attribute",
+"href"
+],
+[
+"get_attribute",
+"class"
+],
+[
+"get_attribute_names_with_prefix",
+""
+]
+]
+},
+{
+"kind": "tag",
+"html": "<div    >",
+"ops": [
+[
+"next_tag"
+],
+[
+"set_attribute",
+"href",
+"http://a.com/?x=1&y=2"
+],
+[
+"get_attribute",
+"href"
+],
+[
+"get_attribute",
+"class"
+],
+[
+"get_attribute_names_with_prefix",
+""
+]
+]
+},
+{
+"kind": "tag",
+"html": "<div    >",
+"ops": [
+[
+"next_tag"
+],
+[
+"set_attribute",
+"src",
+"b c.png"
+],
+[
+"get_attribute",
+"src"
+],
+[
+"get_attribute",
+"class"
+],
+[
+"get_attribute_names_with_prefix",
+""
+]
+]
+},
+{
+"kind": "tag",
+"html": "<div    >",
+"ops": [
+[
+"next_tag"
+],
+[
+"set_attribute",
+"bad name",
+"x"
+],
+[
+"get_attribute",
+"bad name"
+],
+[
+"get_attribute",
+"class"
+],
+[
+"get_attribute_names_with_prefix",
+""
+]
+]
+},
+{
+"kind": "tag",
+"html": "<div    >",
+"ops": [
+[
+"next_tag"
+],
+[
+"set_attribute",
+"a\"b",
+"x"
+],
+[
+"get_attribute",
+"a\"b"
+],
+[
+"get_attribute",
+"class"
+],
+[
+"get_attribute_names_with_prefix",
+""
+]
+]
+},
+{
+"kind": "tag",
+"html": "<div    >",
+"ops": [
+[
+"next_tag"
+],
+[
+"set_attribute",
+"",
+"x"
+],
+[
+"get_attribute",
+""
+],
+[
+"get_attribute",
+"class"
+],
+[
+"get_attribute_names_with_prefix",
+""
+]
+]
+},
+{
+"kind": "tag",
+"html": "<div    >",
+"ops": [
+[
+"next_tag"
+],
+[
+"set_attribute",
+"data-empty",
+""
+],
+[
+"get_attribute",
+"data-empty"
+],
+[
+"get_attribute",
+"class"
+],
+[
+"get_attribute_names_with_prefix",
+""
+]
+]
+},
+{
+"kind": "tag",
+"html": "<div    >",
+"ops": [
+[
+"next_tag"
+],
+[
+"set_attribute",
+"title",
+"&amp; &copy;"
+],
+[
+"get_attribute",
+"title"
+],
+[
+"get_attribute",
+"class"
+],
+[
+"get_attribute_names_with_prefix",
+""
+]
+]
+},
+{
+"kind": "tag",
+"html": "<div    >",
+"ops": [
+[
+"next_tag"
+],
+[
+"remove_attribute",
+"id"
+],
+[
+"get_attribute",
+"id"
+],
+[
+"get_attribute",
+"class"
+],
+[
+"get_attribute_names_with_prefix",
+""
+]
+]
+},
+{
+"kind": "tag",
+"html": "<div    >",
+"ops": [
+[
+"next_tag"
+],
+[
+"remove_attribute",
+"class"
+],
+[
+"get_attribute",
+"class"
+],
+[
+"get_attribute",
+"class"
+],
+[
+"get_attribute_names_with_prefix",
+""
+]
+]
+},
+{
+"kind": "tag",
+"html": "<div    >",
+"ops": [
+[
+"next_tag"
+],
+[
+"remove_attribute",
+"nope"
+],
+[
+"get_attribute",
+"nope"
+],
+[
+"get_attribute",
+"class"
+],
+[
+"get_attribute_names_with_prefix",
+""
+]
+]
+},
+{
+"kind": "tag",
+"html": "<div    >",
+"ops": [
+[
+"next_tag"
+],
+[
+"remove_attribute",
+"CLASS"
+],
+[
+"get_attribute",
+"CLASS"
+],
+[
+"get_attribute",
+"class"
+],
+[
+"get_attribute_names_with_prefix",
+""
+]
+]
+},
+{
+"kind": "tag",
+"html": "<div    >",
+"ops": [
+[
+"next_tag"
+],
+[
+"add_class",
+"new"
+],
+[
+"get_attribute",
+"new"
+],
+[
+"get_attribute",
+"class"
+],
+[
+"get_attribute_names_with_prefix",
+""
+]
+]
+},
+{
+"kind": "tag",
+"html": "<div    >",
+"ops": [
+[
+"next_tag"
+],
+[
+"add_class",
+"a"
+],
+[
+"get_attribute",
+"a"
+],
+[
+"get_attribute",
+"class"
+],
+[
+"get_attribute_names_with_prefix",
+""
+]
+]
+},
+{
+"kind": "tag",
+"html": "<div    >",
+"ops": [
+[
+"next_tag"
+],
+[
+"remove_class",
+"a"
+],
+[
+"get_attribute",
+"a"
+],
+[
+"get_attribute",
+"class"
+],
+[
+"get_attribute_names_with_prefix",
+""
+]
+]
+},
+{
+"kind": "tag",
+"html": "<div    >",
+"ops": [
+[
+"next_tag"
+],
+[
+"remove_class",
+"b"
+],
+[
+"get_attribute",
+"b"
+],
+[
+"get_attribute",
+"class"
+],
+[
+"get_attribute_names_with_prefix",
+""
+]
+]
+},
+{
+"kind": "tag",
+"html": "<div    >",
+"ops": [
+[
+"next_tag"
+],
+[
+"remove_class",
+"nope"
+],
+[
+"get_attribute",
+"nope"
+],
+[
+"get_attribute",
+"class"
+],
+[
+"get_attribute_names_with_prefix",
+""
+]
+]
+},
+{
+"kind": "tag",
+"html": "<div/>",
+"ops": [
+[
+"next_tag"
+],
+[
+"set_attribute",
+"id",
+"new"
+],
+[
+"get_attribute",
+"id"
+],
+[
+"get_attribute",
+"class"
+],
+[
+"get_attribute_names_with_prefix",
+""
+]
+]
+},
+{
+"kind": "tag",
+"html": "<div/>",
+"ops": [
+[
+"next_tag"
+],
+[
+"set_attribute",
+"ID",
+"UP"
+],
+[
+"get_attribute",
+"ID"
+],
+[
+"get_attribute",
+"class"
+],
+[
+"get_attribute_names_with_prefix",
+""
+]
+]
+},
+{
+"kind": "tag",
+"html": "<div/>",
+"ops": [
+[
+"next_tag"
+],
+[
+"set_attribute",
+"data-x",
+"<\"&'>"
+],
+[
+"get_attribute",
+"data-x"
+],
+[
+"get_attribute",
+"class"
+],
+[
+"get_attribute_names_with_prefix",
+""
+]
+]
+},
+{
+"kind": "tag",
+"html": "<div/>",
+"ops": [
+[
+"next_tag"
+],
+[
+"set_attribute",
+"disabled",
+true
+],
+[
+"get_attribute",
+"disabled"
+],
+[
+"get_attribute",
+"class"
+],
+[
+"get_attribute_names_with_prefix",
+""
+]
+]
+},
+{
+"kind": "tag",
+"html": "<div/>",
+"ops": [
+[
+"next_tag"
+],
+[
+"set_attribute",
+"id",
+false
+],
+[
+"get_attribute",
+"id"
+],
+[
+"get_attribute",
+"class"
+],
+[
+"get_attribute_names_with_prefix",
+""
+]
+]
+},
+{
+"kind": "tag",
+"html": "<div/>",
+"ops": [
+[
+"next_tag"
+],
+[
+"set_attribute",
+"class",
+"z"
+],
+[
+"get_attribute",
+"class"
+],
+[
+"get_attribute",
+"class"
+],
+[
+"get_attribute_names_with_prefix",
+""
+]
+]
+},
+{
+"kind": "tag",
+"html": "<div/>",
+"ops": [
+[
+"next_tag"
+],
+[
+"set_attribute",
+"href",
+"javascript:alert(1)"
+],
+[
+"get_attribute",
+"href"
+],
+[
+"get_attribute",
+"class"
+],
+[
+"get_attribute_names_with_prefix",
+""
+]
+]
+},
+{
+"kind": "tag",
+"html": "<div/>",
+"ops": [
+[
+"next_tag"
+],
+[
+"set_attribute",
+"href",
+"http://a.com/?x=1&y=2"
+],
+[
+"get_attribute",
+"href"
+],
+[
+"get_attribute",
+"class"
+],
+[
+"get_attribute_names_with_prefix",
+""
+]
+]
+},
+{
+"kind": "tag",
+"html": "<div/>",
+"ops": [
+[
+"next_tag"
+],
+[
+"set_attribute",
+"src",
+"b c.png"
+],
+[
+"get_attribute",
+"src"
+],
+[
+"get_attribute",
+"class"
+],
+[
+"get_attribute_names_with_prefix",
+""
+]
+]
+},
+{
+"kind": "tag",
+"html": "<div/>",
+"ops": [
+[
+"next_tag"
+],
+[
+"set_attribute",
+"bad name",
+"x"
+],
+[
+"get_attribute",
+"bad name"
+],
+[
+"get_attribute",
+"class"
+],
+[
+"get_attribute_names_with_prefix",
+""
+]
+]
+},
+{
+"kind": "tag",
+"html": "<div/>",
+"ops": [
+[
+"next_tag"
+],
+[
+"set_attribute",
+"a\"b",
+"x"
+],
+[
+"get_attribute",
+"a\"b"
+],
+[
+"get_attribute",
+"class"
+],
+[
+"get_attribute_names_with_prefix",
+""
+]
+]
+},
+{
+"kind": "tag",
+"html": "<div/>",
+"ops": [
+[
+"next_tag"
+],
+[
+"set_attribute",
+"",
+"x"
+],
+[
+"get_attribute",
+""
+],
+[
+"get_attribute",
+"class"
+],
+[
+"get_attribute_names_with_prefix",
+""
+]
+]
+},
+{
+"kind": "tag",
+"html": "<div/>",
+"ops": [
+[
+"next_tag"
+],
+[
+"set_attribute",
+"data-empty",
+""
+],
+[
+"get_attribute",
+"data-empty"
+],
+[
+"get_attribute",
+"class"
+],
+[
+"get_attribute_names_with_prefix",
+""
+]
+]
+},
+{
+"kind": "tag",
+"html": "<div/>",
+"ops": [
+[
+"next_tag"
+],
+[
+"set_attribute",
+"title",
+"&amp; &copy;"
+],
+[
+"get_attribute",
+"title"
+],
+[
+"get_attribute",
+"class"
+],
+[
+"get_attribute_names_with_prefix",
+""
+]
+]
+},
+{
+"kind": "tag",
+"html": "<div/>",
+"ops": [
+[
+"next_tag"
+],
+[
+"remove_attribute",
+"id"
+],
+[
+"get_attribute",
+"id"
+],
+[
+"get_attribute",
+"class"
+],
+[
+"get_attribute_names_with_prefix",
+""
+]
+]
+},
+{
+"kind": "tag",
+"html": "<div/>",
+"ops": [
+[
+"next_tag"
+],
+[
+"remove_attribute",
+"class"
+],
+[
+"get_attribute",
+"class"
+],
+[
+"get_attribute",
+"class"
+],
+[
+"get_attribute_names_with_prefix",
+""
+]
+]
+},
+{
+"kind": "tag",
+"html": "<div/>",
+"ops": [
+[
+"next_tag"
+],
+[
+"remove_attribute",
+"nope"
+],
+[
+"get_attribute",
+"nope"
+],
+[
+"get_attribute",
+"class"
+],
+[
+"get_attribute_names_with_prefix",
+""
+]
+]
+},
+{
+"kind": "tag",
+"html": "<div/>",
+"ops": [
+[
+"next_tag"
+],
+[
+"remove_attribute",
+"CLASS"
+],
+[
+"get_attribute",
+"CLASS"
+],
+[
+"get_attribute",
+"class"
+],
+[
+"get_attribute_names_with_prefix",
+""
+]
+]
+},
+{
+"kind": "tag",
+"html": "<div/>",
+"ops": [
+[
+"next_tag"
+],
+[
+"add_class",
+"new"
+],
+[
+"get_attribute",
+"new"
+],
+[
+"get_attribute",
+"class"
+],
+[
+"get_attribute_names_with_prefix",
+""
+]
+]
+},
+{
+"kind": "tag",
+"html": "<div/>",
+"ops": [
+[
+"next_tag"
+],
+[
+"add_class",
+"a"
+],
+[
+"get_attribute",
+"a"
+],
+[
+"get_attribute",
+"class"
+],
+[
+"get_attribute_names_with_prefix",
+""
+]
+]
+},
+{
+"kind": "tag",
+"html": "<div/>",
+"ops": [
+[
+"next_tag"
+],
+[
+"remove_class",
+"a"
+],
+[
+"get_attribute",
+"a"
+],
+[
+"get_attribute",
+"class"
+],
+[
+"get_attribute_names_with_prefix",
+""
+]
+]
+},
+{
+"kind": "tag",
+"html": "<div/>",
+"ops": [
+[
+"next_tag"
+],
+[
+"remove_class",
+"b"
+],
+[
+"get_attribute",
+"b"
+],
+[
+"get_attribute",
+"class"
+],
+[
+"get_attribute_names_with_prefix",
+""
+]
+]
+},
+{
+"kind": "tag",
+"html": "<div/>",
+"ops": [
+[
+"next_tag"
+],
+[
+"remove_class",
+"nope"
+],
+[
+"get_attribute",
+"nope"
+],
+[
+"get_attribute",
+"class"
+],
+[
+"get_attribute_names_with_prefix",
+""
+]
+]
+},
+{
+"kind": "tag",
+"html": "<div class=\"a\" class=\"b\" CLASS=\"c\">",
+"ops": [
+[
+"next_tag"
+],
+[
+"set_attribute",
+"id",
+"new"
+],
+[
+"get_attribute",
+"id"
+],
+[
+"get_attribute",
+"class"
+],
+[
+"get_attribute_names_with_prefix",
+""
+]
+]
+},
+{
+"kind": "tag",
+"html": "<div class=\"a\" class=\"b\" CLASS=\"c\">",
+"ops": [
+[
+"next_tag"
+],
+[
+"set_attribute",
+"ID",
+"UP"
+],
+[
+"get_attribute",
+"ID"
+],
+[
+"get_attribute",
+"class"
+],
+[
+"get_attribute_names_with_prefix",
+""
+]
+]
+},
+{
+"kind": "tag",
+"html": "<div class=\"a\" class=\"b\" CLASS=\"c\">",
+"ops": [
+[
+"next_tag"
+],
+[
+"set_attribute",
+"data-x",
+"<\"&'>"
+],
+[
+"get_attribute",
+"data-x"
+],
+[
+"get_attribute",
+"class"
+],
+[
+"get_attribute_names_with_prefix",
+""
+]
+]
+},
+{
+"kind": "tag",
+"html": "<div class=\"a\" class=\"b\" CLASS=\"c\">",
+"ops": [
+[
+"next_tag"
+],
+[
+"set_attribute",
+"disabled",
+true
+],
+[
+"get_attribute",
+"disabled"
+],
+[
+"get_attribute",
+"class"
+],
+[
+"get_attribute_names_with_prefix",
+""
+]
+]
+},
+{
+"kind": "tag",
+"html": "<div class=\"a\" class=\"b\" CLASS=\"c\">",
+"ops": [
+[
+"next_tag"
+],
+[
+"set_attribute",
+"id",
+false
+],
+[
+"get_attribute",
+"id"
+],
+[
+"get_attribute",
+"class"
+],
+[
+"get_attribute_names_with_prefix",
+""
+]
+]
+},
+{
+"kind": "tag",
+"html": "<div class=\"a\" class=\"b\" CLASS=\"c\">",
+"ops": [
+[
+"next_tag"
+],
+[
+"set_attribute",
+"class",
+"z"
+],
+[
+"get_attribute",
+"class"
+],
+[
+"get_attribute",
+"class"
+],
+[
+"get_attribute_names_with_prefix",
+""
+]
+]
+},
+{
+"kind": "tag",
+"html": "<div class=\"a\" class=\"b\" CLASS=\"c\">",
+"ops": [
+[
+"next_tag"
+],
+[
+"set_attribute",
+"href",
+"javascript:alert(1)"
+],
+[
+"get_attribute",
+"href"
+],
+[
+"get_attribute",
+"class"
+],
+[
+"get_attribute_names_with_prefix",
+""
+]
+]
+},
+{
+"kind": "tag",
+"html": "<div class=\"a\" class=\"b\" CLASS=\"c\">",
+"ops": [
+[
+"next_tag"
+],
+[
+"set_attribute",
+"href",
+"http://a.com/?x=1&y=2"
+],
+[
+"get_attribute",
+"href"
+],
+[
+"get_attribute",
+"class"
+],
+[
+"get_attribute_names_with_prefix",
+""
+]
+]
+},
+{
+"kind": "tag",
+"html": "<div class=\"a\" class=\"b\" CLASS=\"c\">",
+"ops": [
+[
+"next_tag"
+],
+[
+"set_attribute",
+"src",
+"b c.png"
+],
+[
+"get_attribute",
+"src"
+],
+[
+"get_attribute",
+"class"
+],
+[
+"get_attribute_names_with_prefix",
+""
+]
+]
+},
+{
+"kind": "tag",
+"html": "<div class=\"a\" class=\"b\" CLASS=\"c\">",
+"ops": [
+[
+"next_tag"
+],
+[
+"set_attribute",
+"bad name",
+"x"
+],
+[
+"get_attribute",
+"bad name"
+],
+[
+"get_attribute",
+"class"
+],
+[
+"get_attribute_names_with_prefix",
+""
+]
+]
+},
+{
+"kind": "tag",
+"html": "<div class=\"a\" class=\"b\" CLASS=\"c\">",
+"ops": [
+[
+"next_tag"
+],
+[
+"set_attribute",
+"a\"b",
+"x"
+],
+[
+"get_attribute",
+"a\"b"
+],
+[
+"get_attribute",
+"class"
+],
+[
+"get_attribute_names_with_prefix",
+""
+]
+]
+},
+{
+"kind": "tag",
+"html": "<div class=\"a\" class=\"b\" CLASS=\"c\">",
+"ops": [
+[
+"next_tag"
+],
+[
+"set_attribute",
+"",
+"x"
+],
+[
+"get_attribute",
+""
+],
+[
+"get_attribute",
+"class"
+],
+[
+"get_attribute_names_with_prefix",
+""
+]
+]
+},
+{
+"kind": "tag",
+"html": "<div class=\"a\" class=\"b\" CLASS=\"c\">",
+"ops": [
+[
+"next_tag"
+],
+[
+"set_attribute",
+"data-empty",
+""
+],
+[
+"get_attribute",
+"data-empty"
+],
+[
+"get_attribute",
+"class"
+],
+[
+"get_attribute_names_with_prefix",
+""
+]
+]
+},
+{
+"kind": "tag",
+"html": "<div class=\"a\" class=\"b\" CLASS=\"c\">",
+"ops": [
+[
+"next_tag"
+],
+[
+"set_attribute",
+"title",
+"&amp; &copy;"
+],
+[
+"get_attribute",
+"title"
+],
+[
+"get_attribute",
+"class"
+],
+[
+"get_attribute_names_with_prefix",
+""
+]
+]
+},
+{
+"kind": "tag",
+"html": "<div class=\"a\" class=\"b\" CLASS=\"c\">",
+"ops": [
+[
+"next_tag"
+],
+[
+"remove_attribute",
+"id"
+],
+[
+"get_attribute",
+"id"
+],
+[
+"get_attribute",
+"class"
+],
+[
+"get_attribute_names_with_prefix",
+""
+]
+]
+},
+{
+"kind": "tag",
+"html": "<div class=\"a\" class=\"b\" CLASS=\"c\">",
+"ops": [
+[
+"next_tag"
+],
+[
+"remove_attribute",
+"class"
+],
+[
+"get_attribute",
+"class"
+],
+[
+"get_attribute",
+"class"
+],
+[
+"get_attribute_names_with_prefix",
+""
+]
+]
+},
+{
+"kind": "tag",
+"html": "<div class=\"a\" class=\"b\" CLASS=\"c\">",
+"ops": [
+[
+"next_tag"
+],
+[
+"remove_attribute",
+"nope"
+],
+[
+"get_attribute",
+"nope"
+],
+[
+"get_attribute",
+"class"
+],
+[
+"get_attribute_names_with_prefix",
+""
+]
+]
+},
+{
+"kind": "tag",
+"html": "<div class=\"a\" class=\"b\" CLASS=\"c\">",
+"ops": [
+[
+"next_tag"
+],
+[
+"remove_attribute",
+"CLASS"
+],
+[
+"get_attribute",
+"CLASS"
+],
+[
+"get_attribute",
+"class"
+],
+[
+"get_attribute_names_with_prefix",
+""
+]
+]
+},
+{
+"kind": "tag",
+"html": "<div class=\"a\" class=\"b\" CLASS=\"c\">",
+"ops": [
+[
+"next_tag"
+],
+[
+"add_class",
+"new"
+],
+[
+"get_attribute",
+"new"
+],
+[
+"get_attribute",
+"class"
+],
+[
+"get_attribute_names_with_prefix",
+""
+]
+]
+},
+{
+"kind": "tag",
+"html": "<div class=\"a\" class=\"b\" CLASS=\"c\">",
+"ops": [
+[
+"next_tag"
+],
+[
+"add_class",
+"a"
+],
+[
+"get_attribute",
+"a"
+],
+[
+"get_attribute",
+"class"
+],
+[
+"get_attribute_names_with_prefix",
+""
+]
+]
+},
+{
+"kind": "tag",
+"html": "<div class=\"a\" class=\"b\" CLASS=\"c\">",
+"ops": [
+[
+"next_tag"
+],
+[
+"remove_class",
+"a"
+],
+[
+"get_attribute",
+"a"
+],
+[
+"get_attribute",
+"class"
+],
+[
+"get_attribute_names_with_prefix",
+""
+]
+]
+},
+{
+"kind": "tag",
+"html": "<div class=\"a\" class=\"b\" CLASS=\"c\">",
+"ops": [
+[
+"next_tag"
+],
+[
+"remove_class",
+"b"
+],
+[
+"get_attribute",
+"b"
+],
+[
+"get_attribute",
+"class"
+],
+[
+"get_attribute_names_with_prefix",
+""
+]
+]
+},
+{
+"kind": "tag",
+"html": "<div class=\"a\" class=\"b\" CLASS=\"c\">",
+"ops": [
+[
+"next_tag"
+],
+[
+"remove_class",
+"nope"
+],
+[
+"get_attribute",
+"nope"
+],
+[
+"get_attribute",
+"class"
+],
+[
+"get_attribute_names_with_prefix",
+""
+]
+]
+},
+{
+"kind": "tag",
+"html": "<input type=text disabled value=\"v\">",
+"ops": [
+[
+"next_tag"
+],
+[
+"set_attribute",
+"id",
+"new"
+],
+[
+"get_attribute",
+"id"
+],
+[
+"get_attribute",
+"class"
+],
+[
+"get_attribute_names_with_prefix",
+""
+]
+]
+},
+{
+"kind": "tag",
+"html": "<input type=text disabled value=\"v\">",
+"ops": [
+[
+"next_tag"
+],
+[
+"set_attribute",
+"ID",
+"UP"
+],
+[
+"get_attribute",
+"ID"
+],
+[
+"get_attribute",
+"class"
+],
+[
+"get_attribute_names_with_prefix",
+""
+]
+]
+},
+{
+"kind": "tag",
+"html": "<input type=text disabled value=\"v\">",
+"ops": [
+[
+"next_tag"
+],
+[
+"set_attribute",
+"data-x",
+"<\"&'>"
+],
+[
+"get_attribute",
+"data-x"
+],
+[
+"get_attribute",
+"class"
+],
+[
+"get_attribute_names_with_prefix",
+""
+]
+]
+},
+{
+"kind": "tag",
+"html": "<input type=text disabled value=\"v\">",
+"ops": [
+[
+"next_tag"
+],
+[
+"set_attribute",
+"disabled",
+true
+],
+[
+"get_attribute",
+"disabled"
+],
+[
+"get_attribute",
+"class"
+],
+[
+"get_attribute_names_with_prefix",
+""
+]
+]
+},
+{
+"kind": "tag",
+"html": "<input type=text disabled value=\"v\">",
+"ops": [
+[
+"next_tag"
+],
+[
+"set_attribute",
+"id",
+false
+],
+[
+"get_attribute",
+"id"
+],
+[
+"get_attribute",
+"class"
+],
+[
+"get_attribute_names_with_prefix",
+""
+]
+]
+},
+{
+"kind": "tag",
+"html": "<input type=text disabled value=\"v\">",
+"ops": [
+[
+"next_tag"
+],
+[
+"set_attribute",
+"class",
+"z"
+],
+[
+"get_attribute",
+"class"
+],
+[
+"get_attribute",
+"class"
+],
+[
+"get_attribute_names_with_prefix",
+""
+]
+]
+},
+{
+"kind": "tag",
+"html": "<input type=text disabled value=\"v\">",
+"ops": [
+[
+"next_tag"
+],
+[
+"set_attribute",
+"href",
+"javascript:alert(1)"
+],
+[
+"get_attribute",
+"href"
+],
+[
+"get_attribute",
+"class"
+],
+[
+"get_attribute_names_with_prefix",
+""
+]
+]
+},
+{
+"kind": "tag",
+"html": "<input type=text disabled value=\"v\">",
+"ops": [
+[
+"next_tag"
+],
+[
+"set_attribute",
+"href",
+"http://a.com/?x=1&y=2"
+],
+[
+"get_attribute",
+"href"
+],
+[
+"get_attribute",
+"class"
+],
+[
+"get_attribute_names_with_prefix",
+""
+]
+]
+},
+{
+"kind": "tag",
+"html": "<input type=text disabled value=\"v\">",
+"ops": [
+[
+"next_tag"
+],
+[
+"set_attribute",
+"src",
+"b c.png"
+],
+[
+"get_attribute",
+"src"
+],
+[
+"get_attribute",
+"class"
+],
+[
+"get_attribute_names_with_prefix",
+""
+]
+]
+},
+{
+"kind": "tag",
+"html": "<input type=text disabled value=\"v\">",
+"ops": [
+[
+"next_tag"
+],
+[
+"set_attribute",
+"bad name",
+"x"
+],
+[
+"get_attribute",
+"bad name"
+],
+[
+"get_attribute",
+"class"
+],
+[
+"get_attribute_names_with_prefix",
+""
+]
+]
+},
+{
+"kind": "tag",
+"html": "<input type=text disabled value=\"v\">",
+"ops": [
+[
+"next_tag"
+],
+[
+"set_attribute",
+"a\"b",
+"x"
+],
+[
+"get_attribute",
+"a\"b"
+],
+[
+"get_attribute",
+"class"
+],
+[
+"get_attribute_names_with_prefix",
+""
+]
+]
+},
+{
+"kind": "tag",
+"html": "<input type=text disabled value=\"v\">",
+"ops": [
+[
+"next_tag"
+],
+[
+"set_attribute",
+"",
+"x"
+],
+[
+"get_attribute",
+""
+],
+[
+"get_attribute",
+"class"
+],
+[
+"get_attribute_names_with_prefix",
+""
+]
+]
+},
+{
+"kind": "tag",
+"html": "<input type=text disabled value=\"v\">",
+"ops": [
+[
+"next_tag"
+],
+[
+"set_attribute",
+"data-empty",
+""
+],
+[
+"get_attribute",
+"data-empty"
+],
+[
+"get_attribute",
+"class"
+],
+[
+"get_attribute_names_with_prefix",
+""
+]
+]
+},
+{
+"kind": "tag",
+"html": "<input type=text disabled value=\"v\">",
+"ops": [
+[
+"next_tag"
+],
+[
+"set_attribute",
+"title",
+"&amp; &copy;"
+],
+[
+"get_attribute",
+"title"
+],
+[
+"get_attribute",
+"class"
+],
+[
+"get_attribute_names_with_prefix",
+""
+]
+]
+},
+{
+"kind": "tag",
+"html": "<input type=text disabled value=\"v\">",
+"ops": [
+[
+"next_tag"
+],
+[
+"remove_attribute",
+"id"
+],
+[
+"get_attribute",
+"id"
+],
+[
+"get_attribute",
+"class"
+],
+[
+"get_attribute_names_with_prefix",
+""
+]
+]
+},
+{
+"kind": "tag",
+"html": "<input type=text disabled value=\"v\">",
+"ops": [
+[
+"next_tag"
+],
+[
+"remove_attribute",
+"class"
+],
+[
+"get_attribute",
+"class"
+],
+[
+"get_attribute",
+"class"
+],
+[
+"get_attribute_names_with_prefix",
+""
+]
+]
+},
+{
+"kind": "tag",
+"html": "<input type=text disabled value=\"v\">",
+"ops": [
+[
+"next_tag"
+],
+[
+"remove_attribute",
+"nope"
+],
+[
+"get_attribute",
+"nope"
+],
+[
+"get_attribute",
+"class"
+],
+[
+"get_attribute_names_with_prefix",
+""
+]
+]
+},
+{
+"kind": "tag",
+"html": "<input type=text disabled value=\"v\">",
+"ops": [
+[
+"next_tag"
+],
+[
+"remove_attribute",
+"CLASS"
+],
+[
+"get_attribute",
+"CLASS"
+],
+[
+"get_attribute",
+"class"
+],
+[
+"get_attribute_names_with_prefix",
+""
+]
+]
+},
+{
+"kind": "tag",
+"html": "<input type=text disabled value=\"v\">",
+"ops": [
+[
+"next_tag"
+],
+[
+"add_class",
+"new"
+],
+[
+"get_attribute",
+"new"
+],
+[
+"get_attribute",
+"class"
+],
+[
+"get_attribute_names_with_prefix",
+""
+]
+]
+},
+{
+"kind": "tag",
+"html": "<input type=text disabled value=\"v\">",
+"ops": [
+[
+"next_tag"
+],
+[
+"add_class",
+"a"
+],
+[
+"get_attribute",
+"a"
+],
+[
+"get_attribute",
+"class"
+],
+[
+"get_attribute_names_with_prefix",
+""
+]
+]
+},
+{
+"kind": "tag",
+"html": "<input type=text disabled value=\"v\">",
+"ops": [
+[
+"next_tag"
+],
+[
+"remove_class",
+"a"
+],
+[
+"get_attribute",
+"a"
+],
+[
+"get_attribute",
+"class"
+],
+[
+"get_attribute_names_with_prefix",
+""
+]
+]
+},
+{
+"kind": "tag",
+"html": "<input type=text disabled value=\"v\">",
+"ops": [
+[
+"next_tag"
+],
+[
+"remove_class",
+"b"
+],
+[
+"get_attribute",
+"b"
+],
+[
+"get_attribute",
+"class"
+],
+[
+"get_attribute_names_with_prefix",
+""
+]
+]
+},
+{
+"kind": "tag",
+"html": "<input type=text disabled value=\"v\">",
+"ops": [
+[
+"next_tag"
+],
+[
+"remove_class",
+"nope"
+],
+[
+"get_attribute",
+"nope"
+],
+[
+"get_attribute",
+"class"
+],
+[
+"get_attribute_names_with_prefix",
+""
+]
+]
+},
+{
+"kind": "tag",
+"html": "<a href=\"http://x.com/?a=1&amp;b=2\">",
+"ops": [
+[
+"next_tag"
+],
+[
+"set_attribute",
+"id",
+"new"
+],
+[
+"get_attribute",
+"id"
+],
+[
+"get_attribute",
+"class"
+],
+[
+"get_attribute_names_with_prefix",
+""
+]
+]
+},
+{
+"kind": "tag",
+"html": "<a href=\"http://x.com/?a=1&amp;b=2\">",
+"ops": [
+[
+"next_tag"
+],
+[
+"set_attribute",
+"ID",
+"UP"
+],
+[
+"get_attribute",
+"ID"
+],
+[
+"get_attribute",
+"class"
+],
+[
+"get_attribute_names_with_prefix",
+""
+]
+]
+},
+{
+"kind": "tag",
+"html": "<a href=\"http://x.com/?a=1&amp;b=2\">",
+"ops": [
+[
+"next_tag"
+],
+[
+"set_attribute",
+"data-x",
+"<\"&'>"
+],
+[
+"get_attribute",
+"data-x"
+],
+[
+"get_attribute",
+"class"
+],
+[
+"get_attribute_names_with_prefix",
+""
+]
+]
+},
+{
+"kind": "tag",
+"html": "<a href=\"http://x.com/?a=1&amp;b=2\">",
+"ops": [
+[
+"next_tag"
+],
+[
+"set_attribute",
+"disabled",
+true
+],
+[
+"get_attribute",
+"disabled"
+],
+[
+"get_attribute",
+"class"
+],
+[
+"get_attribute_names_with_prefix",
+""
+]
+]
+},
+{
+"kind": "tag",
+"html": "<a href=\"http://x.com/?a=1&amp;b=2\">",
+"ops": [
+[
+"next_tag"
+],
+[
+"set_attribute",
+"id",
+false
+],
+[
+"get_attribute",
+"id"
+],
+[
+"get_attribute",
+"class"
+],
+[
+"get_attribute_names_with_prefix",
+""
+]
+]
+},
+{
+"kind": "tag",
+"html": "<a href=\"http://x.com/?a=1&amp;b=2\">",
+"ops": [
+[
+"next_tag"
+],
+[
+"set_attribute",
+"class",
+"z"
+],
+[
+"get_attribute",
+"class"
+],
+[
+"get_attribute",
+"class"
+],
+[
+"get_attribute_names_with_prefix",
+""
+]
+]
+},
+{
+"kind": "tag",
+"html": "<a href=\"http://x.com/?a=1&amp;b=2\">",
+"ops": [
+[
+"next_tag"
+],
+[
+"set_attribute",
+"href",
+"javascript:alert(1)"
+],
+[
+"get_attribute",
+"href"
+],
+[
+"get_attribute",
+"class"
+],
+[
+"get_attribute_names_with_prefix",
+""
+]
+]
+},
+{
+"kind": "tag",
+"html": "<a href=\"http://x.com/?a=1&amp;b=2\">",
+"ops": [
+[
+"next_tag"
+],
+[
+"set_attribute",
+"href",
+"http://a.com/?x=1&y=2"
+],
+[
+"get_attribute",
+"href"
+],
+[
+"get_attribute",
+"class"
+],
+[
+"get_attribute_names_with_prefix",
+""
+]
+]
+},
+{
+"kind": "tag",
+"html": "<a href=\"http://x.com/?a=1&amp;b=2\">",
+"ops": [
+[
+"next_tag"
+],
+[
+"set_attribute",
+"src",
+"b c.png"
+],
+[
+"get_attribute",
+"src"
+],
+[
+"get_attribute",
+"class"
+],
+[
+"get_attribute_names_with_prefix",
+""
+]
+]
+},
+{
+"kind": "tag",
+"html": "<a href=\"http://x.com/?a=1&amp;b=2\">",
+"ops": [
+[
+"next_tag"
+],
+[
+"set_attribute",
+"bad name",
+"x"
+],
+[
+"get_attribute",
+"bad name"
+],
+[
+"get_attribute",
+"class"
+],
+[
+"get_attribute_names_with_prefix",
+""
+]
+]
+},
+{
+"kind": "tag",
+"html": "<a href=\"http://x.com/?a=1&amp;b=2\">",
+"ops": [
+[
+"next_tag"
+],
+[
+"set_attribute",
+"a\"b",
+"x"
+],
+[
+"get_attribute",
+"a\"b"
+],
+[
+"get_attribute",
+"class"
+],
+[
+"get_attribute_names_with_prefix",
+""
+]
+]
+},
+{
+"kind": "tag",
+"html": "<a href=\"http://x.com/?a=1&amp;b=2\">",
+"ops": [
+[
+"next_tag"
+],
+[
+"set_attribute",
+"",
+"x"
+],
+[
+"get_attribute",
+""
+],
+[
+"get_attribute",
+"class"
+],
+[
+"get_attribute_names_with_prefix",
+""
+]
+]
+},
+{
+"kind": "tag",
+"html": "<a href=\"http://x.com/?a=1&amp;b=2\">",
+"ops": [
+[
+"next_tag"
+],
+[
+"set_attribute",
+"data-empty",
+""
+],
+[
+"get_attribute",
+"data-empty"
+],
+[
+"get_attribute",
+"class"
+],
+[
+"get_attribute_names_with_prefix",
+""
+]
+]
+},
+{
+"kind": "tag",
+"html": "<a href=\"http://x.com/?a=1&amp;b=2\">",
+"ops": [
+[
+"next_tag"
+],
+[
+"set_attribute",
+"title",
+"&amp; &copy;"
+],
+[
+"get_attribute",
+"title"
+],
+[
+"get_attribute",
+"class"
+],
+[
+"get_attribute_names_with_prefix",
+""
+]
+]
+},
+{
+"kind": "tag",
+"html": "<a href=\"http://x.com/?a=1&amp;b=2\">",
+"ops": [
+[
+"next_tag"
+],
+[
+"remove_attribute",
+"id"
+],
+[
+"get_attribute",
+"id"
+],
+[
+"get_attribute",
+"class"
+],
+[
+"get_attribute_names_with_prefix",
+""
+]
+]
+},
+{
+"kind": "tag",
+"html": "<a href=\"http://x.com/?a=1&amp;b=2\">",
+"ops": [
+[
+"next_tag"
+],
+[
+"remove_attribute",
+"class"
+],
+[
+"get_attribute",
+"class"
+],
+[
+"get_attribute",
+"class"
+],
+[
+"get_attribute_names_with_prefix",
+""
+]
+]
+},
+{
+"kind": "tag",
+"html": "<a href=\"http://x.com/?a=1&amp;b=2\">",
+"ops": [
+[
+"next_tag"
+],
+[
+"remove_attribute",
+"nope"
+],
+[
+"get_attribute",
+"nope"
+],
+[
+"get_attribute",
+"class"
+],
+[
+"get_attribute_names_with_prefix",
+""
+]
+]
+},
+{
+"kind": "tag",
+"html": "<a href=\"http://x.com/?a=1&amp;b=2\">",
+"ops": [
+[
+"next_tag"
+],
+[
+"remove_attribute",
+"CLASS"
+],
+[
+"get_attribute",
+"CLASS"
+],
+[
+"get_attribute",
+"class"
+],
+[
+"get_attribute_names_with_prefix",
+""
+]
+]
+},
+{
+"kind": "tag",
+"html": "<a href=\"http://x.com/?a=1&amp;b=2\">",
+"ops": [
+[
+"next_tag"
+],
+[
+"add_class",
+"new"
+],
+[
+"get_attribute",
+"new"
+],
+[
+"get_attribute",
+"class"
+],
+[
+"get_attribute_names_with_prefix",
+""
+]
+]
+},
+{
+"kind": "tag",
+"html": "<a href=\"http://x.com/?a=1&amp;b=2\">",
+"ops": [
+[
+"next_tag"
+],
+[
+"add_class",
+"a"
+],
+[
+"get_attribute",
+"a"
+],
+[
+"get_attribute",
+"class"
+],
+[
+"get_attribute_names_with_prefix",
+""
+]
+]
+},
+{
+"kind": "tag",
+"html": "<a href=\"http://x.com/?a=1&amp;b=2\">",
+"ops": [
+[
+"next_tag"
+],
+[
+"remove_class",
+"a"
+],
+[
+"get_attribute",
+"a"
+],
+[
+"get_attribute",
+"class"
+],
+[
+"get_attribute_names_with_prefix",
+""
+]
+]
+},
+{
+"kind": "tag",
+"html": "<a href=\"http://x.com/?a=1&amp;b=2\">",
+"ops": [
+[
+"next_tag"
+],
+[
+"remove_class",
+"b"
+],
+[
+"get_attribute",
+"b"
+],
+[
+"get_attribute",
+"class"
+],
+[
+"get_attribute_names_with_prefix",
+""
+]
+]
+},
+{
+"kind": "tag",
+"html": "<a href=\"http://x.com/?a=1&amp;b=2\">",
+"ops": [
+[
+"next_tag"
+],
+[
+"remove_class",
+"nope"
+],
+[
+"get_attribute",
+"nope"
+],
+[
+"get_attribute",
+"class"
+],
+[
+"get_attribute_names_with_prefix",
+""
+]
+]
+},
+{
+"kind": "tag",
+"html": "<div id=foo data-foo=\"bar\">x</div>",
+"ops": [
+[
+"next_tag"
+],
+[
+"set_attribute",
+"id",
+"new"
+],
+[
+"get_attribute",
+"id"
+],
+[
+"get_attribute",
+"class"
+],
+[
+"get_attribute_names_with_prefix",
+""
+]
+]
+},
+{
+"kind": "tag",
+"html": "<div id=foo data-foo=\"bar\">x</div>",
+"ops": [
+[
+"next_tag"
+],
+[
+"set_attribute",
+"ID",
+"UP"
+],
+[
+"get_attribute",
+"ID"
+],
+[
+"get_attribute",
+"class"
+],
+[
+"get_attribute_names_with_prefix",
+""
+]
+]
+},
+{
+"kind": "tag",
+"html": "<div id=foo data-foo=\"bar\">x</div>",
+"ops": [
+[
+"next_tag"
+],
+[
+"set_attribute",
+"data-x",
+"<\"&'>"
+],
+[
+"get_attribute",
+"data-x"
+],
+[
+"get_attribute",
+"class"
+],
+[
+"get_attribute_names_with_prefix",
+""
+]
+]
+},
+{
+"kind": "tag",
+"html": "<div id=foo data-foo=\"bar\">x</div>",
+"ops": [
+[
+"next_tag"
+],
+[
+"set_attribute",
+"disabled",
+true
+],
+[
+"get_attribute",
+"disabled"
+],
+[
+"get_attribute",
+"class"
+],
+[
+"get_attribute_names_with_prefix",
+""
+]
+]
+},
+{
+"kind": "tag",
+"html": "<div id=foo data-foo=\"bar\">x</div>",
+"ops": [
+[
+"next_tag"
+],
+[
+"set_attribute",
+"id",
+false
+],
+[
+"get_attribute",
+"id"
+],
+[
+"get_attribute",
+"class"
+],
+[
+"get_attribute_names_with_prefix",
+""
+]
+]
+},
+{
+"kind": "tag",
+"html": "<div id=foo data-foo=\"bar\">x</div>",
+"ops": [
+[
+"next_tag"
+],
+[
+"set_attribute",
+"class",
+"z"
+],
+[
+"get_attribute",
+"class"
+],
+[
+"get_attribute",
+"class"
+],
+[
+"get_attribute_names_with_prefix",
+""
+]
+]
+},
+{
+"kind": "tag",
+"html": "<div id=foo data-foo=\"bar\">x</div>",
+"ops": [
+[
+"next_tag"
+],
+[
+"set_attribute",
+"href",
+"javascript:alert(1)"
+],
+[
+"get_attribute",
+"href"
+],
+[
+"get_attribute",
+"class"
+],
+[
+"get_attribute_names_with_prefix",
+""
+]
+]
+},
+{
+"kind": "tag",
+"html": "<div id=foo data-foo=\"bar\">x</div>",
+"ops": [
+[
+"next_tag"
+],
+[
+"set_attribute",
+"href",
+"http://a.com/?x=1&y=2"
+],
+[
+"get_attribute",
+"href"
+],
+[
+"get_attribute",
+"class"
+],
+[
+"get_attribute_names_with_prefix",
+""
+]
+]
+},
+{
+"kind": "tag",
+"html": "<div id=foo data-foo=\"bar\">x</div>",
+"ops": [
+[
+"next_tag"
+],
+[
+"set_attribute",
+"src",
+"b c.png"
+],
+[
+"get_attribute",
+"src"
+],
+[
+"get_attribute",
+"class"
+],
+[
+"get_attribute_names_with_prefix",
+""
+]
+]
+},
+{
+"kind": "tag",
+"html": "<div id=foo data-foo=\"bar\">x</div>",
+"ops": [
+[
+"next_tag"
+],
+[
+"set_attribute",
+"bad name",
+"x"
+],
+[
+"get_attribute",
+"bad name"
+],
+[
+"get_attribute",
+"class"
+],
+[
+"get_attribute_names_with_prefix",
+""
+]
+]
+},
+{
+"kind": "tag",
+"html": "<div id=foo data-foo=\"bar\">x</div>",
+"ops": [
+[
+"next_tag"
+],
+[
+"set_attribute",
+"a\"b",
+"x"
+],
+[
+"get_attribute",
+"a\"b"
+],
+[
+"get_attribute",
+"class"
+],
+[
+"get_attribute_names_with_prefix",
+""
+]
+]
+},
+{
+"kind": "tag",
+"html": "<div id=foo data-foo=\"bar\">x</div>",
+"ops": [
+[
+"next_tag"
+],
+[
+"set_attribute",
+"",
+"x"
+],
+[
+"get_attribute",
+""
+],
+[
+"get_attribute",
+"class"
+],
+[
+"get_attribute_names_with_prefix",
+""
+]
+]
+},
+{
+"kind": "tag",
+"html": "<div id=foo data-foo=\"bar\">x</div>",
+"ops": [
+[
+"next_tag"
+],
+[
+"set_attribute",
+"data-empty",
+""
+],
+[
+"get_attribute",
+"data-empty"
+],
+[
+"get_attribute",
+"class"
+],
+[
+"get_attribute_names_with_prefix",
+""
+]
+]
+},
+{
+"kind": "tag",
+"html": "<div id=foo data-foo=\"bar\">x</div>",
+"ops": [
+[
+"next_tag"
+],
+[
+"set_attribute",
+"title",
+"&amp; &copy;"
+],
+[
+"get_attribute",
+"title"
+],
+[
+"get_attribute",
+"class"
+],
+[
+"get_attribute_names_with_prefix",
+""
+]
+]
+},
+{
+"kind": "tag",
+"html": "<div id=foo data-foo=\"bar\">x</div>",
+"ops": [
+[
+"next_tag"
+],
+[
+"remove_attribute",
+"id"
+],
+[
+"get_attribute",
+"id"
+],
+[
+"get_attribute",
+"class"
+],
+[
+"get_attribute_names_with_prefix",
+""
+]
+]
+},
+{
+"kind": "tag",
+"html": "<div id=foo data-foo=\"bar\">x</div>",
+"ops": [
+[
+"next_tag"
+],
+[
+"remove_attribute",
+"class"
+],
+[
+"get_attribute",
+"class"
+],
+[
+"get_attribute",
+"class"
+],
+[
+"get_attribute_names_with_prefix",
+""
+]
+]
+},
+{
+"kind": "tag",
+"html": "<div id=foo data-foo=\"bar\">x</div>",
+"ops": [
+[
+"next_tag"
+],
+[
+"remove_attribute",
+"nope"
+],
+[
+"get_attribute",
+"nope"
+],
+[
+"get_attribute",
+"class"
+],
+[
+"get_attribute_names_with_prefix",
+""
+]
+]
+},
+{
+"kind": "tag",
+"html": "<div id=foo data-foo=\"bar\">x</div>",
+"ops": [
+[
+"next_tag"
+],
+[
+"remove_attribute",
+"CLASS"
+],
+[
+"get_attribute",
+"CLASS"
+],
+[
+"get_attribute",
+"class"
+],
+[
+"get_attribute_names_with_prefix",
+""
+]
+]
+},
+{
+"kind": "tag",
+"html": "<div id=foo data-foo=\"bar\">x</div>",
+"ops": [
+[
+"next_tag"
+],
+[
+"add_class",
+"new"
+],
+[
+"get_attribute",
+"new"
+],
+[
+"get_attribute",
+"class"
+],
+[
+"get_attribute_names_with_prefix",
+""
+]
+]
+},
+{
+"kind": "tag",
+"html": "<div id=foo data-foo=\"bar\">x</div>",
+"ops": [
+[
+"next_tag"
+],
+[
+"add_class",
+"a"
+],
+[
+"get_attribute",
+"a"
+],
+[
+"get_attribute",
+"class"
+],
+[
+"get_attribute_names_with_prefix",
+""
+]
+]
+},
+{
+"kind": "tag",
+"html": "<div id=foo data-foo=\"bar\">x</div>",
+"ops": [
+[
+"next_tag"
+],
+[
+"remove_class",
+"a"
+],
+[
+"get_attribute",
+"a"
+],
+[
+"get_attribute",
+"class"
+],
+[
+"get_attribute_names_with_prefix",
+""
+]
+]
+},
+{
+"kind": "tag",
+"html": "<div id=foo data-foo=\"bar\">x</div>",
+"ops": [
+[
+"next_tag"
+],
+[
+"remove_class",
+"b"
+],
+[
+"get_attribute",
+"b"
+],
+[
+"get_attribute",
+"class"
+],
+[
+"get_attribute_names_with_prefix",
+""
+]
+]
+},
+{
+"kind": "tag",
+"html": "<div id=foo data-foo=\"bar\">x</div>",
+"ops": [
+[
+"next_tag"
+],
+[
+"remove_class",
+"nope"
+],
+[
+"get_attribute",
+"nope"
+],
+[
+"get_attribute",
+"class"
+],
+[
+"get_attribute_names_with_prefix",
+""
+]
+]
+},
+{
+"kind": "tag",
+"html": "<p\tclass=\"x\"\n>",
+"ops": [
+[
+"next_tag"
+],
+[
+"set_attribute",
+"id",
+"new"
+],
+[
+"get_attribute",
+"id"
+],
+[
+"get_attribute",
+"class"
+],
+[
+"get_attribute_names_with_prefix",
+""
+]
+]
+},
+{
+"kind": "tag",
+"html": "<p\tclass=\"x\"\n>",
+"ops": [
+[
+"next_tag"
+],
+[
+"set_attribute",
+"ID",
+"UP"
+],
+[
+"get_attribute",
+"ID"
+],
+[
+"get_attribute",
+"class"
+],
+[
+"get_attribute_names_with_prefix",
+""
+]
+]
+},
+{
+"kind": "tag",
+"html": "<p\tclass=\"x\"\n>",
+"ops": [
+[
+"next_tag"
+],
+[
+"set_attribute",
+"data-x",
+"<\"&'>"
+],
+[
+"get_attribute",
+"data-x"
+],
+[
+"get_attribute",
+"class"
+],
+[
+"get_attribute_names_with_prefix",
+""
+]
+]
+},
+{
+"kind": "tag",
+"html": "<p\tclass=\"x\"\n>",
+"ops": [
+[
+"next_tag"
+],
+[
+"set_attribute",
+"disabled",
+true
+],
+[
+"get_attribute",
+"disabled"
+],
+[
+"get_attribute",
+"class"
+],
+[
+"get_attribute_names_with_prefix",
+""
+]
+]
+},
+{
+"kind": "tag",
+"html": "<p\tclass=\"x\"\n>",
+"ops": [
+[
+"next_tag"
+],
+[
+"set_attribute",
+"id",
+false
+],
+[
+"get_attribute",
+"id"
+],
+[
+"get_attribute",
+"class"
+],
+[
+"get_attribute_names_with_prefix",
+""
+]
+]
+},
+{
+"kind": "tag",
+"html": "<p\tclass=\"x\"\n>",
+"ops": [
+[
+"next_tag"
+],
+[
+"set_attribute",
+"class",
+"z"
+],
+[
+"get_attribute",
+"class"
+],
+[
+"get_attribute",
+"class"
+],
+[
+"get_attribute_names_with_prefix",
+""
+]
+]
+},
+{
+"kind": "tag",
+"html": "<p\tclass=\"x\"\n>",
+"ops": [
+[
+"next_tag"
+],
+[
+"set_attribute",
+"href",
+"javascript:alert(1)"
+],
+[
+"get_attribute",
+"href"
+],
+[
+"get_attribute",
+"class"
+],
+[
+"get_attribute_names_with_prefix",
+""
+]
+]
+},
+{
+"kind": "tag",
+"html": "<p\tclass=\"x\"\n>",
+"ops": [
+[
+"next_tag"
+],
+[
+"set_attribute",
+"href",
+"http://a.com/?x=1&y=2"
+],
+[
+"get_attribute",
+"href"
+],
+[
+"get_attribute",
+"class"
+],
+[
+"get_attribute_names_with_prefix",
+""
+]
+]
+},
+{
+"kind": "tag",
+"html": "<p\tclass=\"x\"\n>",
+"ops": [
+[
+"next_tag"
+],
+[
+"set_attribute",
+"src",
+"b c.png"
+],
+[
+"get_attribute",
+"src"
+],
+[
+"get_attribute",
+"class"
+],
+[
+"get_attribute_names_with_prefix",
+""
+]
+]
+},
+{
+"kind": "tag",
+"html": "<p\tclass=\"x\"\n>",
+"ops": [
+[
+"next_tag"
+],
+[
+"set_attribute",
+"bad name",
+"x"
+],
+[
+"get_attribute",
+"bad name"
+],
+[
+"get_attribute",
+"class"
+],
+[
+"get_attribute_names_with_prefix",
+""
+]
+]
+},
+{
+"kind": "tag",
+"html": "<p\tclass=\"x\"\n>",
+"ops": [
+[
+"next_tag"
+],
+[
+"set_attribute",
+"a\"b",
+"x"
+],
+[
+"get_attribute",
+"a\"b"
+],
+[
+"get_attribute",
+"class"
+],
+[
+"get_attribute_names_with_prefix",
+""
+]
+]
+},
+{
+"kind": "tag",
+"html": "<p\tclass=\"x\"\n>",
+"ops": [
+[
+"next_tag"
+],
+[
+"set_attribute",
+"",
+"x"
+],
+[
+"get_attribute",
+""
+],
+[
+"get_attribute",
+"class"
+],
+[
+"get_attribute_names_with_prefix",
+""
+]
+]
+},
+{
+"kind": "tag",
+"html": "<p\tclass=\"x\"\n>",
+"ops": [
+[
+"next_tag"
+],
+[
+"set_attribute",
+"data-empty",
+""
+],
+[
+"get_attribute",
+"data-empty"
+],
+[
+"get_attribute",
+"class"
+],
+[
+"get_attribute_names_with_prefix",
+""
+]
+]
+},
+{
+"kind": "tag",
+"html": "<p\tclass=\"x\"\n>",
+"ops": [
+[
+"next_tag"
+],
+[
+"set_attribute",
+"title",
+"&amp; &copy;"
+],
+[
+"get_attribute",
+"title"
+],
+[
+"get_attribute",
+"class"
+],
+[
+"get_attribute_names_with_prefix",
+""
+]
+]
+},
+{
+"kind": "tag",
+"html": "<p\tclass=\"x\"\n>",
+"ops": [
+[
+"next_tag"
+],
+[
+"remove_attribute",
+"id"
+],
+[
+"get_attribute",
+"id"
+],
+[
+"get_attribute",
+"class"
+],
+[
+"get_attribute_names_with_prefix",
+""
+]
+]
+},
+{
+"kind": "tag",
+"html": "<p\tclass=\"x\"\n>",
+"ops": [
+[
+"next_tag"
+],
+[
+"remove_attribute",
+"class"
+],
+[
+"get_attribute",
+"class"
+],
+[
+"get_attribute",
+"class"
+],
+[
+"get_attribute_names_with_prefix",
+""
+]
+]
+},
+{
+"kind": "tag",
+"html": "<p\tclass=\"x\"\n>",
+"ops": [
+[
+"next_tag"
+],
+[
+"remove_attribute",
+"nope"
+],
+[
+"get_attribute",
+"nope"
+],
+[
+"get_attribute",
+"class"
+],
+[
+"get_attribute_names_with_prefix",
+""
+]
+]
+},
+{
+"kind": "tag",
+"html": "<p\tclass=\"x\"\n>",
+"ops": [
+[
+"next_tag"
+],
+[
+"remove_attribute",
+"CLASS"
+],
+[
+"get_attribute",
+"CLASS"
+],
+[
+"get_attribute",
+"class"
+],
+[
+"get_attribute_names_with_prefix",
+""
+]
+]
+},
+{
+"kind": "tag",
+"html": "<p\tclass=\"x\"\n>",
+"ops": [
+[
+"next_tag"
+],
+[
+"add_class",
+"new"
+],
+[
+"get_attribute",
+"new"
+],
+[
+"get_attribute",
+"class"
+],
+[
+"get_attribute_names_with_prefix",
+""
+]
+]
+},
+{
+"kind": "tag",
+"html": "<p\tclass=\"x\"\n>",
+"ops": [
+[
+"next_tag"
+],
+[
+"add_class",
+"a"
+],
+[
+"get_attribute",
+"a"
+],
+[
+"get_attribute",
+"class"
+],
+[
+"get_attribute_names_with_prefix",
+""
+]
+]
+},
+{
+"kind": "tag",
+"html": "<p\tclass=\"x\"\n>",
+"ops": [
+[
+"next_tag"
+],
+[
+"remove_class",
+"a"
+],
+[
+"get_attribute",
+"a"
+],
+[
+"get_attribute",
+"class"
+],
+[
+"get_attribute_names_with_prefix",
+""
+]
+]
+},
+{
+"kind": "tag",
+"html": "<p\tclass=\"x\"\n>",
+"ops": [
+[
+"next_tag"
+],
+[
+"remove_class",
+"b"
+],
+[
+"get_attribute",
+"b"
+],
+[
+"get_attribute",
+"class"
+],
+[
+"get_attribute_names_with_prefix",
+""
+]
+]
+},
+{
+"kind": "tag",
+"html": "<p\tclass=\"x\"\n>",
+"ops": [
+[
+"next_tag"
+],
+[
+"remove_class",
+"nope"
+],
+[
+"get_attribute",
+"nope"
+],
+[
+"get_attribute",
+"class"
+],
+[
+"get_attribute_names_with_prefix",
+""
+]
+]
+},
+{
+"kind": "tag",
+"html": "<div class=\"a b\">",
+"ops": [
+[
+"next_tag"
+],
+[
+"add_class",
+"c"
+],
+[
+"remove_class",
+"a"
+],
+[
+"add_class",
+"a"
+],
+[
+"get_attribute",
+"class"
+]
+]
+},
+{
+"kind": "tag",
+"html": "<div class=\"a b\">",
+"ops": [
+[
+"next_tag"
+],
+[
+"add_class",
+"c"
+],
+[
+"set_attribute",
+"class",
+"x"
+],
+[
+"add_class",
+"y"
+],
+[
+"get_attribute",
+"class"
+]
+]
+},
+{
+"kind": "tag",
+"html": "<div class=\"a b\">",
+"ops": [
+[
+"next_tag"
+],
+[
+"remove_class",
+"a"
+],
+[
+"remove_class",
+"b"
+],
+[
+"get_attribute",
+"class"
+],
+[
+"has_class",
+"a"
+]
+]
+},
+{
+"kind": "tag",
+"html": "<div>",
+"ops": [
+[
+"next_tag"
+],
+[
+"add_class",
+"x"
+],
+[
+"add_class",
+"x"
+],
+[
+"add_class",
+"y"
+],
+[
+"class_list"
+],
+[
+"has_class",
+"y"
+]
+]
+},
+{
+"kind": "tag",
+"html": "<div class=\"  a\tb\n  a  c \">",
+"ops": [
+[
+"next_tag"
+],
+[
+"class_list"
+],
+[
+"add_class",
+"d"
+],
+[
+"get_attribute",
+"class"
+]
+]
+},
+{
+"kind": "tag",
+"html": "<div class=\"  a\tb\n  a  c \">",
+"ops": [
+[
+"next_tag"
+],
+[
+"remove_class",
+"b"
+]
+]
+},
+{
+"kind": "tag",
+"html": "<div class=\"&amp; &lt;x&gt;\">",
+"ops": [
+[
+"next_tag"
+],
+[
+"class_list"
+],
+[
+"add_class",
+"&"
+],
+[
+"has_class",
+"<x>"
+]
+]
+},
+{
+"kind": "tag",
+"html": "<div class=\"x\">",
+"ops": [
+[
+"next_tag"
+],
+[
+"set_attribute",
+"id",
+"a"
+],
+[
+"set_attribute",
+"id",
+"b"
+],
+[
+"remove_attribute",
+"id"
+],
+[
+"get_attribute",
+"id"
+]
+]
+},
+{
+"kind": "tag",
+"html": "<div class=\"x\">",
+"ops": [
+[
+"next_tag"
+],
+[
+"set_attribute",
+"data-a",
+"1"
+],
+[
+"set_attribute",
+"data-b",
+"2"
+],
+[
+"set_attribute",
+"aria-c",
+"3"
+],
+[
+"get_attribute_names_with_prefix",
+"data-"
+],
+[
+"get_attribute_names_with_prefix",
+"DATA-"
+],
+[
+"get_attribute_names_with_prefix",
+"cl"
+]
+]
+},
+{
+"kind": "tag",
+"html": "<div a=\"1\"><div a=\"2\"><div a=\"3\">",
+"ops": [
+[
+"next_tag"
+],
+[
+"set_attribute",
+"a",
+"x"
+],
+[
+"next_tag"
+],
+[
+"remove_attribute",
+"a"
+],
+[
+"next_tag"
+],
+[
+"add_class",
+"c"
+]
+]
+},
+{
+"kind": "tag",
+"html": "<p>one</p><p>two</p><p>three</p>",
+"ops": [
+[
+"next_tag",
+"p"
+],
+[
+"set_bookmark",
+"first"
+],
+[
+"next_tag",
+"p"
+],
+[
+"set_attribute",
+"id",
+"second"
+],
+[
+"next_tag",
+"p"
+],
+[
+"add_class",
+"third"
+],
+[
+"seek",
+"first"
+],
+[
+"set_attribute",
+"class",
+"first-class"
+],
+[
+"get_attribute",
+"class"
+],
+[
+"release_bookmark",
+"first"
+],
+[
+"seek",
+"first"
+]
+]
+},
+{
+"kind": "tag",
+"html": "<ul><li>a</li><li>b</li></ul>",
+"ops": [
+[
+"next_tag",
+"li"
+],
+[
+"set_bookmark",
+"a"
+],
+[
+"add_class",
+"long-class-name-here"
+],
+[
+"next_tag",
+"li"
+],
+[
+"set_bookmark",
+"b"
+],
+[
+"seek",
+"a"
+],
+[
+"get_attribute",
+"class"
+],
+[
+"seek",
+"b"
+],
+[
+"set_attribute",
+"data-x",
+"y"
+],
+[
+"seek",
+"a"
+],
+[
+"token"
+]
+]
+},
+{
+"kind": "tag",
+"html": "<div id=\"a\"><span id=\"b\"></span></div>",
+"ops": [
+[
+"next_tag"
+],
+[
+"set_attribute",
+"id",
+"aaaaaaaaaaaaaa"
+],
+[
+"get_updated_html"
+],
+[
+"next_tag"
+],
+[
+"get_attribute",
+"id"
+],
+[
+"set_attribute",
+"id",
+""
+],
+[
+"get_updated_html"
+],
+[
+"token"
+]
+]
+},
+{
+"kind": "tag",
+"html": "<div a=\"1\" b=\"2\" a=\"3\" A=\"4\">",
+"ops": [
+[
+"next_tag"
+],
+[
+"remove_attribute",
+"a"
+],
+[
+"get_attribute",
+"a"
+]
+]
+},
+{
+"kind": "tag",
+"html": "<div a=\"1\" b=\"2\" a=\"3\">",
+"ops": [
+[
+"next_tag"
+],
+[
+"set_attribute",
+"a",
+"z"
+]
+]
+},
+{
+"kind": "tag",
+"html": "<div>",
+"ops": [
+[
+"get_attribute",
+"x"
+],
+[
+"set_attribute",
+"x",
+"y"
+],
+[
+"add_class",
+"q"
+],
+[
+"next_tag"
+],
+[
+"next_tag"
+],
+[
+"set_attribute",
+"x",
+"y"
+]
+]
+},
+{
+"kind": "tag",
+"html": "</div>",
+"ops": [
+[
+"next_tag",
+{
+"tag_closers": "visit"
+}
+],
+[
+"is_tag_closer"
+],
+[
+"set_attribute",
+"x",
+"y"
+],
+[
+"add_class",
+"a"
+],
+[
+"get_attribute_names_with_prefix",
+""
+]
+]
+},
+{
+"kind": "tag",
+"html": "<div class=\"x\" CLASS=\"y\">",
+"ops": [
+[
+"next_tag"
+],
+[
+"get_attribute",
+"class"
+],
+[
+"remove_attribute",
+"class"
+]
+]
+},
+{
+"kind": "tag",
+"html": "<p>Hello</p>",
+"ops": [
+[
+"next_token"
+],
+[
+"next_token"
+],
+[
+"set_modifiable_text",
+"<b>&\"'</b>"
+],
+[
+"get_modifiable_text"
+]
+]
+},
+{
+"kind": "tag",
+"html": "<!-- old -->",
+"ops": [
+[
+"next_token"
+],
+[
+"set_modifiable_text",
+" new "
+],
+[
+"get_modifiable_text"
+]
+]
+},
+{
+"kind": "tag",
+"html": "<!-- old -->",
+"ops": [
+[
+"next_token"
+],
+[
+"set_modifiable_text",
+"-->"
+]
+]
+},
+{
+"kind": "tag",
+"html": "<!-- old -->",
+"ops": [
+[
+"next_token"
+],
+[
+"set_modifiable_text",
+"->x"
+]
+]
+},
+{
+"kind": "tag",
+"html": "<script>old()</script>",
+"ops": [
+[
+"next_tag"
+],
+[
+"set_modifiable_text",
+"var s = \"</script><script>alert(1)\";"
+],
+[
+"get_modifiable_text"
+]
+]
+},
+{
+"kind": "tag",
+"html": "<script type=\"text/plain\">old</script>",
+"ops": [
+[
+"next_tag"
+],
+[
+"set_modifiable_text",
+"</script>"
+],
+[
+"set_modifiable_text",
+"ok"
+]
+]
+},
+{
+"kind": "tag",
+"html": "<script type=\"application/json\">{}</script>",
+"ops": [
+[
+"next_tag"
+],
+[
+"set_modifiable_text",
+"{\"a\":\"</SCRIPT>\"}"
+]
+]
+},
+{
+"kind": "tag",
+"html": "<script type=\"module\">{}</script>",
+"ops": [
+[
+"next_tag"
+],
+[
+"set_modifiable_text",
+"<script>"
+]
+]
+},
+{
+"kind": "tag",
+"html": "<style>a{}</style>",
+"ops": [
+[
+"next_tag"
+],
+[
+"set_modifiable_text",
+"b{} </style><x> </STYLE"
+],
+[
+"get_modifiable_text"
+]
+]
+},
+{
+"kind": "tag",
+"html": "<textarea>a</textarea>",
+"ops": [
+[
+"next_tag"
+],
+[
+"set_modifiable_text",
+"\nx </textarea> y"
+],
+[
+"get_modifiable_text"
+]
+]
+},
+{
+"kind": "tag",
+"html": "<title>a</title>",
+"ops": [
+[
+"next_tag"
+],
+[
+"set_modifiable_text",
+"T </TITLE> &amp;"
+],
+[
+"get_modifiable_text"
+]
+]
+},
+{
+"kind": "tag",
+"html": "<iframe>a</iframe>",
+"ops": [
+[
+"next_tag"
+],
+[
+"set_modifiable_text",
+"</iframe>"
+],
+[
+"set_modifiable_text",
+"ok"
+]
+]
+},
+{
+"kind": "tag",
+"html": "<div>a</div>",
+"ops": [
+[
+"next_tag"
+],
+[
+"set_modifiable_text",
+"x"
+]
+]
+},
+{
+"kind": "tag",
+"html": "<?wp-bit data ?>",
+"ops": [
+[
+"next_token"
+],
+[
+"get_tag"
+],
+[
+"set_modifiable_text",
+"new data"
+],
+[
+"get_modifiable_text"
+]
+]
+},
+{
+"kind": "tag",
+"html": "<?wp-bit data ?>",
+"ops": [
+[
+"next_token"
+],
+[
+"set_modifiable_text",
+" lead"
+],
+[
+"set_modifiable_text",
+"a>b"
+]
+]
+},
+{
+"kind": "tag",
+"html": "<!DOCTYPE html>",
+"ops": [
+[
+"next_token"
+],
+[
+"get_doctype_info"
+]
+]
+},
+{
+"kind": "tag",
+"html": "<!DOCTYPE html PUBLIC \"-//W3C//DTD XHTML 1.0 Transitional//EN\" \"http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd\">",
+"ops": [
+[
+"next_token"
+],
+[
+"get_doctype_info"
+]
+]
+},
+{
+"kind": "tag",
+"html": "<!DOCTYPE html PUBLIC \"-//W3C//DTD HTML 4.01 Transitional//EN\">",
+"ops": [
+[
+"next_token"
+],
+[
+"get_doctype_info"
+]
+]
+},
+{
+"kind": "tag",
+"html": "<!DOCTYPE>",
+"ops": [
+[
+"next_token"
+],
+[
+"get_doctype_info"
+]
+]
+},
+{
+"kind": "tag",
+"html": "<!DOCTYPE foo>",
+"ops": [
+[
+"next_token"
+],
+[
+"get_doctype_info"
+]
+]
+},
+{
+"kind": "tag",
+"html": "<!doctype html system \"about:legacy-compat\">",
+"ops": [
+[
+"next_token"
+],
+[
+"get_doctype_info"
+]
+]
+},
+{
+"kind": "tag",
+"html": "<!DOCTYPE html PUBLIC 'x'>",
+"ops": [
+[
+"next_token"
+],
+[
+"get_doctype_info"
+]
+]
+},
+{
+"kind": "tag",
+"html": "<!DOCTYPE html PUBLIC \"unterminated>",
+"ops": [
+[
+"next_token"
+],
+[
+"get_doctype_info"
+]
+]
+},
+{
+"kind": "tag",
+"html": "<!DOCTYPE html bogus>",
+"ops": [
+[
+"next_token"
+],
+[
+"get_doctype_info"
+]
+]
+},
+{
+"kind": "tag",
+"html": "<div><p>x</p></div>",
+"ops": [
+[
+"next_tag",
+"p"
+],
+[
+"get_tag"
+],
+[
+"get_qualified_tag_name"
+],
+[
+"next_token"
+],
+[
+"get_tag"
+],
+[
+"get_token_type"
+]
+]
+},
+{
+"kind": "tag",
+"html": "<svg><foreignobject/></svg>",
+"ops": [
+[
+"next_tag"
+],
+[
+"change_parsing_namespace",
+"svg"
+],
+[
+"next_tag"
+],
+[
+"get_qualified_tag_name"
+],
+[
+"get_qualified_attribute_name",
+"viewbox"
+],
+[
+"get_namespace"
+]
+]
+},
+{
+"kind": "tag",
+"html": "<div class=\"a\">",
+"ops": [
+[
+"next_tag",
+{
+"class_name": "a"
+}
+],
+[
+"has_class",
+"A"
+],
+[
+"has_class",
+"a"
+]
+]
+},
+{
+"kind": "tag",
+"html": "<div data-wp-interactive=\"x\" data-wp-bind--hidden=\"!state.a\" data-WP-text=\"state.t\">",
+"ops": [
+[
+"next_tag"
+],
+[
+"get_attribute_names_with_prefix",
+"data-wp-"
+],
+[
+"get_attribute",
+"DATA-WP-TEXT"
+]
+]
+},
+{
+"kind": "tag",
+"html": "<a><b><c>",
+"ops": [
+[
+"next_tag"
+],
+[
+"set_attribute",
+"x",
+"1"
+],
+[
+"add_class",
+"k"
+],
+[
+"next_tag"
+],
+[
+"set_attribute",
+"x",
+"2"
+],
+[
+"next_tag"
+],
+[
+"set_attribute",
+"x",
+"3"
+],
+[
+"add_class",
+"k3"
+]
+]
+},
+{
+"kind": "tag",
+"html": "<div><div><div>",
+"ops": [
+[
+"next_tag"
+],
+[
+"set_bookmark",
+"one"
+],
+[
+"next_tag"
+],
+[
+"next_tag"
+],
+[
+"set_attribute",
+"id",
+"three"
+],
+[
+"seek",
+"one"
+],
+[
+"set_attribute",
+"id",
+"one"
+],
+[
+"get_updated_html"
+],
+[
+"next_tag"
+],
+[
+"next_tag"
+],
+[
+"get_attribute",
+"id"
+]
+]
+},
+{
+"kind": "tag",
+"html": "<p>x</p><p>x</p><p>x</p>",
+"ops": [
+[
+"next_tag"
+],
+[
+"set_bookmark",
+"b1"
+],
+[
+"next_tag"
+],
+[
+"set_bookmark",
+"b2"
+],
+[
+"next_tag"
+],
+[
+"set_bookmark",
+"b3"
+],
+[
+"seek",
+"b1"
+],
+[
+"remove_attribute",
+"x"
+],
+[
+"add_class",
+"aaaa"
+],
+[
+"seek",
+"b3"
+],
+[
+"add_class",
+"c"
+],
+[
+"seek",
+"b2"
+],
+[
+"token"
+]
+]
+},
+{
+"kind": "tag",
+"html": "<div class=\"123 a\">",
+"ops": [
+[
+"next_tag"
+],
+[
+"add_class",
+"123"
+],
+[
+"add_class",
+"7"
+],
+[
+"remove_class",
+"a"
+]
+]
+},
+{
+"kind": "tag",
+"html": "<div class=\"123 a\">",
+"ops": [
+[
+"next_tag"
+],
+[
+"remove_class",
+"123"
+]
+]
+},
+{
+"kind": "tag",
+"html": "<div class=\"0 01 -1\">",
+"ops": [
+[
+"next_tag"
+],
+[
+"remove_class",
+"01"
+],
+[
+"remove_class",
+"-1"
+],
+[
+"add_class",
+"0"
+]
+]
+},
+{
+"kind": "tag",
+"html": "<div class=a CLASS=b><b>t</b>",
+"ops": [
+[
+"next_tag"
+],
+[
+"remove_class",
+"a"
+],
+[
+"class_list"
+],
+[
+"add_class",
+""
+]
+]
+},
+{
+"kind": "tag",
+"html": "<div a=1 A=2 a=3 class=a CLASS=b><b class=a>t</b>",
+"ops": [
+[
+"next_tag"
+],
+[
+"set_attribute",
+"poster",
+"https://a.b/?a[]=1"
+],
+[
+"remove_class",
+"a"
+],
+[
+"remove_class",
+"a"
+],
+[
+"class_list"
+],
+[
+"add_class",
+""
+],
+[
+"token"
+]
+]
+},
+{
+"kind": "tag",
+"html": "<p id=a ID=b id=c>x</p>",
+"ops": [
+[
+"next_tag"
+],
+[
+"remove_attribute",
+"id"
+],
+[
+"remove_attribute",
+"id"
+],
+[
+"get_updated_html"
+]
+]
+},
+{
+"kind": "tag",
+"html": "<p id=a ID=b>x</p>",
+"ops": [
+[
+"next_tag"
+],
+[
+"remove_attribute",
+"id"
+],
+[
+"set_attribute",
+"id",
+"n"
+],
+[
+"remove_attribute",
+"id"
+],
+[
+"get_updated_html"
+]
+]
+}
+]
