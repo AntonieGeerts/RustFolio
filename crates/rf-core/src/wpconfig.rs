@@ -121,22 +121,22 @@ fn tokenize(src: &str) -> Vec<Tok> {
         let c = b[i];
         if c.is_ascii_whitespace() {
             i += 1;
-        } else if src[i..].starts_with("<?php") {
+        } else if b[i..].starts_with(b"<?php") {
             i += 5;
-        } else if src[i..].starts_with("<?=") || src[i..].starts_with("<?") {
+        } else if b[i..].starts_with(b"<?=") || b[i..].starts_with(b"<?") {
             i += 2;
-        } else if src[i..].starts_with("?>") {
+        } else if b[i..].starts_with(b"?>") {
             // Inline HTML until the next opening tag.
             out.push(Tok::Op(";"));
             i = src[i..].find("<?").map(|p| i + p).unwrap_or(b.len());
-        } else if src[i..].starts_with("//") || (c == b'#' && !src[i..].starts_with("#[")) {
+        } else if b[i..].starts_with(b"//") || (c == b'#' && !b[i..].starts_with(b"#[")) {
             while i < b.len() && b[i] != b'\n' {
-                if src[i..].starts_with("?>") {
+                if b[i..].starts_with(b"?>") {
                     break;
                 }
                 i += 1;
             }
-        } else if src[i..].starts_with("/*") {
+        } else if b[i..].starts_with(b"/*") {
             i = src[i + 2..].find("*/").map(|p| i + 2 + p + 2).unwrap_or(b.len());
         } else if c == b'\'' {
             let mut s = Vec::new();
@@ -203,7 +203,7 @@ fn tokenize(src: &str) -> Vec<Tok> {
             }
             // `\getenv` (namespaced call) → `getenv`.
             out.push(Tok::Ident(src[start..i].trim_start_matches('\\').to_string()));
-        } else if let Some(op) = OPS.iter().find(|op| src[i..].starts_with(**op)) {
+        } else if let Some(op) = OPS.iter().find(|op| b[i..].starts_with(op.as_bytes())) {
             i += op.len();
             out.push(Tok::Op(op));
         } else {
@@ -669,6 +669,18 @@ mod tests {
     }
     fn c(e: &Evaluated, k: &str) -> PhpVal {
         e.constants.get(k).cloned().unwrap_or(PhpVal::Unresolved("missing".into()))
+    }
+
+    #[test]
+    fn multibyte_text_in_comments_and_strings() {
+        // Regression: line comments containing non-ASCII text (`—`, `é`) used to panic on a
+        // non-char-boundary slice while scanning for `?>`.
+        let e = eval_with(
+            "<?php\n// Settings — café ?>x<?php\n# naïve — note\n/* — */ define('A', 'é—ü'); define('B', 1);\n",
+            &[],
+        );
+        assert_eq!(c(&e, "A"), PhpVal::Str("é—ü".into()));
+        assert_eq!(c(&e, "B"), PhpVal::Num("1".into()));
     }
 
     #[test]
